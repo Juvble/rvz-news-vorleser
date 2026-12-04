@@ -277,7 +277,6 @@ def bearbeite(q: dict, zustand: dict, browser: Browser | None) -> dict:
         erg["neu"] = [n for n in erg["neu"] if FILTER_WOERTER.search(n["titel"] + " " + n.get("text", ""))]
         erg["ausgefiltert"] = len(vorher) - len([n for n in erg["neu"] if n["art"] != "48h"])
     erg["schon_gemeldet"] = sum(1 for n in erg["neu"] if n["art"] == "48h")
-    erg["neu"] = [n for n in erg["neu"] if n["art"] != "48h"]
 
     # ---------- Status bestimmen
     if not feed_ok and not seite_ok:
@@ -320,7 +319,7 @@ def zusatz(e: dict) -> str:
     if e.get("ausgefiltert"):
         teile.append(f"{e['ausgefiltert']} andere Themen")
     if e.get("schon_gemeldet"):
-        teile.append(f"{e['schon_gemeldet']} schon gestern")
+        teile.append(f"davon {e['schon_gemeldet']} schon im letzten Lauf")
     return f" ({', '.join(teile)})" if teile else ""
 
 
@@ -331,10 +330,10 @@ def schreibe_digest(ergebnisse: list[dict]) -> None:
     z = []
     z.append(f"# RVZ Vorleser – {datum.strftime('%d.%m.%Y, %H:%M')} Uhr (Berlin)\n")
     z.append("Alle Quellen wurden vollständig gelesen (kein 40.000-Zeichen-Limit, Seiten mit echtem Browser).")
-    z.append(f"„neu“ = erstmals gesehen und jünger als {FRISCH_STUNDEN} Std. · „nachtrag“ = erstmals gesehen, älter als "
+    z.append(f"„neu“ = erstmals gesehen und jünger als {FRISCH_STUNDEN} Std. · „48h“ = stand schon im letzten Lauf, "
+             f"ist aber noch jünger als {FRISCH_STUNDEN} Std. (Sicherheits-Überlappung) · „nachtrag“ = erstmals gesehen, älter als "
              f"{FRISCH_STUNDEN} Std. · „seite“ = neuer Link auf der Webseite (Datum steht im Artikel)\n"
-             "Einträge, die schon im letzten Lauf standen, werden nur gezählt (siehe Archiv). Bei breiten "
-             "Quellen (filter) stehen nur Einträge zu den abgedeckten Plattformen hier.\n")
+             "Bei breiten Quellen (filter) stehen nur Einträge zu den abgedeckten Plattformen hier.\n")
 
     z.append("## 1. Quellen-Status\n")
     z.append("| Quelle | Liste | Status | Verlauf (7 Läufe) | Neuester Eintrag | Neu | Hinweis |")
@@ -383,7 +382,7 @@ def schreibe_digest(ergebnisse: list[dict]) -> None:
 
     inhalt = "\n".join(z) + "\n"
     (ordner / "heute.md").write_text(inhalt, encoding="utf-8")
-    (ordner / "archiv" / f"{datum.strftime('%Y-%m-%d')}.md").write_text(inhalt, encoding="utf-8")
+    (ordner / "archiv" / f"{datum.strftime('%Y-%m-%d_%H%M')}.md").write_text(inhalt, encoding="utf-8")
 
     def ser(o):
         return iso(o) if isinstance(o, datetime) else str(o)
@@ -394,7 +393,7 @@ def schreibe_digest(ergebnisse: list[dict]) -> None:
     )
     grenze = (JETZT - timedelta(days=ARCHIV_TAGE)).astimezone(BERLIN).strftime("%Y-%m-%d")
     for alt in (ordner / "archiv").glob("*.md"):
-        if alt.stem < grenze:
+        if alt.stem[:10] < grenze:
             alt.unlink()
 
 
