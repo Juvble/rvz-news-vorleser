@@ -247,6 +247,7 @@ def bearbeite(q: dict, zustand: dict, browser: Browser | None) -> dict:
                         erg["feed_eingefroren"] = True
             else:
                 erg["oben_auf_seite"] = arts[:12]
+                z["letztes_neues"] = z["letztes_neues"] or iso(JETZT)  # Basislauf: Startpunkt für den Frische-Check
             for h, _ in arts:
                 z["links"].setdefault(h, iso(JETZT))
             z["seite_basis"] = True
@@ -271,12 +272,12 @@ def bearbeite(q: dict, zustand: dict, browser: Browser | None) -> dict:
                     erg["hinweise"].append("Keine Ausgabe auf der Archivseite gefunden")
 
     # ---------- schon gestern gemeldete Einträge nur zählen, Filter anwenden
+    if q.get("filter"):
+        vorher = [n for n in erg["neu"] if n["art"] != "48h"]
+        erg["neu"] = [n for n in erg["neu"] if FILTER_WOERTER.search(n["titel"] + " " + n.get("text", ""))]
+        erg["ausgefiltert"] = len(vorher) - len([n for n in erg["neu"] if n["art"] != "48h"])
     erg["schon_gemeldet"] = sum(1 for n in erg["neu"] if n["art"] == "48h")
     erg["neu"] = [n for n in erg["neu"] if n["art"] != "48h"]
-    if q.get("filter"):
-        vorher = len(erg["neu"])
-        erg["neu"] = [n for n in erg["neu"] if FILTER_WOERTER.search(n["titel"] + " " + n.get("text", ""))]
-        erg["ausgefiltert"] = vorher - len(erg["neu"])
 
     # ---------- Status bestimmen
     if not feed_ok and not seite_ok:
