@@ -146,11 +146,7 @@ quellen:
     feed: https://wersm.com/feed/
     test: true
     filter: true
-  - id: icymi
-    name: ICYMI by Lia Haberman
-    liste: B
-    seite: https://liahaberman.substack.com/archive
-    neueste_ausgabe: /p/
+  # ICYMI by Lia Haberman: Substack sperrt GitHub (HTTP 403, Test 04.12.2026) → liest der Radar weiter selbst
   - id: geekout
     name: Geekout by Matt Navarra
     liste: B
