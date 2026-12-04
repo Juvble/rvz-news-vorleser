@@ -45,6 +45,13 @@ UA = (
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_5) AppleWebKit/537.36 "
     "(KHTML, like Gecko) Chrome/126.0 Safari/537.36"
 )
+# Für Quellen mit "filter: true": nur Einträge behalten, die eine abgedeckte Plattform betreffen
+FILTER_WOERTER = re.compile(
+    r"instagram|tiktok|youtube|\bmeta\b|meta's|meta’s|facebook|threads|whatsapp|messenger|spotify|"
+    r"apple music|shazam|google business|business profile|unternehmensprofil|google maps|local search|"
+    r"\breels?\b|\bedits\b|creator|influencer|social media|soziale[n]? (medien|netzwerk)|\bmuse\b|advantage\+",
+    re.IGNORECASE,
+)
 SPERR_HINWEISE = [
     "just a moment",
     "access denied",
@@ -263,6 +270,14 @@ def bearbeite(q: dict, zustand: dict, browser: Browser | None) -> dict:
                 else:
                     erg["hinweise"].append("Keine Ausgabe auf der Archivseite gefunden")
 
+    # ---------- schon gestern gemeldete Einträge nur zählen, Filter anwenden
+    erg["schon_gemeldet"] = sum(1 for n in erg["neu"] if n["art"] == "48h")
+    erg["neu"] = [n for n in erg["neu"] if n["art"] != "48h"]
+    if q.get("filter"):
+        vorher = len(erg["neu"])
+        erg["neu"] = [n for n in erg["neu"] if FILTER_WOERTER.search(n["titel"] + " " + n.get("text", ""))]
+        erg["ausgefiltert"] = vorher - len(erg["neu"])
+
     # ---------- Status bestimmen
     if not feed_ok and not seite_ok:
         erg["status"] = "🚫"
@@ -275,7 +290,7 @@ def bearbeite(q: dict, zustand: dict, browser: Browser | None) -> dict:
         if q.get("taeglich") and (letztes is None or letztes < grenze_frisch):
             erg["status"] = "❄️"
             erg["hinweise"].append(f"seit über {FRISCH_STUNDEN} Std. nichts Neues (letztes: {berlin(letztes or erg['neuester'])})")
-        elif not erg["neu"]:
+        elif not erg["neu"] and not erg["schon_gemeldet"] and not erg.get("ausgefiltert"):
             erg["status"] = "💤"
         else:
             erg["status"] = "✅"
@@ -299,6 +314,15 @@ def speichere_seite(name: str, url: str, titel: str, text: str) -> None:
 
 # ------------------------------------------------------------------ Ausgabe
 
+def zusatz(e: dict) -> str:
+    teile = []
+    if e.get("ausgefiltert"):
+        teile.append(f"{e['ausgefiltert']} andere Themen")
+    if e.get("schon_gemeldet"):
+        teile.append(f"{e['schon_gemeldet']} schon gestern")
+    return f" ({', '.join(teile)})" if teile else ""
+
+
 def schreibe_digest(ergebnisse: list[dict]) -> None:
     ordner = BASIS / "digest"
     (ordner / "archiv").mkdir(parents=True, exist_ok=True)
@@ -306,18 +330,20 @@ def schreibe_digest(ergebnisse: list[dict]) -> None:
     z = []
     z.append(f"# RVZ Vorleser – {datum.strftime('%d.%m.%Y, %H:%M')} Uhr (Berlin)\n")
     z.append("Alle Quellen wurden vollständig gelesen (kein 40.000-Zeichen-Limit, Seiten mit echtem Browser).")
-    z.append(f"„neu“ = erstmals gesehen und jünger als {FRISCH_STUNDEN} Std. · „48h“ = schon gestern gesehen, "
-             f"aber noch jünger als {FRISCH_STUNDEN} Std. · „nachtrag“ = erstmals gesehen, älter als "
-             f"{FRISCH_STUNDEN} Std. · „seite“ = neuer Link auf der Webseite (Datum steht im Artikel)\n")
+    z.append(f"„neu“ = erstmals gesehen und jünger als {FRISCH_STUNDEN} Std. · „nachtrag“ = erstmals gesehen, älter als "
+             f"{FRISCH_STUNDEN} Std. · „seite“ = neuer Link auf der Webseite (Datum steht im Artikel)\n"
+             "Einträge, die schon im letzten Lauf standen, werden nur gezählt (siehe Archiv). Bei breiten "
+             "Quellen (filter) stehen nur Einträge zu den abgedeckten Plattformen hier.\n")
 
     z.append("## 1. Quellen-Status\n")
     z.append("| Quelle | Liste | Status | Verlauf (7 Läufe) | Neuester Eintrag | Neu | Hinweis |")
+    # Neu = hier unten aufgeführt; in Klammern: ausgefiltert (andere Themen) / schon gestern gemeldet
     z.append("|---|---|---|---|---|---|---|")
     for e in ergebnisse:
         verlauf = " ".join(s for _, s in e["verlauf"])
         name = e["name"] + (" (Feed im Test)" if e["test"] else "")
         z.append(f"| {name} | {e['liste']} | {e['status']} | {verlauf} | {berlin(e['neuester']) if e['neuester'] else '–'} "
-                 f"| {len(e['neu'])} | {'; '.join(e['hinweise'])} |")
+                 f"| {len(e['neu'])}{zusatz(e)} | {'; '.join(e['hinweise'])} |")
 
     warnungen = [e for e in ergebnisse if len(e["verlauf"]) >= 2
                  and all(s in ("❄️", "🚫") for _, s in e["verlauf"][-2:])]

@@ -11,6 +11,7 @@
 #   neueste_ausgabe  Muster für Links: es wird der neueste passende Link geöffnet und
 #             komplett gespeichert (z. B. die neueste Geekout-Ausgabe)
 #   taeglich  true = Quelle postet normalerweise täglich (für den Frische-Check, 48 Stunden)
+#   filter    true = breite Quelle: nur Einträge zu den abgedeckten Plattformen behalten
 #   test      true = Feed ist neu und wird erst getestet (noch nicht in der Quellenliste freigegeben)
 #
 # Änderungen an dieser Liste nur nach Justins Ansage.
@@ -53,11 +54,13 @@ quellen:
     liste: A
     feed: https://www.theverge.com/rss/index.xml
     test: true
+    filter: true
   - id: t3n
     name: t3n
     liste: A
     feed: https://t3n.de/rss.xml
     test: true
+    filter: true
 
   # ---------- B. Erweiterung ----------
   - id: meta_newsroom
@@ -105,7 +108,7 @@ quellen:
   - id: seroundtable
     name: Search Engine Roundtable
     liste: B
-    feed: https://feeds.seroundtable.com/SearchEngineRoundtable1
+    feed: https://feeds.feedburner.com/SearchEngineRoundtable1
     seite: https://www.seroundtable.com/archives/by-date
     taeglich: true
     test: true
@@ -121,6 +124,7 @@ quellen:
     liste: B
     feed: https://www.drweb.de/feed/
     test: true
+    filter: true
   - id: allsocial
     name: AllSocial
     liste: B
@@ -130,6 +134,7 @@ quellen:
     name: OMR
     liste: B
     seite: https://omr.com/de/
+    filter: true
   - id: socialmediawatchblog
     name: Social Media Watchblog
     liste: B
@@ -140,11 +145,12 @@ quellen:
     liste: B
     feed: https://wersm.com/feed/
     test: true
+    filter: true
   - id: icymi
     name: ICYMI by Lia Haberman
     liste: B
-    feed: https://liahaberman.substack.com/feed
-    test: true
+    seite: https://liahaberman.substack.com/archive
+    neueste_ausgabe: /p/
   - id: geekout
     name: Geekout by Matt Navarra
     liste: B
@@ -161,7 +167,6 @@ quellen:
     name: Spotify Newsroom
     liste: C
     feed: https://newsroom.spotify.com/feed/
-    seite: https://newsroom.spotify.com/
     test: true
   - id: apple_music_artists
     name: Apple Music for Artists
@@ -170,14 +175,14 @@ quellen:
   - id: hypebot
     name: Hypebot
     liste: C
-    feed: https://www.hypebot.com/feed/
-    test: true
+    seite: https://www.hypebot.com/
   - id: mbw
     name: Music Business Worldwide
     liste: C
     feed: https://www.musicbusinessworldwide.com/feed/
     taeglich: true
     test: true
+    filter: true
   - id: routenote
     name: RouteNote Blog
     liste: C
@@ -202,6 +207,7 @@ quellen:
     liste: C
     feed: https://www.searchenginejournal.com/feed/
     test: true
+    filter: true
   - id: netinfluencer
     name: Net Influencer
     liste: C
@@ -214,19 +220,23 @@ quellen:
     liste: C
     feed: https://9to5mac.com/feed/
     taeglich: true
+    filter: true
   - id: ppcland
     name: PPC Land
     liste: C
     feed: https://ppc.land/rss/
     taeglich: true
+    filter: true
   - id: androidauthority
     name: Android Authority
     liste: C
     feed: https://www.androidauthority.com/feed/
     taeglich: true
     test: true
+    filter: true
   - id: macrumors
     name: MacRumors
     liste: C
     feed: https://feeds.macrumors.com/MacRumors-All
     taeglich: true
+    filter: true
