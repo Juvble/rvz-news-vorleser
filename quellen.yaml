@@ -53,13 +53,11 @@ quellen:
     name: The Verge
     liste: A
     feed: https://www.theverge.com/rss/index.xml
-    test: true
     filter: true
   - id: t3n
     name: t3n
     liste: A
     feed: https://t3n.de/rss.xml
-    test: true
     filter: true
 
   # ---------- B. Erweiterung ----------
@@ -68,7 +66,6 @@ quellen:
     liste: B
     feed: https://about.fb.com/feed/
     seite: https://about.fb.com/news/
-    test: true
   - id: meta_business
     name: Meta for Business News
     liste: B
@@ -83,7 +80,6 @@ quellen:
     feed: https://wabetainfo.com/feed/
     seite: https://wabetainfo.com/
     taeglich: true
-    test: true
   - id: tiktok_business_blog
     name: TikTok for Business Blog
     liste: B
@@ -93,43 +89,36 @@ quellen:
     liste: B
     feed: https://blog.youtube/rss/
     seite: https://blog.youtube/
-    test: true
   - id: tubefilter
     name: Tubefilter
     liste: B
     feed: https://www.tubefilter.com/feed/
     taeglich: true
-    test: true
   - id: techcrunch_social
     name: TechCrunch (Social)
     liste: B
     feed: https://techcrunch.com/category/social/feed/
-    test: true
   - id: seroundtable
     name: Search Engine Roundtable
     liste: B
     feed: https://feeds.feedburner.com/SearchEngineRoundtable1
     seite: https://www.seroundtable.com/archives/by-date
     taeglich: true
-    test: true
   - id: onlinemarketing_de
     name: onlinemarketing.de (Social Media)
     liste: B
     feed: https://onlinemarketing.de/feed
     seite: https://onlinemarketing.de/social-media-marketing
     taeglich: true
-    test: true
   - id: drweb
     name: Dr. Web
     liste: B
     feed: https://www.drweb.de/feed/
-    test: true
     filter: true
   - id: allsocial
     name: AllSocial
     liste: B
     feed: https://allsocial.de/feed/
-    test: true
   - id: omr
     name: OMR
     liste: B
@@ -139,12 +128,10 @@ quellen:
     name: Social Media Watchblog
     liste: B
     feed: https://www.socialmediawatchblog.de/feed/
-    test: true
   - id: wersm
     name: WERSM
     liste: B
     feed: https://wersm.com/feed/
-    test: true
     filter: true
   # ICYMI by Lia Haberman: Substack sperrt GitHub (HTTP 403, Test 04.12.2026) → liest der Radar weiter selbst
   - id: geekout
@@ -163,7 +150,6 @@ quellen:
     name: Spotify Newsroom
     liste: C
     feed: https://newsroom.spotify.com/feed/
-    test: true
   - id: apple_music_artists
     name: Apple Music for Artists
     liste: C
@@ -177,19 +163,16 @@ quellen:
     liste: C
     feed: https://www.musicbusinessworldwide.com/feed/
     taeglich: true
-    test: true
     filter: true
   - id: routenote
     name: RouteNote Blog
     liste: C
     feed: https://routenote.com/blog/feed/
-    test: true
   - id: sterlingsky
     name: Sterling Sky Blog
     liste: C
     feed: https://www.sterlingsky.ca/feed/
     seite: https://www.sterlingsky.ca/blog/
-    test: true
   - id: nearmedia
     name: Near Media
     liste: C
@@ -202,7 +185,6 @@ quellen:
     name: Search Engine Journal (Hauptfeed)
     liste: C
     feed: https://www.searchenginejournal.com/feed/
-    test: true
     filter: true
   - id: netinfluencer
     name: Net Influencer
@@ -210,7 +192,6 @@ quellen:
     feed: https://www.netinfluencer.com/feed/
     seite: https://www.netinfluencer.com/
     taeglich: true
-    test: true
   - id: 9to5mac
     name: 9to5Mac
     liste: C
@@ -228,7 +209,6 @@ quellen:
     liste: C
     feed: https://www.androidauthority.com/feed/
     taeglich: true
-    test: true
     filter: true
   - id: macrumors
     name: MacRumors
