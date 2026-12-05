@@ -1,5 +1,5 @@
 {
- "lauf": "2026-12-05T13:10:28.834840+00:00",
+ "lauf": "2026-12-05T13:14:09.352877+00:00",
  "quellen": [
   {
    "id": "smt_news",
@@ -56,6 +56,10 @@
     [
      "05.12.",
      "✅"
+    ],
+    [
+     "05.12.",
+     "✅"
     ]
    ]
   },
@@ -71,6 +75,10 @@
    "anzahl_im_feed": 20,
    "schon_gemeldet": 0,
    "verlauf": [
+    [
+     "05.12.",
+     "💤"
+    ],
     [
      "05.12.",
      "💤"
@@ -108,6 +116,10 @@
     [
      "05.12.",
      "✅"
+    ],
+    [
+     "05.12.",
+     "✅"
     ]
    ]
   },
@@ -121,9 +133,13 @@
    "status": "💤",
    "neuester": null,
    "links_auf_seite": 35,
-   "zeichen": 6666,
+   "zeichen": 6652,
    "schon_gemeldet": 0,
    "verlauf": [
+    [
+     "05.12.",
+     "💤"
+    ],
     [
      "05.12.",
      "💤"
@@ -154,6 +170,10 @@
     [
      "05.12.",
      "💤"
+    ],
+    [
+     "05.12.",
+     "💤"
     ]
    ]
   },
@@ -177,6 +197,10 @@
     [
      "05.12.",
      "💤"
+    ],
+    [
+     "05.12.",
+     "💤"
     ]
    ]
   },
@@ -188,35 +212,35 @@
    "neu": [
     {
      "titel": "The Year on TikTok 2026: The Moments We Already Miss",
-     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b140d6913d54909afb5925971c2d5fa&url=https%3a%2f%2fnewsroom.tiktok.com%2fthe-year-on-tiktok-2026-the-moments-we-already-miss%3flang%3den&c=5179843064677218606&mkt=en-us",
+     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b140e42778f4c0b960c0e4798b1d4b1&url=https%3a%2f%2fnewsroom.tiktok.com%2fthe-year-on-tiktok-2026-the-moments-we-already-miss%3flang%3den&c=5179843064677218606&mkt=en-us",
      "datum": "2026-12-03T16:00:00+00:00",
      "text": "TikTok is the world's leading destination for short-form mobile videos. Our mission is to capture and present the world's creativity, knowledge, and moments that matter in everyday life. TikTok ...",
      "art": "neu"
     },
     {
      "titel": "Announcing the TikTok Awards US: The Ones Who Spark It, Hosted by Ariana Madix",
-     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b140d6913d54909afb5925971c2d5fa&url=https%3a%2f%2fnewsroom.tiktok.com%2ftiktok-awards-us-announcement%3flang%3den&c=601792777969915560&mkt=en-us",
+     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b140e42778f4c0b960c0e4798b1d4b1&url=https%3a%2f%2fnewsroom.tiktok.com%2ftiktok-awards-us-announcement%3flang%3den&c=601792777969915560&mkt=en-us",
      "datum": "2026-12-02T16:00:00+00:00",
      "text": "TikTok is the world's leading destination for short-form mobile videos. Our mission is to capture and present the world's creativity, knowledge, and moments that matter in everyday life. TikTok ...",
      "art": "nachtrag"
     },
     {
      "titel": "U.S. businesses on TikTok Shop see 84% year-over-year sales growth during Black Friday and Cyber Monday event",
-     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b140d6913d54909afb5925971c2d5fa&url=https%3a%2f%2fnewsroom.tiktok.com%2ftiktok-shop-sales-growth-black-friday-cyber-monday-event%3flang%3den&c=14663973815010617806&mkt=en-us",
+     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b140e42778f4c0b960c0e4798b1d4b1&url=https%3a%2f%2fnewsroom.tiktok.com%2ftiktok-shop-sales-growth-black-friday-cyber-monday-event%3flang%3den&c=14663973815010617806&mkt=en-us",
      "datum": "2026-12-01T16:00:00+00:00",
      "text": "TikTok is the world's leading destination for short-form mobile videos. Our mission is to capture and present the world's creativity, knowledge, and moments that matter in everyday life. TikTok ...",
      "art": "nachtrag"
     },
     {
      "titel": "Conheça os vencedores do TikTok Awards 2026",
-     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b140d6913d54909afb5925971c2d5fa&url=https%3a%2f%2fnewsroom.tiktok.com%2fvencedores-do-tiktok-awards-2026&c=1707790744753868921&mkt=en-us",
+     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b140e42778f4c0b960c0e4798b1d4b1&url=https%3a%2f%2fnewsroom.tiktok.com%2fvencedores-do-tiktok-awards-2026&c=1707790744753868921&mkt=en-us",
      "datum": "2026-12-01T16:00:00+00:00",
      "text": "Com apresentação de Ana Paula Renault, Pedro Bonvivant, Gabb, e Natty Hills , a sexta edição da premiação reconheceu criadores em 12 categorias e contou com shows de Marina Sena e Lauana Prado Bruna ...",
      "art": "nachtrag"
     },
     {
      "titel": "It's TIIIIME! Mariah Carey brings the magic of Christmas to TikTok with Mariah Carey’s Christmastime LIVE",
-     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b140d6913d54909afb5925971c2d5fa&url=https%3a%2f%2fnewsroom.tiktok.com%2fits-tiiiime-mariah-carey-brings-the-magic-of-christmas-to-tiktok-with-mariah-careys-christmastime-live%3flang%3den&c=10858524906764407316&mkt=en-us",
+     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b140e42778f4c0b960c0e4798b1d4b1&url=https%3a%2f%2fnewsroom.tiktok.com%2fits-tiiiime-mariah-carey-brings-the-magic-of-christmas-to-tiktok-with-mariah-careys-christmastime-live%3flang%3den&c=10858524906764407316&mkt=en-us",
      "datum": "2026-11-30T16:00:00+00:00",
      "text": "TikTok is the world's leading destination for short-form mobile videos. Our mission is to capture and present the world's creativity, knowledge, and moments that matter in everyday life. TikTok ...",
      "art": "nachtrag"
@@ -228,6 +252,10 @@
    "anzahl_im_feed": 12,
    "schon_gemeldet": 0,
    "verlauf": [
+    [
+     "05.12.",
+     "✅"
+    ],
     [
      "05.12.",
      "✅"
@@ -256,9 +284,13 @@
    "status": "✅",
    "neuester": "2026-12-05T13:00:00+00:00",
    "anzahl_im_feed": 10,
-   "ausgefiltert": 2,
+   "ausgefiltert": 0,
    "schon_gemeldet": 1,
    "verlauf": [
+    [
+     "05.12.",
+     "✅"
+    ],
     [
      "05.12.",
      "✅"
@@ -280,14 +312,14 @@
      "link": "https://t3n.de/news/whatsapp-alte-iphones-1775940/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
      "datum": "2026-12-05T11:30:00+00:00",
      "text": "Wieder einmal kappt Whatsapp den Support für einige ältere iPhone-Modelle. Welche Software-Version du jetzt mindestens brauchst – und warum du dir wahrscheinlich keine Sorgen machen musst. weiterlesen auf t3n.de",
-     "art": "neu"
+     "art": "48h"
     },
     {
      "titel": "Google-Konto zu Unrecht gesperrt: Nach viralem X-Post weitet Google die SMS-Verifizierung aus",
      "link": "https://t3n.de/news/google-konto-gesperrt-sms-verifizierung-1776190/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
      "datum": "2026-12-05T09:10:00+00:00",
      "text": "Nachdem das Google-Konto eines Entwicklers fälschlicherweise automatisch gesperrt wurde, beschwerte dieser sich über die sozialen Medien. Der Fall ging viral. Google sah sich zu einer Reaktion gezwungen und setzt wieder stärker auf SMS-Verifizierung. …",
-     "art": "neu"
+     "art": "48h"
     },
     {
      "titel": "Whatsapp: Diese 4 Funktionen machen den Messenger jetzt deutlich besser",
@@ -301,9 +333,13 @@
    "status": "✅",
    "neuester": "2026-12-05T12:45:00+00:00",
    "anzahl_im_feed": 20,
-   "ausgefiltert": 13,
-   "schon_gemeldet": 1,
+   "ausgefiltert": 0,
+   "schon_gemeldet": 3,
    "verlauf": [
+    [
+     "05.12.",
+     "✅"
+    ],
     [
      "05.12.",
      "✅"
@@ -364,6 +400,10 @@
     [
      "05.12.",
      "✅"
+    ],
+    [
+     "05.12.",
+     "✅"
     ]
    ]
   },
@@ -387,6 +427,10 @@
     [
      "05.12.",
      "💤"
+    ],
+    [
+     "05.12.",
+     "💤"
     ]
    ]
   },
@@ -403,6 +447,10 @@
    "zeichen": 3523,
    "schon_gemeldet": 0,
    "verlauf": [
+    [
+     "05.12.",
+     "💤"
+    ],
     [
      "05.12.",
      "💤"
@@ -439,9 +487,13 @@
    "neuester": "2026-12-05T00:00:06+00:00",
    "anzahl_im_feed": 10,
    "links_auf_seite": 10,
-   "zeichen": 4574,
+   "zeichen": 4580,
    "schon_gemeldet": 2,
    "verlauf": [
+    [
+     "05.12.",
+     "✅"
+    ],
     [
      "05.12.",
      "✅"
@@ -457,12 +509,27 @@
    "name": "TikTok for Business Blog",
    "liste": "B",
    "test": false,
-   "neu": [],
+   "neu": [
+    {
+     "titel": "Commercial Terms of Service",
+     "link": "https://ads.tiktok.com/i18n/official/policy/commercial-terms-of-service",
+     "datum": null,
+     "text": "",
+     "art": "seite"
+    },
+    {
+     "titel": "TikTok Partner Privacy Policy",
+     "link": "https://www.tiktok.com/legal/page/global/partner-privacy-policy/en",
+     "datum": null,
+     "text": "",
+     "art": "seite"
+    }
+   ],
    "hinweise": [],
-   "status": "💤",
+   "status": "✅",
    "neuester": null,
-   "links_auf_seite": 18,
-   "zeichen": 6128,
+   "links_auf_seite": 20,
+   "zeichen": 6531,
    "schon_gemeldet": 0,
    "verlauf": [
     [
@@ -472,6 +539,10 @@
     [
      "05.12.",
      "💤"
+    ],
+    [
+     "05.12.",
+     "✅"
     ]
    ]
   },
@@ -497,6 +568,10 @@
    "zeichen": 7281,
    "schon_gemeldet": 1,
    "verlauf": [
+    [
+     "05.12.",
+     "✅"
+    ],
     [
      "05.12.",
      "✅"
@@ -583,6 +658,10 @@
     [
      "05.12.",
      "✅"
+    ],
+    [
+     "05.12.",
+     "✅"
     ]
    ]
   },
@@ -613,6 +692,10 @@
    "anzahl_im_feed": 20,
    "schon_gemeldet": 2,
    "verlauf": [
+    [
+     "05.12.",
+     "✅"
+    ],
     [
      "05.12.",
      "✅"
@@ -750,6 +833,10 @@
     [
      "05.12.",
      "✅"
+    ],
+    [
+     "05.12.",
+     "✅"
     ]
    ]
   },
@@ -789,6 +876,10 @@
     [
      "05.12.",
      "✅"
+    ],
+    [
+     "05.12.",
+     "✅"
     ]
    ]
   },
@@ -810,9 +901,13 @@
    "status": "✅",
    "neuester": "2026-12-05T11:57:27+00:00",
    "anzahl_im_feed": 50,
-   "ausgefiltert": 15,
+   "ausgefiltert": 0,
    "schon_gemeldet": 1,
    "verlauf": [
+    [
+     "05.12.",
+     "✅"
+    ],
     [
      "05.12.",
      "✅"
@@ -835,6 +930,10 @@
    "anzahl_im_feed": 15,
    "schon_gemeldet": 0,
    "verlauf": [
+    [
+     "05.12.",
+     "💤"
+    ],
     [
      "05.12.",
      "💤"
@@ -866,6 +965,10 @@
     [
      "05.12.",
      "💤"
+    ],
+    [
+     "05.12.",
+     "💤"
     ]
    ]
   },
@@ -889,6 +992,10 @@
    "anzahl_im_feed": 15,
    "schon_gemeldet": 1,
    "verlauf": [
+    [
+     "05.12.",
+     "✅"
+    ],
     [
      "05.12.",
      "✅"
@@ -981,13 +1088,6 @@
      "datum": "2026-12-04T00:58:38+00:00",
      "text": "TikTok's 2027 Awards open daily fan voting across eight categories, turning creator recognition into a sustained participation loop inside the app.",
      "art": "48h"
-    },
-    {
-     "titel": "Like Nastya Is Turning a YouTube Audience Into a Live Entertainment Business",
-     "link": "https://wersm.com/like-nastya-turning-youtube-audience-into-live-entertainment-business/",
-     "datum": "2026-12-03T13:13:35+00:00",
-     "text": "Like Nastya's sold-out concerts show how a YouTube audience can become a live entertainment business built around music, fandom, and direct creative control.",
-     "art": "48h"
     }
    ],
    "hinweise": [],
@@ -995,8 +1095,12 @@
    "neuester": "2026-12-04T19:30:17+00:00",
    "anzahl_im_feed": 60,
    "ausgefiltert": 0,
-   "schon_gemeldet": 12,
+   "schon_gemeldet": 11,
    "verlauf": [
+    [
+     "05.12.",
+     "✅"
+    ],
     [
      "05.12.",
      "✅"
@@ -1034,6 +1138,10 @@
     [
      "05.12.",
      "💤"
+    ],
+    [
+     "05.12.",
+     "💤"
     ]
    ]
   },
@@ -1064,6 +1172,10 @@
     [
      "05.12.",
      "💤"
+    ],
+    [
+     "05.12.",
+     "💤"
     ]
    ]
   },
@@ -1079,6 +1191,10 @@
    "anzahl_im_feed": 10,
    "schon_gemeldet": 0,
    "verlauf": [
+    [
+     "05.12.",
+     "💤"
+    ],
     [
      "05.12.",
      "💤"
@@ -1109,6 +1225,10 @@
     [
      "05.12.",
      "💤"
+    ],
+    [
+     "05.12.",
+     "💤"
     ]
    ]
   },
@@ -1132,6 +1252,10 @@
     [
      "05.12.",
      "💤"
+    ],
+    [
+     "05.12.",
+     "💤"
     ]
    ]
   },
@@ -1146,7 +1270,7 @@
      "link": "https://www.musicbusinessworldwide.com/youtube-is-cutting-fully-ai-generated-tracks-out-of-its-subscription-payouts-and-launching-a-tool-to-detect-ai-clones-of-artists-singing-voices/",
      "datum": "2026-12-05T08:20:10+00:00",
      "text": "\"When fans pay for a music subscription on YouTube, that money should benefit the people who make the music,\" says Google giant Source",
-     "art": "neu"
+     "art": "48h"
     },
     {
      "titel": "From Spotify’s $230m DistroKid windfall to Suno’s Danish courtroom battle… it’s MBW’s Weekly Round-Up",
@@ -1182,8 +1306,12 @@
    "neuester": "2026-12-05T08:20:10+00:00",
    "anzahl_im_feed": 10,
    "ausgefiltert": 0,
-   "schon_gemeldet": 4,
+   "schon_gemeldet": 5,
    "verlauf": [
+    [
+     "05.12.",
+     "✅"
+    ],
     [
      "05.12.",
      "✅"
@@ -1249,6 +1377,10 @@
     [
      "05.12.",
      "✅"
+    ],
+    [
+     "05.12.",
+     "✅"
     ]
    ]
   },
@@ -1266,6 +1398,10 @@
    "zeichen": 6782,
    "schon_gemeldet": 0,
    "verlauf": [
+    [
+     "05.12.",
+     "💤"
+    ],
     [
      "05.12.",
      "💤"
@@ -1296,6 +1432,10 @@
     [
      "05.12.",
      "💤"
+    ],
+    [
+     "05.12.",
+     "💤"
     ]
    ]
   },
@@ -1311,6 +1451,10 @@
    "anzahl_im_feed": 20,
    "schon_gemeldet": 0,
    "verlauf": [
+    [
+     "05.12.",
+     "💤"
+    ],
     [
      "05.12.",
      "💤"
@@ -1339,9 +1483,13 @@
    "status": "✅",
    "neuester": "2026-12-05T13:00:00+00:00",
    "anzahl_im_feed": 20,
-   "ausgefiltert": 1,
+   "ausgefiltert": 0,
    "schon_gemeldet": 1,
    "verlauf": [
+    [
+     "05.12.",
+     "✅"
+    ],
     [
      "05.12.",
      "✅"
@@ -1427,34 +1575,6 @@
      "datum": "2026-12-04T12:36:42+00:00",
      "text": "Creator marketing budgets remain concentrated on a small number of short-form video platforms, where reach is easiest to buy and report. Other channels get a smaller share of spending, even as creators build their businesses around newsletters, podcasts, …",
      "art": "48h"
-    },
-    {
-     "titel": "Q4 2026 REPORT Creator Economy Job Market 2.52x TikTok Shop 0.71x Social media manager 2023 2026 Each role's share of all marketing hiring, 2023 = 1x Download the full report →",
-     "link": "https://www.netinfluencer.com/jobs/market-report/?utm_source=netinfluencer&utm_medium=site_rail&utm_campaign=job-market-report-q4-2026&utm_content=rail-a",
-     "datum": null,
-     "text": "",
-     "art": "seite"
-    },
-    {
-     "titel": "Community Manager - Working student DEPT® · Amsterdam, Netherlands",
-     "link": "https://www.netinfluencer.com/jobs/community-manager-working-student-at-dept-amsterdam-2/",
-     "datum": null,
-     "text": "",
-     "art": "seite"
-    },
-    {
-     "titel": "Artist Manager (m/w/d) Bertelsmann (RTL, Fremantle, BMG) · Berlin, Germany",
-     "link": "https://www.netinfluencer.com/jobs/artist-manager-m-w-d-at-bertelsmann-rtl-fremantle-bmg/",
-     "datum": null,
-     "text": "",
-     "art": "seite"
-    },
-    {
-     "titel": "Senior Copywriter Humanz · Ramat Gan, Israel",
-     "link": "https://www.netinfluencer.com/jobs/senior-copywriter-at-humanz-ramat-gan/",
-     "datum": null,
-     "text": "",
-     "art": "seite"
     }
    ],
    "hinweise": [],
@@ -1465,6 +1585,10 @@
    "zeichen": 8701,
    "schon_gemeldet": 10,
    "verlauf": [
+    [
+     "05.12.",
+     "✅"
+    ],
     [
      "05.12.",
      "✅"
@@ -1521,9 +1645,13 @@
    "status": "✅",
    "neuester": "2026-12-05T12:47:10+00:00",
    "anzahl_im_feed": 100,
-   "ausgefiltert": 1,
+   "ausgefiltert": 0,
    "schon_gemeldet": 5,
    "verlauf": [
+    [
+     "05.12.",
+     "✅"
+    ],
     [
      "05.12.",
      "✅"
@@ -1664,9 +1792,13 @@
    "status": "✅",
    "neuester": "2026-12-05T07:59:43+00:00",
    "anzahl_im_feed": 100,
-   "ausgefiltert": 1,
+   "ausgefiltert": 0,
    "schon_gemeldet": 17,
    "verlauf": [
+    [
+     "05.12.",
+     "✅"
+    ],
     [
      "05.12.",
      "✅"
@@ -1744,9 +1876,13 @@
    "status": "✅",
    "neuester": "2026-12-05T12:00:13+00:00",
    "anzahl_im_feed": 80,
-   "ausgefiltert": 5,
+   "ausgefiltert": 0,
    "schon_gemeldet": 8,
    "verlauf": [
+    [
+     "05.12.",
+     "✅"
+    ],
     [
      "05.12.",
      "✅"
@@ -1813,6 +1949,10 @@
    "ausgefiltert": 0,
    "schon_gemeldet": 6,
    "verlauf": [
+    [
+     "05.12.",
+     "✅"
+    ],
     [
      "05.12.",
      "✅"
