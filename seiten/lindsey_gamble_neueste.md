@@ -1,7 +1,7 @@
 # Creator Economy News: Paid Media Growth, Instagram Affiliate Links, and Creator Monetization Updates
 
 Quelle: https://lindseygamble.beehiiv.com/p/where-116b-in-creator-marketing-spend-is-going
-Gelesen: 05.12. 14:21 (Berlin), 16046 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
+Gelesen: 05.12. 14:33 (Berlin), 16046 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
 
 ---
 

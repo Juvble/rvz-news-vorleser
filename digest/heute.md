@@ -1,4 +1,4 @@
-# RVZ Vorleser – 05.12.2026, 14:21 Uhr (Berlin)
+# RVZ Vorleser – 05.12.2026, 14:33 Uhr (Berlin)
 
 Alle Quellen wurden vollständig gelesen (kein 40.000-Zeichen-Limit, Seiten mit echtem Browser).
 „neu“ = erstmals gesehen und jünger als 48 Std. · „48h“ = stand schon im letzten Lauf, ist aber noch jünger als 48 Std. (Sicherheits-Überlappung) · „nachtrag“ = erstmals gesehen, älter als 48 Std. · „seite“ = neuer Link auf der Webseite (Datum steht im Artikel)
@@ -8,46 +8,47 @@ Bei breiten Quellen (filter) stehen nur Einträge zu den abgedeckten Plattformen
 
 | Quelle | Liste | Status | Verlauf (7 Läufe) | Neuester Eintrag | Neu | Hinweis |
 |---|---|---|---|---|---|---|
-| Social Media Today (Hauptfeed) | A | ✅ | ✅ ✅ ✅ ✅ | 03.12. 23:27 | 5 (davon 5 schon im letzten Lauf) |  |
-| Social Media Today (Instagram-Feed) | A | 💤 | 💤 💤 💤 💤 | 03.12. 00:52 | 0 |  |
-| Social Media Today (TikTok-Feed) | A | ✅ | ✅ ✅ ✅ ✅ | 03.12. 23:27 | 1 (davon 1 schon im letzten Lauf) |  |
-| Social Media Today (Startseite) | A | 💤 | 💤 💤 💤 💤 | – | 0 |  |
-| Instagram Blog | A | 💤 | 💤 💤 💤 💤 | – | 0 |  |
-| TikTok Newsroom (US) | A | 💤 | 💤 💤 💤 💤 | – | 0 |  |
-| TikTok Newsroom (Bing-News-Feed) | A | ✅ | ✅ ✅ ✅ ✅ | 02.12. 17:00 | 4 |  |
-| The Verge | A | ✅ | ✅ ✅ ✅ ✅ | 05.12. 14:00 | 1 (davon 1 schon im letzten Lauf) |  |
-| t3n | A | ✅ | ✅ ✅ ✅ ✅ | 05.12. 13:45 | 3 (davon 3 schon im letzten Lauf) |  |
-| Meta Newsroom | B | ✅ | ✅ ✅ ✅ ✅ | 04.12. 16:00 | 4 (davon 4 schon im letzten Lauf) |  |
-| Meta for Business News | B | 💤 | 💤 💤 💤 💤 | – | 0 |  |
-| WhatsApp Blog | B | 💤 | 💤 💤 💤 💤 | – | 0 |  |
-| WABetaInfo | B | ✅ | ✅ ✅ ✅ ✅ | 05.12. 01:00 | 2 (davon 2 schon im letzten Lauf) |  |
-| TikTok for Business Blog | B | 💤 | 💤 💤 ✅ 💤 | – | 0 |  |
-| YouTube Official Blog | B | ✅ | ✅ ✅ ✅ ✅ | 04.12. 22:40 | 1 (davon 1 schon im letzten Lauf) |  |
-| Tubefilter | B | ✅ | ✅ ✅ ✅ ✅ | 05.12. 02:45 | 8 (davon 8 schon im letzten Lauf) |  |
-| TechCrunch (Social) | B | ✅ | ✅ ✅ ✅ ✅ | 04.12. 23:22 | 2 (davon 2 schon im letzten Lauf) |  |
-| Search Engine Roundtable | B | ✅ | ✅ ✅ ✅ ✅ | 04.12. 16:15 | 15 (davon 15 schon im letzten Lauf) |  |
-| onlinemarketing.de (Social Media) | B | ✅ | ✅ ✅ ✅ ✅ | 04.12. 12:17 | 2 (davon 2 schon im letzten Lauf) |  |
-| Dr. Web | B | ✅ | ✅ ✅ ✅ ✅ | 05.12. 12:57 | 1 (davon 1 schon im letzten Lauf) |  |
-| AllSocial | B | 💤 | 💤 💤 💤 💤 | 30.11. 10:52 | 0 |  |
-| OMR | B | 💤 | 💤 💤 💤 💤 | – | 0 |  |
-| Social Media Watchblog | B | ✅ | ✅ ✅ ✅ ✅ | 03.12. 14:23 | 1 (davon 1 schon im letzten Lauf) |  |
-| WERSM | B | ✅ | ✅ ✅ ✅ ✅ | 04.12. 20:30 | 11 (davon 11 schon im letzten Lauf) |  |
-| Geekout by Matt Navarra | B | 💤 | 💤 💤 💤 💤 | – | 0 |  |
-| Lindsey Gamble Newsletter | B | 💤 | 💤 💤 💤 💤 | – | 0 |  |
-| Spotify Newsroom | C | 💤 | 💤 💤 💤 💤 | 02.12. 17:45 | 0 |  |
-| Apple Music for Artists | C | 💤 | 💤 💤 💤 💤 | – | 0 |  |
-| Hypebot | C | 💤 | 💤 💤 💤 💤 | – | 0 |  |
-| Music Business Worldwide | C | ✅ | ✅ ✅ ✅ ✅ | 05.12. 09:20 | 5 (davon 5 schon im letzten Lauf) |  |
-| RouteNote Blog | C | ✅ | ✅ ✅ ✅ ✅ | 04.12. 16:13 | 5 (davon 5 schon im letzten Lauf) |  |
-| Sterling Sky Blog | C | 💤 | 💤 💤 💤 💤 | 25.11. 06:00 | 0 |  |
-| Near Media | C | 💤 | 💤 💤 💤 💤 | – | 0 |  |
-| Search Engine Journal (Local Search) | C | 💤 | 💤 💤 💤 💤 | 28.10. 23:11 | 0 |  |
-| Search Engine Journal (Hauptfeed) | C | ✅ | ✅ ✅ ✅ ✅ | 05.12. 14:00 | 1 (davon 1 schon im letzten Lauf) |  |
-| Net Influencer | C | ✅ | ✅ ✅ ✅ ✅ | 04.12. 14:12 | 10 (davon 10 schon im letzten Lauf) |  |
-| 9to5Mac | C | ✅ | ✅ ✅ ✅ ✅ | 05.12. 13:47 | 5 (davon 5 schon im letzten Lauf) |  |
-| PPC Land | C | ✅ | ✅ ✅ ✅ ✅ | 05.12. 08:59 | 17 (davon 17 schon im letzten Lauf) |  |
-| Android Authority | C | ✅ | ✅ ✅ ✅ ✅ | 05.12. 13:00 | 8 (davon 8 schon im letzten Lauf) |  |
-| MacRumors | C | ✅ | ✅ ✅ ✅ ✅ | 05.12. 00:20 | 6 (davon 6 schon im letzten Lauf) |  |
+| Social Media Today (Hauptfeed) | A | ✅ | ✅ ✅ ✅ ✅ ✅ | 03.12. 23:27 | 5 (davon 5 schon im letzten Lauf) |  |
+| Social Media Today (Instagram-Feed) | A | 💤 | 💤 💤 💤 💤 💤 | 03.12. 00:52 | 0 |  |
+| Social Media Today (TikTok-Feed) | A | ✅ | ✅ ✅ ✅ ✅ ✅ | 03.12. 23:27 | 1 (davon 1 schon im letzten Lauf) |  |
+| Social Media Today (Startseite) | A | 💤 | 💤 💤 💤 💤 💤 | – | 0 |  |
+| Instagram Blog | A | 💤 | 💤 💤 💤 💤 💤 | – | 0 |  |
+| TikTok Newsroom (US) | A | 💤 | 💤 💤 💤 💤 💤 | – | 0 |  |
+| TikTok Newsroom (Bing-News-Feed) | A | ✅ | ✅ ✅ ✅ ✅ ✅ | 02.12. 17:00 | 4 |  |
+| The Verge | A | ✅ | ✅ ✅ ✅ ✅ ✅ | 05.12. 14:00 | 1 (davon 1 schon im letzten Lauf) |  |
+| t3n | A | ✅ | ✅ ✅ ✅ ✅ ✅ | 05.12. 13:45 | 3 (davon 3 schon im letzten Lauf) |  |
+| Meta Newsroom | B | ✅ | ✅ ✅ ✅ ✅ ✅ | 04.12. 16:00 | 4 (davon 4 schon im letzten Lauf) |  |
+| Meta for Business News | B | 💤 | 💤 💤 💤 💤 💤 | – | 0 |  |
+| WhatsApp Blog | B | 💤 | 💤 💤 💤 💤 💤 | – | 0 |  |
+| WABetaInfo | B | ✅ | ✅ ✅ ✅ ✅ ✅ | 05.12. 01:00 | 2 (davon 2 schon im letzten Lauf) |  |
+| TikTok for Business Blog | B | 💤 | 💤 💤 ✅ 💤 💤 | – | 0 |  |
+| YouTube Official Blog | B | ✅ | ✅ ✅ ✅ ✅ ✅ | 04.12. 22:40 | 1 (davon 1 schon im letzten Lauf) |  |
+| YouTube Creator Insider (Kanal-Feed) | B | 💤 | 💤 | 01.12. 15:42 | 0 |  |
+| Tubefilter | B | ✅ | ✅ ✅ ✅ ✅ ✅ | 05.12. 02:45 | 8 (davon 8 schon im letzten Lauf) |  |
+| TechCrunch (Social) | B | ✅ | ✅ ✅ ✅ ✅ ✅ | 04.12. 23:22 | 2 (davon 2 schon im letzten Lauf) |  |
+| Search Engine Roundtable | B | ✅ | ✅ ✅ ✅ ✅ ✅ | 04.12. 16:15 | 15 (davon 15 schon im letzten Lauf) |  |
+| onlinemarketing.de (Social Media) | B | ✅ | ✅ ✅ ✅ ✅ ✅ | 04.12. 12:17 | 2 (davon 2 schon im letzten Lauf) |  |
+| Dr. Web | B | ✅ | ✅ ✅ ✅ ✅ ✅ | 05.12. 12:57 | 1 (davon 1 schon im letzten Lauf) |  |
+| AllSocial | B | 💤 | 💤 💤 💤 💤 💤 | 30.11. 10:52 | 0 |  |
+| OMR | B | 💤 | 💤 💤 💤 💤 💤 | – | 0 |  |
+| Social Media Watchblog | B | 💤 | ✅ ✅ ✅ ✅ 💤 | 03.12. 14:23 | 0 |  |
+| WERSM | B | ✅ | ✅ ✅ ✅ ✅ ✅ | 04.12. 20:30 | 11 (davon 11 schon im letzten Lauf) |  |
+| Geekout by Matt Navarra | B | 💤 | 💤 💤 💤 💤 💤 | – | 0 |  |
+| Lindsey Gamble Newsletter | B | 💤 | 💤 💤 💤 💤 💤 | – | 0 |  |
+| Spotify Newsroom | C | 💤 | 💤 💤 💤 💤 💤 | 02.12. 17:45 | 0 |  |
+| Apple Music for Artists | C | 💤 | 💤 💤 💤 💤 💤 | – | 0 |  |
+| Hypebot | C | 💤 | 💤 💤 💤 💤 💤 | – | 0 |  |
+| Music Business Worldwide | C | ✅ | ✅ ✅ ✅ ✅ ✅ | 05.12. 09:20 | 5 (davon 5 schon im letzten Lauf) |  |
+| RouteNote Blog | C | ✅ | ✅ ✅ ✅ ✅ ✅ | 04.12. 16:13 | 5 (davon 5 schon im letzten Lauf) |  |
+| Sterling Sky Blog | C | 💤 | 💤 💤 💤 💤 💤 | 25.11. 06:00 | 0 |  |
+| Near Media | C | 💤 | 💤 💤 💤 💤 💤 | – | 0 |  |
+| Search Engine Journal (Local Search) | C | 💤 | 💤 💤 💤 💤 💤 | 28.10. 23:11 | 0 |  |
+| Search Engine Journal (Hauptfeed) | C | ✅ | ✅ ✅ ✅ ✅ ✅ | 05.12. 14:00 | 1 (davon 1 schon im letzten Lauf) |  |
+| Net Influencer | C | ✅ | ✅ ✅ ✅ ✅ ✅ | 04.12. 14:12 | 13 (davon 10 schon im letzten Lauf) |  |
+| 9to5Mac | C | ✅ | ✅ ✅ ✅ ✅ ✅ | 05.12. 13:47 | 5 (davon 5 schon im letzten Lauf) |  |
+| PPC Land | C | ✅ | ✅ ✅ ✅ ✅ ✅ | 05.12. 08:59 | 17 (davon 17 schon im letzten Lauf) |  |
+| Android Authority | C | ✅ | ✅ ✅ ✅ ✅ ✅ | 05.12. 13:00 | 8 (davon 8 schon im letzten Lauf) |  |
+| MacRumors | C | ✅ | ✅ ✅ ✅ ✅ ✅ | 05.12. 00:20 | 6 (davon 6 schon im letzten Lauf) |  |
 
 ## 2. Sofort-Warnungen (2 Läufe hintereinander ❄️ oder 🚫)
 
@@ -80,13 +81,13 @@ Bei breiten Quellen (filter) stehen nur Einträge zu den abgedeckten Plattformen
 
 ### TikTok Newsroom (Bing-News-Feed)
 
-- [nachtrag] 02.12. 17:00 · **Announcing the TikTok Awards US: The Ones Who Spark It, Hosted by Ariana Madix** – http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14101c297b4da7ab1a3c22842afdd4&url=https%3a%2f%2fnewsroom.tiktok.com%2ftiktok-awards-us-announcement%3flang%3den&c=601792777969915560&mkt=en-us
+- [nachtrag] 02.12. 17:00 · **Announcing the TikTok Awards US: The Ones Who Spark It, Hosted by Ariana Madix** – http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1412c07ecf497594ac65bded5b32b5&url=https%3a%2f%2fnewsroom.tiktok.com%2ftiktok-awards-us-announcement%3flang%3den&c=601792777969915560&mkt=en-us
   TikTok is the world's leading destination for short-form mobile videos. Our mission is to capture and present the world's creativity, knowledge, and moments that matter in everyday life. TikTok ...
-- [nachtrag] 01.12. 17:00 · **U.S. businesses on TikTok Shop see 84% year-over-year sales growth during Black Friday and Cyber Monday event** – http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14101c297b4da7ab1a3c22842afdd4&url=https%3a%2f%2fnewsroom.tiktok.com%2ftiktok-shop-sales-growth-black-friday-cyber-monday-event%3flang%3den&c=14663973815010617806&mkt=en-us
+- [nachtrag] 01.12. 17:00 · **U.S. businesses on TikTok Shop see 84% year-over-year sales growth during Black Friday and Cyber Monday event** – http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1412c07ecf497594ac65bded5b32b5&url=https%3a%2f%2fnewsroom.tiktok.com%2ftiktok-shop-sales-growth-black-friday-cyber-monday-event%3flang%3den&c=14663973815010617806&mkt=en-us
   TikTok is the world's leading destination for short-form mobile videos. Our mission is to capture and present the world's creativity, knowledge, and moments that matter in everyday life. TikTok ...
-- [nachtrag] 01.12. 17:00 · **Conheça os vencedores do TikTok Awards 2026** – http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14101c297b4da7ab1a3c22842afdd4&url=https%3a%2f%2fnewsroom.tiktok.com%2fvencedores-do-tiktok-awards-2026&c=1707790744753868921&mkt=en-us
+- [nachtrag] 01.12. 17:00 · **Conheça os vencedores do TikTok Awards 2026** – http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1412c07ecf497594ac65bded5b32b5&url=https%3a%2f%2fnewsroom.tiktok.com%2fvencedores-do-tiktok-awards-2026&c=1707790744753868921&mkt=en-us
   Com apresentação de Ana Paula Renault, Pedro Bonvivant, Gabb, e Natty Hills , a sexta edição da premiação reconheceu criadores em 12 categorias e contou com shows de Marina Sena e Lauana Prado Bruna ...
-- [nachtrag] 30.11. 17:00 · **It's TIIIIME! Mariah Carey brings the magic of Christmas to TikTok with Mariah Carey’s Christmastime LIVE** – http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14101c297b4da7ab1a3c22842afdd4&url=https%3a%2f%2fnewsroom.tiktok.com%2fits-tiiiime-mariah-carey-brings-the-magic-of-christmas-to-tiktok-with-mariah-careys-christmastime-live%3flang%3den&c=10858524906764407316&mkt=en-us
+- [nachtrag] 30.11. 17:00 · **It's TIIIIME! Mariah Carey brings the magic of Christmas to TikTok with Mariah Carey’s Christmastime LIVE** – http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1412c07ecf497594ac65bded5b32b5&url=https%3a%2f%2fnewsroom.tiktok.com%2fits-tiiiime-mariah-carey-brings-the-magic-of-christmas-to-tiktok-with-mariah-careys-christmastime-live%3flang%3den&c=10858524906764407316&mkt=en-us
   TikTok is the world's leading destination for short-form mobile videos. Our mission is to capture and present the world's creativity, knowledge, and moments that matter in everyday life. TikTok ...
 
 ### The Verge
@@ -198,11 +199,6 @@ Bei breiten Quellen (filter) stehen nur Einträge zu den abgedeckten Plattformen
   YouTube schließt Musik, die vollständig von KI erzeugt ist, von den Ausschüttungen aus seinen Abos aus. Der Videodienst von Google hat am 4. Dezember erklärt, die Änderung werde derzeit schrittweise eingeführt. Das Geld der zahlenden Hörer soll damit stärker …
   → komplett gespeichert: `seiten/artikel/2026-12-05_drweb_5fd9dfd028.md`
 
-### Social Media Watchblog
-
-- [48h] 03.12. 14:23 · **10 Jahre Medienwandel: Was aus meinen 99 Thesen von 2016 geworden ist** – https://www.socialmediawatchblog.de/10-jahre-medienwandel-was-aus-meinen-99-thesen-von-2016-geworden-ist/
-  Vor einer Dekade habe ich versucht, die Zukunft von Journalismus und Social Media vorherzusagen. Der Abgleich mit aktuellen Daten wie dem Digital News Report 2026 zeigt: Bei der Plattform-Ökonomie lag ich richtig, bei der Macht der Messenger komplett …
-
 ### WERSM
 
 - [48h] 04.12. 20:30 · **YouTube TV Raises Its Base Plan Price to $89.99** – https://wersm.com/youtube-tv-base-plan-price-increase/
@@ -281,6 +277,9 @@ Bei breiten Quellen (filter) stehen nur Einträge zu den abgedeckten Plattformen
   Advertisers spent an estimated $11.6 billion on creator content in 2026. A new Comscore analysis estimates that buying the same advertising exposure on linear television would have cost $61.6 billion, which puts the gap in equivalent media value at $50 …
 - [48h] 04.12. 13:36 · **What Is the Most Underrated Channel in Creator Marketing? 40 Industry Professionals Weigh In** – https://www.netinfluencer.com/what-is-the-most-underrated-channel-in-creator-marketing-40-industry-professionals-weigh-in/
   Creator marketing budgets remain concentrated on a small number of short-form video platforms, where reach is easiest to buy and report. Other channels get a smaller share of spending, even as creators build their businesses around newsletters, podcasts, …
+- [seite] (Datum im Artikel) · **Performance Marketing & Campaign Manager (a) 60 - 80 % CH Media · Zürich, Switzerland** – https://www.netinfluencer.com/jobs/performance-marketing-campaign-manager-a-60-80-at-ch-media/
+- [seite] (Datum im Artikel) · **Senior Social Media Manager (Dutch Speaking) Gospooky · Amsterdam, Aruba** – https://www.netinfluencer.com/jobs/senior-social-media-manager-dutch-speaking-at-gospooky/
+- [seite] (Datum im Artikel) · **Project Development Coordinator for Content Strategy City of New York · New York City, United States** – https://www.netinfluencer.com/jobs/project-development-coordinator-for-content-strategy-at-city-of-new-york/
 
 ### 9to5Mac
 
