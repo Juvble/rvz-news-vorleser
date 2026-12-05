@@ -1,5 +1,5 @@
 {
- "lauf": "2026-12-05T13:14:09.352877+00:00",
+ "lauf": "2026-12-05T13:21:56.588854+00:00",
  "quellen": [
   {
    "id": "smt_news",
@@ -60,6 +60,10 @@
     [
      "05.12.",
      "✅"
+    ],
+    [
+     "05.12.",
+     "✅"
     ]
    ]
   },
@@ -75,6 +79,10 @@
    "anzahl_im_feed": 20,
    "schon_gemeldet": 0,
    "verlauf": [
+    [
+     "05.12.",
+     "💤"
+    ],
     [
      "05.12.",
      "💤"
@@ -120,6 +128,10 @@
     [
      "05.12.",
      "✅"
+    ],
+    [
+     "05.12.",
+     "✅"
     ]
    ]
   },
@@ -133,9 +145,13 @@
    "status": "💤",
    "neuester": null,
    "links_auf_seite": 35,
-   "zeichen": 6652,
+   "zeichen": 6666,
    "schon_gemeldet": 0,
    "verlauf": [
+    [
+     "05.12.",
+     "💤"
+    ],
     [
      "05.12.",
      "💤"
@@ -174,6 +190,10 @@
     [
      "05.12.",
      "💤"
+    ],
+    [
+     "05.12.",
+     "💤"
     ]
    ]
   },
@@ -201,6 +221,10 @@
     [
      "05.12.",
      "💤"
+    ],
+    [
+     "05.12.",
+     "💤"
     ]
    ]
   },
@@ -211,36 +235,29 @@
    "test": false,
    "neu": [
     {
-     "titel": "The Year on TikTok 2026: The Moments We Already Miss",
-     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b140e42778f4c0b960c0e4798b1d4b1&url=https%3a%2f%2fnewsroom.tiktok.com%2fthe-year-on-tiktok-2026-the-moments-we-already-miss%3flang%3den&c=5179843064677218606&mkt=en-us",
-     "datum": "2026-12-03T16:00:00+00:00",
-     "text": "TikTok is the world's leading destination for short-form mobile videos. Our mission is to capture and present the world's creativity, knowledge, and moments that matter in everyday life. TikTok ...",
-     "art": "neu"
-    },
-    {
      "titel": "Announcing the TikTok Awards US: The Ones Who Spark It, Hosted by Ariana Madix",
-     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b140e42778f4c0b960c0e4798b1d4b1&url=https%3a%2f%2fnewsroom.tiktok.com%2ftiktok-awards-us-announcement%3flang%3den&c=601792777969915560&mkt=en-us",
+     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14101c297b4da7ab1a3c22842afdd4&url=https%3a%2f%2fnewsroom.tiktok.com%2ftiktok-awards-us-announcement%3flang%3den&c=601792777969915560&mkt=en-us",
      "datum": "2026-12-02T16:00:00+00:00",
      "text": "TikTok is the world's leading destination for short-form mobile videos. Our mission is to capture and present the world's creativity, knowledge, and moments that matter in everyday life. TikTok ...",
      "art": "nachtrag"
     },
     {
      "titel": "U.S. businesses on TikTok Shop see 84% year-over-year sales growth during Black Friday and Cyber Monday event",
-     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b140e42778f4c0b960c0e4798b1d4b1&url=https%3a%2f%2fnewsroom.tiktok.com%2ftiktok-shop-sales-growth-black-friday-cyber-monday-event%3flang%3den&c=14663973815010617806&mkt=en-us",
+     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14101c297b4da7ab1a3c22842afdd4&url=https%3a%2f%2fnewsroom.tiktok.com%2ftiktok-shop-sales-growth-black-friday-cyber-monday-event%3flang%3den&c=14663973815010617806&mkt=en-us",
      "datum": "2026-12-01T16:00:00+00:00",
      "text": "TikTok is the world's leading destination for short-form mobile videos. Our mission is to capture and present the world's creativity, knowledge, and moments that matter in everyday life. TikTok ...",
      "art": "nachtrag"
     },
     {
      "titel": "Conheça os vencedores do TikTok Awards 2026",
-     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b140e42778f4c0b960c0e4798b1d4b1&url=https%3a%2f%2fnewsroom.tiktok.com%2fvencedores-do-tiktok-awards-2026&c=1707790744753868921&mkt=en-us",
+     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14101c297b4da7ab1a3c22842afdd4&url=https%3a%2f%2fnewsroom.tiktok.com%2fvencedores-do-tiktok-awards-2026&c=1707790744753868921&mkt=en-us",
      "datum": "2026-12-01T16:00:00+00:00",
      "text": "Com apresentação de Ana Paula Renault, Pedro Bonvivant, Gabb, e Natty Hills , a sexta edição da premiação reconheceu criadores em 12 categorias e contou com shows de Marina Sena e Lauana Prado Bruna ...",
      "art": "nachtrag"
     },
     {
      "titel": "It's TIIIIME! Mariah Carey brings the magic of Christmas to TikTok with Mariah Carey’s Christmastime LIVE",
-     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b140e42778f4c0b960c0e4798b1d4b1&url=https%3a%2f%2fnewsroom.tiktok.com%2fits-tiiiime-mariah-carey-brings-the-magic-of-christmas-to-tiktok-with-mariah-careys-christmastime-live%3flang%3den&c=10858524906764407316&mkt=en-us",
+     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14101c297b4da7ab1a3c22842afdd4&url=https%3a%2f%2fnewsroom.tiktok.com%2fits-tiiiime-mariah-carey-brings-the-magic-of-christmas-to-tiktok-with-mariah-careys-christmastime-live%3flang%3den&c=10858524906764407316&mkt=en-us",
      "datum": "2026-11-30T16:00:00+00:00",
      "text": "TikTok is the world's leading destination for short-form mobile videos. Our mission is to capture and present the world's creativity, knowledge, and moments that matter in everyday life. TikTok ...",
      "art": "nachtrag"
@@ -248,10 +265,14 @@
    ],
    "hinweise": [],
    "status": "✅",
-   "neuester": "2026-12-03T16:00:00+00:00",
+   "neuester": "2026-12-02T16:00:00+00:00",
    "anzahl_im_feed": 12,
    "schon_gemeldet": 0,
    "verlauf": [
+    [
+     "05.12.",
+     "✅"
+    ],
     [
      "05.12.",
      "✅"
@@ -277,7 +298,8 @@
      "link": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
      "datum": "2026-12-04T21:42:36+00:00",
      "text": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas. The wheel Garcia stole was from …",
-     "art": "48h"
+     "art": "48h",
+     "datei": "seiten/artikel/2026-12-05_the_verge_47b82b52be.md"
     }
    ],
    "hinweise": [],
@@ -287,6 +309,10 @@
    "ausgefiltert": 0,
    "schon_gemeldet": 1,
    "verlauf": [
+    [
+     "05.12.",
+     "✅"
+    ],
     [
      "05.12.",
      "✅"
@@ -336,6 +362,10 @@
    "ausgefiltert": 0,
    "schon_gemeldet": 3,
    "verlauf": [
+    [
+     "05.12.",
+     "✅"
+    ],
     [
      "05.12.",
      "✅"
@@ -404,6 +434,10 @@
     [
      "05.12.",
      "✅"
+    ],
+    [
+     "05.12.",
+     "✅"
     ]
    ]
   },
@@ -431,6 +465,10 @@
     [
      "05.12.",
      "💤"
+    ],
+    [
+     "05.12.",
+     "💤"
     ]
    ]
   },
@@ -447,6 +485,10 @@
    "zeichen": 3523,
    "schon_gemeldet": 0,
    "verlauf": [
+    [
+     "05.12.",
+     "💤"
+    ],
     [
      "05.12.",
      "💤"
@@ -487,9 +529,13 @@
    "neuester": "2026-12-05T00:00:06+00:00",
    "anzahl_im_feed": 10,
    "links_auf_seite": 10,
-   "zeichen": 4580,
+   "zeichen": 4586,
    "schon_gemeldet": 2,
    "verlauf": [
+    [
+     "05.12.",
+     "✅"
+    ],
     [
      "05.12.",
      "✅"
@@ -509,27 +555,12 @@
    "name": "TikTok for Business Blog",
    "liste": "B",
    "test": false,
-   "neu": [
-    {
-     "titel": "Commercial Terms of Service",
-     "link": "https://ads.tiktok.com/i18n/official/policy/commercial-terms-of-service",
-     "datum": null,
-     "text": "",
-     "art": "seite"
-    },
-    {
-     "titel": "TikTok Partner Privacy Policy",
-     "link": "https://www.tiktok.com/legal/page/global/partner-privacy-policy/en",
-     "datum": null,
-     "text": "",
-     "art": "seite"
-    }
-   ],
+   "neu": [],
    "hinweise": [],
-   "status": "✅",
+   "status": "💤",
    "neuester": null,
-   "links_auf_seite": 20,
-   "zeichen": 6531,
+   "links_auf_seite": 18,
+   "zeichen": 6128,
    "schon_gemeldet": 0,
    "verlauf": [
     [
@@ -543,6 +574,10 @@
     [
      "05.12.",
      "✅"
+    ],
+    [
+     "05.12.",
+     "💤"
     ]
    ]
   },
@@ -568,6 +603,10 @@
    "zeichen": 7281,
    "schon_gemeldet": 1,
    "verlauf": [
+    [
+     "05.12.",
+     "✅"
+    ],
     [
      "05.12.",
      "✅"
@@ -662,6 +701,10 @@
     [
      "05.12.",
      "✅"
+    ],
+    [
+     "05.12.",
+     "✅"
     ]
    ]
   },
@@ -692,6 +735,10 @@
    "anzahl_im_feed": 20,
    "schon_gemeldet": 2,
    "verlauf": [
+    [
+     "05.12.",
+     "✅"
+    ],
     [
      "05.12.",
      "✅"
@@ -837,6 +884,10 @@
     [
      "05.12.",
      "✅"
+    ],
+    [
+     "05.12.",
+     "✅"
     ]
    ]
   },
@@ -880,6 +931,10 @@
     [
      "05.12.",
      "✅"
+    ],
+    [
+     "05.12.",
+     "✅"
     ]
    ]
   },
@@ -894,7 +949,8 @@
      "link": "https://www.drweb.de/youtube-ki-musik-abo-tantiemen/",
      "datum": "2026-12-04T22:45:52+00:00",
      "text": "YouTube schließt Musik, die vollständig von KI erzeugt ist, von den Ausschüttungen aus seinen Abos aus. Der Videodienst von Google hat am 4. Dezember erklärt, die Änderung werde derzeit schrittweise eingeführt. Das Geld der zahlenden Hörer soll damit stärker …",
-     "art": "48h"
+     "art": "48h",
+     "datei": "seiten/artikel/2026-12-05_drweb_5fd9dfd028.md"
     }
    ],
    "hinweise": [],
@@ -904,6 +960,10 @@
    "ausgefiltert": 0,
    "schon_gemeldet": 1,
    "verlauf": [
+    [
+     "05.12.",
+     "✅"
+    ],
     [
      "05.12.",
      "✅"
@@ -930,6 +990,10 @@
    "anzahl_im_feed": 15,
    "schon_gemeldet": 0,
    "verlauf": [
+    [
+     "05.12.",
+     "💤"
+    ],
     [
      "05.12.",
      "💤"
@@ -969,6 +1033,10 @@
     [
      "05.12.",
      "💤"
+    ],
+    [
+     "05.12.",
+     "💤"
     ]
    ]
   },
@@ -992,6 +1060,10 @@
    "anzahl_im_feed": 15,
    "schon_gemeldet": 1,
    "verlauf": [
+    [
+     "05.12.",
+     "✅"
+    ],
     [
      "05.12.",
      "✅"
@@ -1108,6 +1180,10 @@
     [
      "05.12.",
      "✅"
+    ],
+    [
+     "05.12.",
+     "✅"
     ]
    ]
   },
@@ -1131,6 +1207,10 @@
    },
    "schon_gemeldet": 0,
    "verlauf": [
+    [
+     "05.12.",
+     "💤"
+    ],
     [
      "05.12.",
      "💤"
@@ -1176,6 +1256,10 @@
     [
      "05.12.",
      "💤"
+    ],
+    [
+     "05.12.",
+     "💤"
     ]
    ]
   },
@@ -1191,6 +1275,10 @@
    "anzahl_im_feed": 10,
    "schon_gemeldet": 0,
    "verlauf": [
+    [
+     "05.12.",
+     "💤"
+    ],
     [
      "05.12.",
      "💤"
@@ -1229,6 +1317,10 @@
     [
      "05.12.",
      "💤"
+    ],
+    [
+     "05.12.",
+     "💤"
     ]
    ]
   },
@@ -1245,6 +1337,10 @@
    "zeichen": 4442,
    "schon_gemeldet": 0,
    "verlauf": [
+    [
+     "05.12.",
+     "💤"
+    ],
     [
      "05.12.",
      "💤"
@@ -1319,6 +1415,10 @@
     [
      "05.12.",
      "✅"
+    ],
+    [
+     "05.12.",
+     "✅"
     ]
    ]
   },
@@ -1381,6 +1481,10 @@
     [
      "05.12.",
      "✅"
+    ],
+    [
+     "05.12.",
+     "✅"
     ]
    ]
   },
@@ -1398,6 +1502,10 @@
    "zeichen": 6782,
    "schon_gemeldet": 0,
    "verlauf": [
+    [
+     "05.12.",
+     "💤"
+    ],
     [
      "05.12.",
      "💤"
@@ -1436,6 +1544,10 @@
     [
      "05.12.",
      "💤"
+    ],
+    [
+     "05.12.",
+     "💤"
     ]
    ]
   },
@@ -1451,6 +1563,10 @@
    "anzahl_im_feed": 20,
    "schon_gemeldet": 0,
    "verlauf": [
+    [
+     "05.12.",
+     "💤"
+    ],
     [
      "05.12.",
      "💤"
@@ -1486,6 +1602,10 @@
    "ausgefiltert": 0,
    "schon_gemeldet": 1,
    "verlauf": [
+    [
+     "05.12.",
+     "✅"
+    ],
     [
      "05.12.",
      "✅"
@@ -1582,9 +1702,13 @@
    "neuester": "2026-12-04T13:12:45+00:00",
    "anzahl_im_feed": 10,
    "links_auf_seite": 48,
-   "zeichen": 8701,
+   "zeichen": 8705,
    "schon_gemeldet": 10,
    "verlauf": [
+    [
+     "05.12.",
+     "✅"
+    ],
     [
      "05.12.",
      "✅"
@@ -1648,6 +1772,10 @@
    "ausgefiltert": 0,
    "schon_gemeldet": 5,
    "verlauf": [
+    [
+     "05.12.",
+     "✅"
+    ],
     [
      "05.12.",
      "✅"
@@ -1806,6 +1934,10 @@
     [
      "05.12.",
      "✅"
+    ],
+    [
+     "05.12.",
+     "✅"
     ]
    ]
   },
@@ -1820,56 +1952,64 @@
      "link": "https://www.androidauthority.com/android-auto-youtube-app-3743098/",
      "datum": "2026-12-04T19:09:28+00:00",
      "text": "The background audio feature is missing, at least for now.",
-     "art": "48h"
+     "art": "48h",
+     "datei": "seiten/artikel/2026-12-05_androidauthority_4656a30169.md"
     },
     {
      "titel": "Save to Spotify could soon support sharing your imports with other users",
      "link": "https://www.androidauthority.com/save-to-spotify-sharing-3743079/",
      "datum": "2026-12-04T18:53:38+00:00",
      "text": "But will it ever support music uploads?",
-     "art": "48h"
+     "art": "48h",
+     "datei": "seiten/artikel/2026-12-05_androidauthority_1782748618.md"
     },
     {
      "titel": "Android 17 breaks Ray-Ban Meta calls on some phones",
      "link": "https://www.androidauthority.com/ray-ban-meta-android-17-calling-issues-3743027/",
      "datum": "2026-12-04T13:29:08+00:00",
      "text": "One phone maker already has a fix lined up for December.",
-     "art": "48h"
+     "art": "48h",
+     "datei": "seiten/artikel/2026-12-05_androidauthority_72de363e86.md"
     },
     {
      "titel": "Google Maps has an AI road trip planner — here’s how to use it",
      "link": "https://www.androidauthority.com/google-maps-ask-maps-ai-road-trip-planner-guide-3741364/",
      "datum": "2026-12-04T10:00:06+00:00",
      "text": "Ask Maps is proving to be a worthy companion to bring along on road trips.",
-     "art": "48h"
+     "art": "48h",
+     "datei": "seiten/artikel/2026-12-05_androidauthority_2f34f68515.md"
     },
     {
      "titel": "Spotify won’t introduce you to your Wrapped Audio Twin, so fans are doing it themselves",
      "link": "https://www.androidauthority.com/spotify-wrapped-2026-audio-twin-find-match-fan-sites-3742856/",
      "datum": "2026-12-04T05:22:51+00:00",
      "text": "Wrapped 2026 gives you a musical twin, and now fan-made sites claim they can help you get in touch with yours.",
-     "art": "48h"
+     "art": "48h",
+     "datei": "seiten/artikel/2026-12-05_androidauthority_cc1eaf6ed2.md"
     },
     {
      "titel": "Spotify is working on 14 custom app icons, and some could change with the sun",
      "link": "https://www.androidauthority.com/spotify-custom-icons-3742817/",
      "datum": "2026-12-03T22:07:51+00:00",
      "text": "Unfortunately, these might be restricted to Premium subscribers.",
-     "art": "48h"
+     "art": "48h",
+     "datei": "seiten/artikel/2026-12-05_androidauthority_69bdeb1262.md"
     },
     {
      "titel": "Meta says Muse could expand to watches, home devices, and a phone-like device",
      "link": "https://www.androidauthority.com/meta-open-to-phone-like-device-muse-3742776/",
      "datum": "2026-12-03T18:44:33+00:00",
      "text": "The new Muse Charm gives the AI agent a small screen, but Meta's CTO is open to a larger device.",
-     "art": "48h"
+     "art": "48h",
+     "datei": "seiten/artikel/2026-12-05_androidauthority_6125083fdf.md"
     },
     {
      "titel": "YouTube TV raises its base plan to $89.99 per month",
      "link": "https://www.androidauthority.com/youtube-tv-base-plan-price-hike-3742750/",
      "datum": "2026-12-03T17:40:04+00:00",
      "text": "YouTube TV’s base plan is getting more expensive, but genre plans are safe.",
-     "art": "48h"
+     "art": "48h",
+     "datei": "seiten/artikel/2026-12-05_androidauthority_f585b700c6.md"
     }
    ],
    "hinweise": [],
@@ -1879,6 +2019,10 @@
    "ausgefiltert": 0,
    "schon_gemeldet": 8,
    "verlauf": [
+    [
+     "05.12.",
+     "✅"
+    ],
     [
      "05.12.",
      "✅"
@@ -1949,6 +2093,10 @@
    "ausgefiltert": 0,
    "schon_gemeldet": 6,
    "verlauf": [
+    [
+     "05.12.",
+     "✅"
+    ],
     [
      "05.12.",
      "✅"

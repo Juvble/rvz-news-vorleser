@@ -1,4 +1,4 @@
-# RVZ Vorleser – 05.12.2026, 14:14 Uhr (Berlin)
+# RVZ Vorleser – 05.12.2026, 14:21 Uhr (Berlin)
 
 Alle Quellen wurden vollständig gelesen (kein 40.000-Zeichen-Limit, Seiten mit echtem Browser).
 „neu“ = erstmals gesehen und jünger als 48 Std. · „48h“ = stand schon im letzten Lauf, ist aber noch jünger als 48 Std. (Sicherheits-Überlappung) · „nachtrag“ = erstmals gesehen, älter als 48 Std. · „seite“ = neuer Link auf der Webseite (Datum steht im Artikel)
@@ -8,46 +8,46 @@ Bei breiten Quellen (filter) stehen nur Einträge zu den abgedeckten Plattformen
 
 | Quelle | Liste | Status | Verlauf (7 Läufe) | Neuester Eintrag | Neu | Hinweis |
 |---|---|---|---|---|---|---|
-| Social Media Today (Hauptfeed) | A | ✅ | ✅ ✅ ✅ | 03.12. 23:27 | 5 (davon 5 schon im letzten Lauf) |  |
-| Social Media Today (Instagram-Feed) | A | 💤 | 💤 💤 💤 | 03.12. 00:52 | 0 |  |
-| Social Media Today (TikTok-Feed) | A | ✅ | ✅ ✅ ✅ | 03.12. 23:27 | 1 (davon 1 schon im letzten Lauf) |  |
-| Social Media Today (Startseite) | A | 💤 | 💤 💤 💤 | – | 0 |  |
-| Instagram Blog | A | 💤 | 💤 💤 💤 | – | 0 |  |
-| TikTok Newsroom (US) | A | 💤 | 💤 💤 💤 | – | 0 |  |
-| TikTok Newsroom (Bing-News-Feed) | A | ✅ | ✅ ✅ ✅ | 03.12. 17:00 | 5 |  |
-| The Verge | A | ✅ | ✅ ✅ ✅ | 05.12. 14:00 | 1 (davon 1 schon im letzten Lauf) |  |
-| t3n | A | ✅ | ✅ ✅ ✅ | 05.12. 13:45 | 3 (davon 3 schon im letzten Lauf) |  |
-| Meta Newsroom | B | ✅ | ✅ ✅ ✅ | 04.12. 16:00 | 4 (davon 4 schon im letzten Lauf) |  |
-| Meta for Business News | B | 💤 | 💤 💤 💤 | – | 0 |  |
-| WhatsApp Blog | B | 💤 | 💤 💤 💤 | – | 0 |  |
-| WABetaInfo | B | ✅ | ✅ ✅ ✅ | 05.12. 01:00 | 2 (davon 2 schon im letzten Lauf) |  |
-| TikTok for Business Blog | B | ✅ | 💤 💤 ✅ | – | 2 |  |
-| YouTube Official Blog | B | ✅ | ✅ ✅ ✅ | 04.12. 22:40 | 1 (davon 1 schon im letzten Lauf) |  |
-| Tubefilter | B | ✅ | ✅ ✅ ✅ | 05.12. 02:45 | 8 (davon 8 schon im letzten Lauf) |  |
-| TechCrunch (Social) | B | ✅ | ✅ ✅ ✅ | 04.12. 23:22 | 2 (davon 2 schon im letzten Lauf) |  |
-| Search Engine Roundtable | B | ✅ | ✅ ✅ ✅ | 04.12. 16:15 | 15 (davon 15 schon im letzten Lauf) |  |
-| onlinemarketing.de (Social Media) | B | ✅ | ✅ ✅ ✅ | 04.12. 12:17 | 2 (davon 2 schon im letzten Lauf) |  |
-| Dr. Web | B | ✅ | ✅ ✅ ✅ | 05.12. 12:57 | 1 (davon 1 schon im letzten Lauf) |  |
-| AllSocial | B | 💤 | 💤 💤 💤 | 30.11. 10:52 | 0 |  |
-| OMR | B | 💤 | 💤 💤 💤 | – | 0 |  |
-| Social Media Watchblog | B | ✅ | ✅ ✅ ✅ | 03.12. 14:23 | 1 (davon 1 schon im letzten Lauf) |  |
-| WERSM | B | ✅ | ✅ ✅ ✅ | 04.12. 20:30 | 11 (davon 11 schon im letzten Lauf) |  |
-| Geekout by Matt Navarra | B | 💤 | 💤 💤 💤 | – | 0 |  |
-| Lindsey Gamble Newsletter | B | 💤 | 💤 💤 💤 | – | 0 |  |
-| Spotify Newsroom | C | 💤 | 💤 💤 💤 | 02.12. 17:45 | 0 |  |
-| Apple Music for Artists | C | 💤 | 💤 💤 💤 | – | 0 |  |
-| Hypebot | C | 💤 | 💤 💤 💤 | – | 0 |  |
-| Music Business Worldwide | C | ✅ | ✅ ✅ ✅ | 05.12. 09:20 | 5 (davon 5 schon im letzten Lauf) |  |
-| RouteNote Blog | C | ✅ | ✅ ✅ ✅ | 04.12. 16:13 | 5 (davon 5 schon im letzten Lauf) |  |
-| Sterling Sky Blog | C | 💤 | 💤 💤 💤 | 25.11. 06:00 | 0 |  |
-| Near Media | C | 💤 | 💤 💤 💤 | – | 0 |  |
-| Search Engine Journal (Local Search) | C | 💤 | 💤 💤 💤 | 28.10. 23:11 | 0 |  |
-| Search Engine Journal (Hauptfeed) | C | ✅ | ✅ ✅ ✅ | 05.12. 14:00 | 1 (davon 1 schon im letzten Lauf) |  |
-| Net Influencer | C | ✅ | ✅ ✅ ✅ | 04.12. 14:12 | 10 (davon 10 schon im letzten Lauf) |  |
-| 9to5Mac | C | ✅ | ✅ ✅ ✅ | 05.12. 13:47 | 5 (davon 5 schon im letzten Lauf) |  |
-| PPC Land | C | ✅ | ✅ ✅ ✅ | 05.12. 08:59 | 17 (davon 17 schon im letzten Lauf) |  |
-| Android Authority | C | ✅ | ✅ ✅ ✅ | 05.12. 13:00 | 8 (davon 8 schon im letzten Lauf) |  |
-| MacRumors | C | ✅ | ✅ ✅ ✅ | 05.12. 00:20 | 6 (davon 6 schon im letzten Lauf) |  |
+| Social Media Today (Hauptfeed) | A | ✅ | ✅ ✅ ✅ ✅ | 03.12. 23:27 | 5 (davon 5 schon im letzten Lauf) |  |
+| Social Media Today (Instagram-Feed) | A | 💤 | 💤 💤 💤 💤 | 03.12. 00:52 | 0 |  |
+| Social Media Today (TikTok-Feed) | A | ✅ | ✅ ✅ ✅ ✅ | 03.12. 23:27 | 1 (davon 1 schon im letzten Lauf) |  |
+| Social Media Today (Startseite) | A | 💤 | 💤 💤 💤 💤 | – | 0 |  |
+| Instagram Blog | A | 💤 | 💤 💤 💤 💤 | – | 0 |  |
+| TikTok Newsroom (US) | A | 💤 | 💤 💤 💤 💤 | – | 0 |  |
+| TikTok Newsroom (Bing-News-Feed) | A | ✅ | ✅ ✅ ✅ ✅ | 02.12. 17:00 | 4 |  |
+| The Verge | A | ✅ | ✅ ✅ ✅ ✅ | 05.12. 14:00 | 1 (davon 1 schon im letzten Lauf) |  |
+| t3n | A | ✅ | ✅ ✅ ✅ ✅ | 05.12. 13:45 | 3 (davon 3 schon im letzten Lauf) |  |
+| Meta Newsroom | B | ✅ | ✅ ✅ ✅ ✅ | 04.12. 16:00 | 4 (davon 4 schon im letzten Lauf) |  |
+| Meta for Business News | B | 💤 | 💤 💤 💤 💤 | – | 0 |  |
+| WhatsApp Blog | B | 💤 | 💤 💤 💤 💤 | – | 0 |  |
+| WABetaInfo | B | ✅ | ✅ ✅ ✅ ✅ | 05.12. 01:00 | 2 (davon 2 schon im letzten Lauf) |  |
+| TikTok for Business Blog | B | 💤 | 💤 💤 ✅ 💤 | – | 0 |  |
+| YouTube Official Blog | B | ✅ | ✅ ✅ ✅ ✅ | 04.12. 22:40 | 1 (davon 1 schon im letzten Lauf) |  |
+| Tubefilter | B | ✅ | ✅ ✅ ✅ ✅ | 05.12. 02:45 | 8 (davon 8 schon im letzten Lauf) |  |
+| TechCrunch (Social) | B | ✅ | ✅ ✅ ✅ ✅ | 04.12. 23:22 | 2 (davon 2 schon im letzten Lauf) |  |
+| Search Engine Roundtable | B | ✅ | ✅ ✅ ✅ ✅ | 04.12. 16:15 | 15 (davon 15 schon im letzten Lauf) |  |
+| onlinemarketing.de (Social Media) | B | ✅ | ✅ ✅ ✅ ✅ | 04.12. 12:17 | 2 (davon 2 schon im letzten Lauf) |  |
+| Dr. Web | B | ✅ | ✅ ✅ ✅ ✅ | 05.12. 12:57 | 1 (davon 1 schon im letzten Lauf) |  |
+| AllSocial | B | 💤 | 💤 💤 💤 💤 | 30.11. 10:52 | 0 |  |
+| OMR | B | 💤 | 💤 💤 💤 💤 | – | 0 |  |
+| Social Media Watchblog | B | ✅ | ✅ ✅ ✅ ✅ | 03.12. 14:23 | 1 (davon 1 schon im letzten Lauf) |  |
+| WERSM | B | ✅ | ✅ ✅ ✅ ✅ | 04.12. 20:30 | 11 (davon 11 schon im letzten Lauf) |  |
+| Geekout by Matt Navarra | B | 💤 | 💤 💤 💤 💤 | – | 0 |  |
+| Lindsey Gamble Newsletter | B | 💤 | 💤 💤 💤 💤 | – | 0 |  |
+| Spotify Newsroom | C | 💤 | 💤 💤 💤 💤 | 02.12. 17:45 | 0 |  |
+| Apple Music for Artists | C | 💤 | 💤 💤 💤 💤 | – | 0 |  |
+| Hypebot | C | 💤 | 💤 💤 💤 💤 | – | 0 |  |
+| Music Business Worldwide | C | ✅ | ✅ ✅ ✅ ✅ | 05.12. 09:20 | 5 (davon 5 schon im letzten Lauf) |  |
+| RouteNote Blog | C | ✅ | ✅ ✅ ✅ ✅ | 04.12. 16:13 | 5 (davon 5 schon im letzten Lauf) |  |
+| Sterling Sky Blog | C | 💤 | 💤 💤 💤 💤 | 25.11. 06:00 | 0 |  |
+| Near Media | C | 💤 | 💤 💤 💤 💤 | – | 0 |  |
+| Search Engine Journal (Local Search) | C | 💤 | 💤 💤 💤 💤 | 28.10. 23:11 | 0 |  |
+| Search Engine Journal (Hauptfeed) | C | ✅ | ✅ ✅ ✅ ✅ | 05.12. 14:00 | 1 (davon 1 schon im letzten Lauf) |  |
+| Net Influencer | C | ✅ | ✅ ✅ ✅ ✅ | 04.12. 14:12 | 10 (davon 10 schon im letzten Lauf) |  |
+| 9to5Mac | C | ✅ | ✅ ✅ ✅ ✅ | 05.12. 13:47 | 5 (davon 5 schon im letzten Lauf) |  |
+| PPC Land | C | ✅ | ✅ ✅ ✅ ✅ | 05.12. 08:59 | 17 (davon 17 schon im letzten Lauf) |  |
+| Android Authority | C | ✅ | ✅ ✅ ✅ ✅ | 05.12. 13:00 | 8 (davon 8 schon im letzten Lauf) |  |
+| MacRumors | C | ✅ | ✅ ✅ ✅ ✅ | 05.12. 00:20 | 6 (davon 6 schon im letzten Lauf) |  |
 
 ## 2. Sofort-Warnungen (2 Läufe hintereinander ❄️ oder 🚫)
 
@@ -80,21 +80,20 @@ Bei breiten Quellen (filter) stehen nur Einträge zu den abgedeckten Plattformen
 
 ### TikTok Newsroom (Bing-News-Feed)
 
-- [neu] 03.12. 17:00 · **The Year on TikTok 2026: The Moments We Already Miss** – http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b140e42778f4c0b960c0e4798b1d4b1&url=https%3a%2f%2fnewsroom.tiktok.com%2fthe-year-on-tiktok-2026-the-moments-we-already-miss%3flang%3den&c=5179843064677218606&mkt=en-us
+- [nachtrag] 02.12. 17:00 · **Announcing the TikTok Awards US: The Ones Who Spark It, Hosted by Ariana Madix** – http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14101c297b4da7ab1a3c22842afdd4&url=https%3a%2f%2fnewsroom.tiktok.com%2ftiktok-awards-us-announcement%3flang%3den&c=601792777969915560&mkt=en-us
   TikTok is the world's leading destination for short-form mobile videos. Our mission is to capture and present the world's creativity, knowledge, and moments that matter in everyday life. TikTok ...
-- [nachtrag] 02.12. 17:00 · **Announcing the TikTok Awards US: The Ones Who Spark It, Hosted by Ariana Madix** – http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b140e42778f4c0b960c0e4798b1d4b1&url=https%3a%2f%2fnewsroom.tiktok.com%2ftiktok-awards-us-announcement%3flang%3den&c=601792777969915560&mkt=en-us
+- [nachtrag] 01.12. 17:00 · **U.S. businesses on TikTok Shop see 84% year-over-year sales growth during Black Friday and Cyber Monday event** – http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14101c297b4da7ab1a3c22842afdd4&url=https%3a%2f%2fnewsroom.tiktok.com%2ftiktok-shop-sales-growth-black-friday-cyber-monday-event%3flang%3den&c=14663973815010617806&mkt=en-us
   TikTok is the world's leading destination for short-form mobile videos. Our mission is to capture and present the world's creativity, knowledge, and moments that matter in everyday life. TikTok ...
-- [nachtrag] 01.12. 17:00 · **U.S. businesses on TikTok Shop see 84% year-over-year sales growth during Black Friday and Cyber Monday event** – http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b140e42778f4c0b960c0e4798b1d4b1&url=https%3a%2f%2fnewsroom.tiktok.com%2ftiktok-shop-sales-growth-black-friday-cyber-monday-event%3flang%3den&c=14663973815010617806&mkt=en-us
-  TikTok is the world's leading destination for short-form mobile videos. Our mission is to capture and present the world's creativity, knowledge, and moments that matter in everyday life. TikTok ...
-- [nachtrag] 01.12. 17:00 · **Conheça os vencedores do TikTok Awards 2026** – http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b140e42778f4c0b960c0e4798b1d4b1&url=https%3a%2f%2fnewsroom.tiktok.com%2fvencedores-do-tiktok-awards-2026&c=1707790744753868921&mkt=en-us
+- [nachtrag] 01.12. 17:00 · **Conheça os vencedores do TikTok Awards 2026** – http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14101c297b4da7ab1a3c22842afdd4&url=https%3a%2f%2fnewsroom.tiktok.com%2fvencedores-do-tiktok-awards-2026&c=1707790744753868921&mkt=en-us
   Com apresentação de Ana Paula Renault, Pedro Bonvivant, Gabb, e Natty Hills , a sexta edição da premiação reconheceu criadores em 12 categorias e contou com shows de Marina Sena e Lauana Prado Bruna ...
-- [nachtrag] 30.11. 17:00 · **It's TIIIIME! Mariah Carey brings the magic of Christmas to TikTok with Mariah Carey’s Christmastime LIVE** – http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b140e42778f4c0b960c0e4798b1d4b1&url=https%3a%2f%2fnewsroom.tiktok.com%2fits-tiiiime-mariah-carey-brings-the-magic-of-christmas-to-tiktok-with-mariah-careys-christmastime-live%3flang%3den&c=10858524906764407316&mkt=en-us
+- [nachtrag] 30.11. 17:00 · **It's TIIIIME! Mariah Carey brings the magic of Christmas to TikTok with Mariah Carey’s Christmastime LIVE** – http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14101c297b4da7ab1a3c22842afdd4&url=https%3a%2f%2fnewsroom.tiktok.com%2fits-tiiiime-mariah-carey-brings-the-magic-of-christmas-to-tiktok-with-mariah-careys-christmastime-live%3flang%3den&c=10858524906764407316&mkt=en-us
   TikTok is the world's leading destination for short-form mobile videos. Our mission is to capture and present the world's creativity, knowledge, and moments that matter in everyday life. TikTok ...
 
 ### The Verge
 
 - [48h] 04.12. 22:42 · **Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook** – https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook
   Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas. The wheel Garcia stole was from …
+  → komplett gespeichert: `seiten/artikel/2026-12-05_the_verge_47b82b52be.md`
 
 ### t3n
 
@@ -122,11 +121,6 @@ Bei breiten Quellen (filter) stehen nur Einträge zu den abgedeckten Plattformen
   WhatsApp is introducing a new toolbar that lets users improve descriptions for their group chats. It is possible to format text, create lists, and add hyperlinks from the group description editor. With this feature, users can finally make their group …
 - [48h] 04.12. 01:00 · **WhatsApp is rolling out in-chat location requests on Android** – https://wabetainfo.com/whatsapp-is-rolling-out-in-chat-location-requests-on-android/
   WhatsApp is introducing a feature that lets users ask their contacts to share their location. Instead of sending a text message to remind someone to share where they are, it is possible to send a location request. WhatsApp adds a message to the chat …
-
-### TikTok for Business Blog
-
-- [seite] (Datum im Artikel) · **Commercial Terms of Service** – https://ads.tiktok.com/i18n/official/policy/commercial-terms-of-service
-- [seite] (Datum im Artikel) · **TikTok Partner Privacy Policy** – https://www.tiktok.com/legal/page/global/partner-privacy-policy/en
 
 ### YouTube Official Blog
 
@@ -202,6 +196,7 @@ Bei breiten Quellen (filter) stehen nur Einträge zu den abgedeckten Plattformen
 
 - [48h] 04.12. 23:45 · **YouTube streicht Abo-Tantiemen für vollständig KI-erzeugte Musik** – https://www.drweb.de/youtube-ki-musik-abo-tantiemen/
   YouTube schließt Musik, die vollständig von KI erzeugt ist, von den Ausschüttungen aus seinen Abos aus. Der Videodienst von Google hat am 4. Dezember erklärt, die Änderung werde derzeit schrittweise eingeführt. Das Geld der zahlenden Hörer soll damit stärker …
+  → komplett gespeichert: `seiten/artikel/2026-12-05_drweb_5fd9dfd028.md`
 
 ### Social Media Watchblog
 
@@ -341,20 +336,28 @@ Bei breiten Quellen (filter) stehen nur Einträge zu den abgedeckten Plattformen
 
 - [48h] 04.12. 20:09 · **Official YouTube app begins rolling out on Android Auto** – https://www.androidauthority.com/android-auto-youtube-app-3743098/
   The background audio feature is missing, at least for now.
+  → komplett gespeichert: `seiten/artikel/2026-12-05_androidauthority_4656a30169.md`
 - [48h] 04.12. 19:53 · **Save to Spotify could soon support sharing your imports with other users** – https://www.androidauthority.com/save-to-spotify-sharing-3743079/
   But will it ever support music uploads?
+  → komplett gespeichert: `seiten/artikel/2026-12-05_androidauthority_1782748618.md`
 - [48h] 04.12. 14:29 · **Android 17 breaks Ray-Ban Meta calls on some phones** – https://www.androidauthority.com/ray-ban-meta-android-17-calling-issues-3743027/
   One phone maker already has a fix lined up for December.
+  → komplett gespeichert: `seiten/artikel/2026-12-05_androidauthority_72de363e86.md`
 - [48h] 04.12. 11:00 · **Google Maps has an AI road trip planner — here’s how to use it** – https://www.androidauthority.com/google-maps-ask-maps-ai-road-trip-planner-guide-3741364/
   Ask Maps is proving to be a worthy companion to bring along on road trips.
+  → komplett gespeichert: `seiten/artikel/2026-12-05_androidauthority_2f34f68515.md`
 - [48h] 04.12. 06:22 · **Spotify won’t introduce you to your Wrapped Audio Twin, so fans are doing it themselves** – https://www.androidauthority.com/spotify-wrapped-2026-audio-twin-find-match-fan-sites-3742856/
   Wrapped 2026 gives you a musical twin, and now fan-made sites claim they can help you get in touch with yours.
+  → komplett gespeichert: `seiten/artikel/2026-12-05_androidauthority_cc1eaf6ed2.md`
 - [48h] 03.12. 23:07 · **Spotify is working on 14 custom app icons, and some could change with the sun** – https://www.androidauthority.com/spotify-custom-icons-3742817/
   Unfortunately, these might be restricted to Premium subscribers.
+  → komplett gespeichert: `seiten/artikel/2026-12-05_androidauthority_69bdeb1262.md`
 - [48h] 03.12. 19:44 · **Meta says Muse could expand to watches, home devices, and a phone-like device** – https://www.androidauthority.com/meta-open-to-phone-like-device-muse-3742776/
   The new Muse Charm gives the AI agent a small screen, but Meta's CTO is open to a larger device.
+  → komplett gespeichert: `seiten/artikel/2026-12-05_androidauthority_6125083fdf.md`
 - [48h] 03.12. 18:40 · **YouTube TV raises its base plan to $89.99 per month** – https://www.androidauthority.com/youtube-tv-base-plan-price-hike-3742750/
   YouTube TV’s base plan is getting more expensive, but genre plans are safe.
+  → komplett gespeichert: `seiten/artikel/2026-12-05_androidauthority_f585b700c6.md`
 
 ### MacRumors
 
