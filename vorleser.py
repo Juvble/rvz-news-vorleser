@@ -165,7 +165,13 @@ class Browser:
             text_links = seite.evaluate(
                 """() => {
                     document.querySelectorAll('a[href]').forEach(a => {
-                        const h = a.href, t = (a.innerText || '').trim();
+                        let h = a.href;
+                        try {
+                            const u = new URL(h);
+                            [...u.searchParams.keys()].filter(k => k.startsWith('utm_')).forEach(k => u.searchParams.delete(k));
+                            h = u.toString();
+                        } catch (e) {}
+                        const t = (a.innerText || '').trim();
                         if (h.startsWith('http') && t && !t.includes(h) && !a.dataset.rvz) {
                             a.dataset.rvz = '1';
                             a.insertAdjacentText('beforeend', ' (' + h + ')');
