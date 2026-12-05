@@ -11,6 +11,8 @@
 #   neueste_ausgabe  Muster für Links: es wird der neueste passende Link geöffnet und
 #             komplett gespeichert (z. B. die neueste Geekout-Ausgabe)
 #   taeglich  true = Quelle postet normalerweise täglich (für den Frische-Check, 48 Stunden)
+#   artikel_speichern  true = neue Artikel dieser Quelle komplett speichern (seiten/artikel/, 14 Tage),
+#             weil der Radar die Artikelseiten selbst nicht öffnen kann
 #   filter    true = breite Quelle: nur Einträge zu den abgedeckten Plattformen behalten
 #   test      true = Feed ist neu und wird erst getestet (noch nicht in der Quellenliste freigegeben)
 #
@@ -41,10 +43,12 @@ quellen:
     name: Instagram Blog
     liste: A
     seite: https://about.instagram.com/blog
+    artikel_speichern: true
   - id: tiktok_newsroom
     name: TikTok Newsroom (US)
     liste: A
     seite: https://newsroom.tiktok.com/en-us
+    artikel_speichern: true
   - id: tiktok_newsroom_bing
     name: TikTok Newsroom (Bing-News-Feed)
     liste: A
@@ -54,6 +58,7 @@ quellen:
     liste: A
     feed: https://www.theverge.com/rss/index.xml
     filter: true
+    artikel_speichern: true
   - id: t3n
     name: t3n
     liste: A
@@ -70,10 +75,12 @@ quellen:
     name: Meta for Business News
     liste: B
     seite: https://www.facebook.com/business/news
+    artikel_speichern: true
   - id: whatsapp_blog
     name: WhatsApp Blog
     liste: B
     seite: https://blog.whatsapp.com/
+    artikel_speichern: true
   - id: wabetainfo
     name: WABetaInfo
     liste: B
@@ -115,6 +122,7 @@ quellen:
     liste: B
     feed: https://www.drweb.de/feed/
     filter: true
+    artikel_speichern: true
   - id: allsocial
     name: AllSocial
     liste: B
@@ -150,6 +158,7 @@ quellen:
     name: Spotify Newsroom
     liste: C
     feed: https://newsroom.spotify.com/feed/
+    artikel_speichern: true
   - id: apple_music_artists
     name: Apple Music for Artists
     liste: C
@@ -210,6 +219,7 @@ quellen:
     feed: https://www.androidauthority.com/feed/
     taeglich: true
     filter: true
+    artikel_speichern: true
   - id: macrumors
     name: MacRumors
     liste: C

@@ -19,6 +19,7 @@ Status je Quelle:
 
 from __future__ import annotations
 
+import hashlib
 import html
 import json
 import re
@@ -39,6 +40,8 @@ JETZT = datetime.now(timezone.utc)
 FRISCH_STUNDEN = 48
 NACHTRAG_TAGE = 7
 ARCHIV_TAGE = 14
+ARTIKEL_TAGE = 14      # komplett gespeicherte Artikel so lange aufheben (Justins Wunsch 05.12.2026)
+ARTIKEL_MAX_PRO_LAUF = 30
 STATUS_VERLAUF = 7
 
 UA = (
@@ -192,6 +195,83 @@ class Browser:
         return {"titel": titel, "text": text, "text_links": text_links, "links": links}
 
 
+    def lies_artikel(self, url: str) -> dict:
+        """Öffnet einen einzelnen Artikel und gibt den Artikeltext mit Links zurück."""
+        seite = self._ctx.new_page()
+        try:
+            antwort = seite.goto(url, wait_until="domcontentloaded", timeout=60000)
+            try:
+                seite.wait_for_load_state("networkidle", timeout=15000)
+            except Exception:  # noqa: BLE001
+                pass
+            code = antwort.status if antwort else 0
+            titel = seite.title()
+            text = seite.evaluate(
+                """() => {
+                    const kandidaten = [document.querySelector('article'), document.querySelector('main'), document.body];
+                    let root = kandidaten.find(e => e && e.innerText && e.innerText.length > 1500) || document.body;
+                    root.querySelectorAll('a[href]').forEach(a => {
+                        let h = a.href;
+                        try {
+                            const u = new URL(h);
+                            [...u.searchParams.keys()].filter(k => k.startsWith('utm_')).forEach(k => u.searchParams.delete(k));
+                            h = u.toString();
+                        } catch (e) {}
+                        const t = (a.innerText || '').trim();
+                        if (h.startsWith('http') && t && !t.includes(h)) a.insertAdjacentText('beforeend', ' (' + h + ')');
+                    });
+                    return root.innerText;
+                }"""
+            )
+        except Exception as e:  # noqa: BLE001
+            return {"fehler": f"nicht ladbar ({type(e).__name__})"}
+        finally:
+            seite.close()
+        if code >= 400:
+            return {"fehler": f"HTTP {code}"}
+        if len(text) < 1500 and any(h in (titel + " " + text[:600]).lower() for h in SPERR_HINWEISE):
+            return {"fehler": "Bot-Sperre"}
+        return {"titel": titel, "text": text}
+
+
+ARTIKEL_GESPEICHERT = [0]
+
+
+def speichere_artikel(qid: str, eintrag: dict, browser: "Browser") -> None:
+    """Speichert einen neuen Artikel komplett in seiten/artikel/ (nur bei Quellen mit artikel_speichern)."""
+    ordner = BASIS / "seiten" / "artikel"
+    ordner.mkdir(parents=True, exist_ok=True)
+    kennung = hashlib.sha1(eintrag["link"].encode()).hexdigest()[:10]
+    vorhanden = list(ordner.glob(f"*_{kennung}.md"))
+    if vorhanden:
+        eintrag["datei"] = f"seiten/artikel/{vorhanden[0].name}"
+        return
+    if ARTIKEL_GESPEICHERT[0] >= ARTIKEL_MAX_PRO_LAUF:
+        eintrag["datei_fehler"] = "Tageslimit erreicht"
+        return
+    a = browser.lies_artikel(eintrag["link"])
+    if "fehler" in a:
+        eintrag["datei_fehler"] = a["fehler"]
+        return
+    name = f"{JETZT.astimezone(BERLIN).strftime('%Y-%m-%d')}_{qid}_{kennung}.md"
+    kopf = (f"# {a['titel'] or eintrag['titel']}\n\nQuelle: {eintrag['link']}\n"
+            f"Datum laut Feed: {berlin(eintrag.get('datum')) if eintrag.get('datum') else 'unbekannt'}\n"
+            f"Gelesen: {berlin(JETZT)} (Berlin), {len(a['text'])} Zeichen, vollständig, Links in Klammern\n\n---\n\n")
+    (ordner / name).write_text(kopf + a["text"], encoding="utf-8")
+    eintrag["datei"] = f"seiten/artikel/{name}"
+    ARTIKEL_GESPEICHERT[0] += 1
+
+
+def raeume_artikel_auf() -> None:
+    ordner = BASIS / "seiten" / "artikel"
+    if not ordner.exists():
+        return
+    grenze = (JETZT - timedelta(days=ARTIKEL_TAGE)).astimezone(BERLIN).strftime("%Y-%m-%d")
+    for f in ordner.glob("*.md"):
+        if f.name[:10] < grenze:
+            f.unlink()
+
+
 def artikel_links(basis_url: str, links: list) -> list[tuple[str, str]]:
     """Filtert Navigations-Links weg und behält Links, die wie Artikel aussehen."""
     ziel = ".".join(domain(basis_url).split(".")[-2:])
@@ -296,6 +376,9 @@ def bearbeite(q: dict, zustand: dict, browser: Browser | None) -> dict:
         erg["neu"] = [n for n in erg["neu"] if FILTER_WOERTER.search(n["titel"] + " " + n.get("text", ""))]
         erg["ausgefiltert"] = len(vorher) - len([n for n in erg["neu"] if n["art"] != "48h"])
     erg["schon_gemeldet"] = sum(1 for n in erg["neu"] if n["art"] == "48h")
+    if q.get("artikel_speichern") and browser is not None:
+        for n in erg["neu"]:
+            speichere_artikel(qid, n, browser)
 
     # ---------- Status bestimmen
     if not feed_ok and not seite_ok:
@@ -393,6 +476,10 @@ def schreibe_digest(ergebnisse: list[dict]) -> None:
                      f"**{n['titel']}** – {n['link']}")
             if n.get("text"):
                 z.append(f"  {n['text']}")
+            if n.get("datei"):
+                z.append(f"  → komplett gespeichert: `{n['datei']}`")
+            elif n.get("datei_fehler"):
+                z.append(f"  → komplett speichern fehlgeschlagen: {n['datei_fehler']}")
         if e.get("oben_auf_seite"):
             z.append("_Basislauf: aktuell oben auf der Seite (ab dem nächsten Lauf werden nur neue Links gezeigt)_")
             for h, t in e["oben_auf_seite"]:
@@ -431,6 +518,7 @@ def main() -> int:
     else:
         for q in quellen:
             ergebnisse.append(bearbeite(q, zustand, None))
+    raeume_artikel_auf()
     zpfad.write_text(json.dumps(zustand, ensure_ascii=False, indent=1), encoding="utf-8")
     schreibe_digest(ergebnisse)
     print("fertig:", sum(len(e["neu"]) for e in ergebnisse), "Einträge,",

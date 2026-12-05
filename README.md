@@ -8,7 +8,8 @@ Liest täglich die Quellen für den RVZ News Radar – **vollständig** und mit 
 |---|---|
 | `digest/heute.md` | Übersicht des letzten Laufs: Quellen-Status, Sofort-Warnungen, alle neuen Einträge |
 | `digest/archiv/` | Übersichten der letzten 14 Tage (für den Wochenrückblick) |
-| `seiten/` | Komplette Texte, z. B. die neueste Geekout-Ausgabe |
+| `seiten/` | Komplette Texte mit Links, z. B. die neueste Geekout-Ausgabe |
+| `seiten/artikel/` | Komplette Artikel von Seiten, die der Radar nicht öffnen kann (14 Tage, dann automatisch gelöscht) |
 | `quellen.yaml` | Die Quellenliste (nur nach Justins Ansage ändern) |
 | `zustand.json` | Gedächtnis zwischen den Läufen – nicht von Hand ändern |
 
