@@ -1,7 +1,7 @@
 # rvz-news-vorleser
 
 Liest täglich die Quellen für den RVZ News Radar – **vollständig** und mit einem echten Browser
-(auch Seiten mit JavaScript). Läuft automatisch jeden Morgen vor dem Radar.
+(auch Seiten mit JavaScript). Läuft automatisch jeden Morgen gegen 7:30 Uhr (Sommer 8:30), der Radar startet um 9:45 Uhr.
 
 ## Wo steht was?
 | Datei | Inhalt |

@@ -161,6 +161,19 @@ class Browser:
                 "a[href]",
                 "els => els.map(a => [a.href, (a.innerText || a.getAttribute('aria-label') || '').trim()])",
             )
+            # Text mit Links: hinter jeden Link-Text die Adresse schreiben (für komplett gespeicherte Seiten)
+            text_links = seite.evaluate(
+                """() => {
+                    document.querySelectorAll('a[href]').forEach(a => {
+                        const h = a.href, t = (a.innerText || '').trim();
+                        if (h.startsWith('http') && t && !t.includes(h) && !a.dataset.rvz) {
+                            a.dataset.rvz = '1';
+                            a.insertAdjacentText('beforeend', ' (' + h + ')');
+                        }
+                    });
+                    return document.body.innerText;
+                }"""
+            )
         except Exception as e:  # noqa: BLE001
             return {"fehler": f"nicht ladbar ({type(e).__name__}: {str(e)[:80]})"}
         finally:
@@ -170,7 +183,7 @@ class Browser:
         anfang = (titel + " " + text[:600]).lower()
         if len(text) < 1500 and any(h in anfang for h in SPERR_HINWEISE):
             return {"fehler": "Bot-Sperre (Captcha / Zugriff verweigert)"}
-        return {"titel": titel, "text": text, "links": links}
+        return {"titel": titel, "text": text, "text_links": text_links, "links": links}
 
 
 def artikel_links(basis_url: str, links: list) -> list[tuple[str, str]]:
@@ -253,7 +266,7 @@ def bearbeite(q: dict, zustand: dict, browser: Browser | None) -> dict:
             z["seite_basis"] = True
             erg["zeichen"] = len(s["text"])
             if q.get("volltext"):
-                speichere_seite(qid, q["seite"], s["titel"], s["text"])
+                speichere_seite(qid, q["seite"], s["titel"], s["text_links"])
             muster = q.get("neueste_ausgabe")
             if muster:
                 kandidaten = [(h, t) for h, t in arts if muster in urlparse(h).path]
@@ -264,7 +277,7 @@ def bearbeite(q: dict, zustand: dict, browser: Browser | None) -> dict:
                     if "fehler" in a:
                         erg["hinweise"].append(f"Neueste Ausgabe: {a['fehler']}")
                     else:
-                        speichere_seite(f"{qid}_neueste", h, a["titel"], a["text"])
+                        speichere_seite(f"{qid}_neueste", h, a["titel"], a["text_links"])
                         erg["ausgabe"] = {"link": h, "titel": a["titel"] or t, "zeichen": len(a["text"]),
                                           "neu": h != alt, "datei": f"seiten/{qid}_neueste.md"}
                         z["neueste_ausgabe"] = h
@@ -308,7 +321,7 @@ def bearbeite(q: dict, zustand: dict, browser: Browser | None) -> dict:
 def speichere_seite(name: str, url: str, titel: str, text: str) -> None:
     ordner = BASIS / "seiten"
     ordner.mkdir(exist_ok=True)
-    kopf = f"# {titel}\n\nQuelle: {url}\nGelesen: {berlin(JETZT)} (Berlin), {len(text)} Zeichen, vollständig\n\n---\n\n"
+    kopf = f"# {titel}\n\nQuelle: {url}\nGelesen: {berlin(JETZT)} (Berlin), {len(text)} Zeichen, vollständig, Links in Klammern hinter dem Link-Text\n\n---\n\n"
     (ordner / f"{name}.md").write_text(kopf + text, encoding="utf-8")
 
 

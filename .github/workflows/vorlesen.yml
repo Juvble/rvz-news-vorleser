@@ -2,8 +2,9 @@ name: Quellen vorlesen
 
 on:
   schedule:
-    # 05:40 UTC = 06:40 Uhr Berlin im Winter / 07:40 Uhr im Sommer (vor dem Radar um 8:45)
-    - cron: "40 5 * * *"
+    # 06:23 UTC = 7:23 Uhr Berlin im Winter / 8:23 Uhr im Sommer (Radar startet 9:45 Uhr)
+    # Absichtlich nicht zur vollen/halben Stunde: GitHub verschiebt Läufe dann oft stärker.
+    - cron: "23 6 * * *"
   workflow_dispatch: {}   # manuell starten: Actions → Quellen vorlesen → Run workflow
 
 permissions:
