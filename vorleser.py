@@ -195,6 +195,23 @@ class Browser:
         return {"titel": titel, "text": text, "text_links": text_links, "links": links}
 
 
+    def youtube_feed(self, handle: str) -> str | None:
+        """Findet die Feed-Adresse eines YouTube-Kanals über seine Kanalseite."""
+        seite = self._ctx.new_page()
+        try:
+            seite.goto(f"https://www.youtube.com/@{handle}", wait_until="domcontentloaded", timeout=60000)
+            href = seite.evaluate(
+                "() => { const l = document.querySelector('link[type=\"application/rss+xml\"]'); return l ? l.href : null; }"
+            )
+            if not href:
+                m = re.search(r'"(?:externalId|channelId)":"(UC[0-9A-Za-z_-]{22})"', seite.content())
+                href = f"https://www.youtube.com/feeds/videos.xml?channel_id={m.group(1)}" if m else None
+            return href
+        except Exception:  # noqa: BLE001
+            return None
+        finally:
+            seite.close()
+
     def lies_artikel(self, url: str) -> dict:
         """Öffnet einen einzelnen Artikel und gibt den Artikeltext mit Links zurück."""
         seite = self._ctx.new_page()
@@ -302,6 +319,14 @@ def bearbeite(q: dict, zustand: dict, browser: Browser | None) -> dict:
     erster_lauf = not z["links"]
 
     feed_ok = False
+    if q.get("youtube") and not q.get("feed"):
+        if not z.get("feed_url") and browser is not None:
+            z["feed_url"] = browser.youtube_feed(q["youtube"])
+        if z.get("feed_url"):
+            q = {**q, "feed": z["feed_url"]}
+            erg["feed_adresse"] = z["feed_url"]
+        else:
+            erg["hinweise"].append("YouTube-Feed-Adresse nicht gefunden")
     if q.get("feed"):
         f = lies_feed(q["feed"])
         if "fehler" in f:

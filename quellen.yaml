@@ -13,6 +13,7 @@
 #   taeglich  true = Quelle postet normalerweise täglich (für den Frische-Check, 48 Stunden)
 #   artikel_speichern  true = neue Artikel dieser Quelle komplett speichern (seiten/artikel/, 14 Tage),
 #             weil der Radar die Artikelseiten selbst nicht öffnen kann
+#   youtube   Kanal-Name (@…) eines YouTube-Kanals: der Vorleser sucht sich den Kanal-Feed selbst
 #   filter    true = breite Quelle: nur Einträge zu den abgedeckten Plattformen behalten
 #   test      true = Feed ist neu und wird erst getestet (noch nicht in der Quellenliste freigegeben)
 #
@@ -96,6 +97,10 @@ quellen:
     liste: B
     feed: https://blog.youtube/rss/
     seite: https://blog.youtube/
+  - id: creator_insider
+    name: YouTube Creator Insider (Kanal-Feed)
+    liste: B
+    youtube: creatorinsider
   - id: tubefilter
     name: Tubefilter
     liste: B
