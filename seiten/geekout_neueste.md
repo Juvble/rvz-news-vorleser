@@ -1,7 +1,7 @@
 # Instagram’s Latest Update Stops Recommending Unlabeled AI
 
 Quelle: https://geekout.mattnavarra.com/p/instagram-update-december-2026-ai-label-rule
-Gelesen: 06.12. 08:37 (Berlin), 43816 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
+Gelesen: 07.12. 09:00 (Berlin), 43816 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
 
 ---
 
