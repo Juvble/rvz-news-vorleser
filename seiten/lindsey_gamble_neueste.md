@@ -1,7 +1,7 @@
-# Creator Economy News: Paid Media Growth, Instagram Affiliate Links, and Creator Monetization Updates
+# Creator Marketing vs. TV Advertising: Are Creators Undervalued?
 
-Quelle: https://lindseygamble.beehiiv.com/p/where-116b-in-creator-marketing-spend-is-going
-Gelesen: 07.12. 09:00 (Berlin), 16046 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
+Quelle: https://lindseygamble.beehiiv.com/p/creators-are-more-than-an-alternative-to-traditional-media
+Gelesen: 08.12. 08:44 (Berlin), 12644 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
 
 ---
 
@@ -26,127 +26,123 @@ Home
 (https://lindseygamble.beehiiv.com/)
 Posts
 (https://lindseygamble.beehiiv.com/archive)
-Where $116B in Creator Marketing Spend Is Going 💰
-Where $116B in Creator Marketing Spend Is Going 💰
+Creators Are More Than an Alternative to Traditional Media 📺
+Creators Are More Than an Alternative to Traditional Media 📺
 
-Why paid media and content production are fueling creator economy growth.
+Creator audiences may be undervalued compared to traditional TV audiences, according to new research from Comscore.
 
 Lindsey Gamble (https://lindseygamble.beehiiv.com/authors/lindsey-gamble)
 
-Nov 24, 2026
-
-Madison & Wall 
+Dec 7, 2026
 
 TODAY’S EDITION
 
-Why paid media and content production are driving creator economy growth
+New Comscore research suggests creator audiences are undervalued compared to linear TV 
 
-Instagram expands its affiliate offerings with Amazon, LTK, and ShopMy
+Instagram will stop recommending unlabeled, realistic AI-generated content
 
-Facebook targets college creators with its Creator Fast Track program
+Meta wants to get you offline with its upcoming local events app, IRL
 
-TikTok courts YouTube creators with exclusive benefits
+TikTok Shop creators drove more than $1 billion in U.S. holiday sales
 
-Snapchat ramps up its creator marketing and advertising solutions
+LinkedIn starts testing dedicated feeds around professional interests
 
-DEEP DIVE
-44% of Advertiser-Funded Creator Economy Spending Is Media-Led
+DEEP DIVE 
+Creators Are More Than an Alternative to Traditional Media
 
-Madison & Wall
+Unilever is spending less on TV advertising and more on creators, according (https://www.theguardian.com/media/2026/nov/24/channel-4-unilever-tv-influencer-marketing) to The Guardian.
 
- 
+The consumer goods giant has cut its UK TV advertising spending by more than 50% compared to the same period last year. Channel 4 has been hit the hardest, with Unilever cutting its spending with the broadcaster by 92%, followed by Sky (44%) and ITV (42%).
 
-A new report from Madison & Wall (https://img1.wsimg.com/blobby/go/6586ee04-5a18-4617-88f5-5ac63bc5b39d/M%26W%20Creators%20report%20final-0dd1ae7.pdf) shows that 44% of advertiser spending on creator-related activity is media-led, accounting for roughly $52 billion of the $116 billion expected globally in 2026. This includes creator content used in paid social campaigns, paid amplification through creator-ad formats like Meta Partnership Ads and TikTok Spark Ads, advertising through allowlisted creator handles, and creator-led retail media.
+Meanwhile, Unilever has grown (https://lindseygamble.beehiiv.com/p/unilever-ceo-20x-more-influencers) its global creator network from 75,000 in 2024 to more than 500,000 today, with creator-led content delivering 1.5x the ROI of brand-led content.
 
-Overall advertiser spending on creator-related activity is expected to grow 15% this year, with the market projected to reach $178 billion by 2030.
+What we're seeing with Unilever is part of a bigger trend: brands aren't necessarily finding new money to spend on creators. They're pulling it from other areas of marketing.
 
-Asset-led spending, where brands work with creators to produce content or secure rights to reuse it across marketing channels, accounts for another 12%, or roughly $14 billion. It's expected to grow 16% annually through 2030, making it the fastest-growing category.
+It's a key reason why Madison & Wall projects (https://lindseygamble.beehiiv.com/p/where-116b-in-creator-marketing-spend-is-going) creator-related spending to grow roughly twice as fast as the overall advertising industry through 2030.
 
-Audience-led spending, where brands pay creators to reach their own audiences through sponsored posts, ambassador programs, and other traditional creator marketing activities, remains the second-largest segment at 28%, although it's growing more slowly.
+Are Creator Audiences Undervalued?
 
-The remaining spending goes toward infrastructure, including creator platforms and agencies (8%), and miscellaneous activities such as events, gifting, and licensing (7%).
+New research from Comscore gives us some insight into why more brands might follow Unilever's lead.
 
-Why Paid Media Is Playing a Bigger Role
+The measurement company estimates  (https://www.comscore.com/Insights/Press-Releases/2026/12/Comscore-Analysis-Shows-Creator-Media-Value-Underestimated-by-50-Billion)that the $11.6 billion spent on advertising in creator content this year would have cost $61.6 billion to generate equivalent retained advertising exposure on linear TV. That's a $50 billion difference.
 
-If you've been working in the creator economy for a while, the growth in media-led spending shouldn't come as much of a surprise.
+CPMs average around $7.50 across creator and social media content versus $30 on linear TV. 
 
-I got to experience this firsthand when I moved into an innovation role at Mavrck (now Later) in 2021. One of my first big projects was building out a paid media offering to meet growing demand from clients who wanted to allowlist creator content. A lot of the conversations back then centered on education, establishing processes, and understanding how paid media could add value.
+Sponsored creator content also retains 77% of the audience for creators' organic content, compared with 58% retention for linear TV ads.
 
-Fast forward to today, and in my strategy and innovation role at IZEA (https://izea.com/), I'm seeing the focus shift from figuring out how to amplify creator content to how brands can better integrate organic creator content and paid media as part of a holistic marketing strategy.
+Then there's the opportunity to reach younger audiences. Adults ages 18 to 34 account for three times the share of viewing on social creator content as they do on TV, making creators an attractive option for advertisers looking to reach a demographic that's harder to reach through traditional TV.
 
-As more dollars flow into creator marketing, brands are also facing greater expectations around performance and measurement.
+Of course, these metrics don't necessarily translate into better business outcomes. But the numbers suggest that brands may be undervaluing creator audiences relative to TV audiences.
 
-Paid media allows brands to scale creator content beyond organic audiences, which is especially important as reach becomes less predictable with interest-based algorithms. It also allows brands to reach specific consumer segments and drive lower-funnel results, an increasing priority in creator marketing.
+It Doesn’t Have to Be Creators or TV
 
-It also gives brands more flexibility when it comes to selecting creators. Rather than prioritizing follower count and organic reach, brands can focus more on finding creators who are the right fit for their audience and message, while using paid media to provide the scale. This is one reason why nearly half of U.S. creator marketing spending is expected to go toward (https://lindseygamble.beehiiv.com/p/gamified-creator-programs) smaller creators this year.
+So, should brands be moving away from TV advertising entirely and putting those dollars into creators?
 
-Why Brands Need More Creator Content
+I don't think so, despite what some of the LinkedIn posts and thought pieces that have surfaced since The Guardian's reporting might suggest.
 
-Brands need more content than ever to reach consumers across different platforms and formats. The days of reaching everyone with one commercial have largely passed (with the exception of the Super Bowl ad). Brands have to speak to different communities and do so consistently.
+To me, it's still an AND thing, not an OR thing.
 
-Creators can help meet that demand, often producing content more efficiently and at a lower cost than traditional production methods.
+TV advertising is great for reaching a large audience with a consistent message. Creators can take that message and make it relevant to specific communities in ways that tap into the trust and credibility they've built with their audiences.
 
-This demand has also fueled the rise of UGC creators, many of whom don't have large followings but produce assets specifically for brands to use across paid media and owned channels.
+There's a lot of value in doing both as part of a larger marketing push. And that doesn't just mean running creator campaigns alongside TV campaigns. It also means making creators part of TV advertising itself.
 
-But perhaps the most important factor is that creator content is what consumers want to engage with (https://lindseygamble.beehiiv.com/p/why-media-giants-are-betting-bigger-on-creators-and-sports).
+Brands could use creator content to test creative before adapting what works for TV (like Manscaped did by turning (https://lindseygamble.beehiiv.com/p/how-manscaped-tapped-two-film-students-for-its-viral-ad-spot) a viral social media video into a connected TV ad), feature creators in TV commercials, or even have creators produce the ads themselves.
 
-And it's not just UGC-style videos. More recently, we're seeing brands tap creators to produce highly polished ads that feel like traditional TV commercials while remaining native to social platforms. Examples include Colin & Samir's collaboration with Lexus (https://startover.colinandsamir.com/), Kennedy Eurich's spots for Columbia  (https://www.instagram.com/p/DdCbzstyeBK/)and Tito’s Vodka (https://www.instagram.com/p/Dfk95GOgp9j/), and Alix Earle's Bumble ad (https://www.youtube.com/embed/7X9wqqLY0DU). This trend could unlock even more of the budgets traditionally allocated to creative production.
+As someone who works at a creator marketing agency, I'm excited to see more advertising dollars moving toward creators.
 
-Following the Money
+But I also think we sell creator marketing short when we position it solely as an alternative to traditional media. 
 
-Madison & Wall
+Creator marketing has matured to a point where brands should be asking how much they should be investing in creators, not just how much they can pull from other marketing channels.
 
-Advertiser-funded creator spending is projected to grow roughly twice as fast as the overall advertising industry through 2030, but much of that growth is coming from existing marketing budgets, including traditional media, digital performance advertising, and creative production.
+IN PARTNERSHIP WITH TIGER FINDER  (https://tigerfinder.com/free-influencer-search-tool)
+Find Relevant TikTok Creators Using Just Your Website
 
-For creator platforms and agencies, capturing more of this spending means expanding their capabilities and demonstrating how creators can support different parts of a brand's marketing strategy.
+Who would Tiger Finder recommend for your brand?
 
-For traditional media and creative agencies, staying competitive will increasingly require integrating creators into their existing workflows and offerings, such as partnering with creators on production work they've traditionally handled themselves.
+Its free Search by Website (https://tigerfinder.com/free-influencer-search-tool) analyzes your brand and products to instantly find TikTok creators whose content matches your target audience’s interests. You can try it with your brand’s website or a specific product page.
 
-Creators can also position themselves to capture more of these dollars by thinking beyond sponsored posts. They can pitch paid media usage rights, offer additional content assets, and even package their expertise and audience insights to help inform brands' marketing strategies.
+Some of the matches might surprise you. You could discover someone outside your usual search categories and get a fresh idea for your next campaign along the way.
 
-NEWS ROUNDUP 
+Paste your website address and see who’s a perfect match for your brand.
 
-Instagram
+Search By Website for Free Here (https://tigerfinder.com/free-influencer-search-tool)
+NEWS ROUNDUP
 
-Instagram added (https://creators.instagram.com/blog/more-ways-to-earn-affiliate-links) Amazon as an affiliate partner, allowing creators to add Amazon affiliate links directly to Reels, carousels, and feed posts. Creators can also link to product collections through LTK and ShopMy. With product links reportedly generating twice as many clicks as bio links, these integrations could help creators drive more affiliate sales.
+Meta 
 
-Instagram now allows users to edit (https://www.instagram.com/p/Df5UIXBG9v3/?gwpx=MzRlODBiNWFlZA%3D%3D&avpt=MzRlODBiNWFlZA%3D%3D) Stories for up to 15 minutes after publishing, including text, music, stickers, and drawings, without losing existing engagement. Following the ability to reorder carousels and swap out (https://lnkd.in/p/gFPA6hvN) music in posts, Instagram continues to give users more control over content after publishing.
+Meta wants to get (https://irl.meta.com/) people offline with another standalone app, IRL. Currently in testing, it pulls in listings from Instagram, Facebook, and other sources to help users discover local events and make plans with friends. Meta is looking to capitalize (https://lnkd.in/p/gdidBcMT) on the growing desire for in-person connections. 
 
-Facebook has brought (https://creators.facebook.com/blog/creator-dashboard-web-tools) creator tools from Meta Business Suite into its Creator Dashboard on the web, including publishing, scheduling, a content library, insights, and an inbox. The update streamlines creators' workflows by reducing the need to switch between tools.
+Instagram is updating  (https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content?_sp=af0b17e0-e752-46bc-ab55-adefafa40561.1796641025746)its AI disclosure policies, making unlabeled, realistic AI-generated content ineligible for recommendations. Creators will be able to identify AI signals before publishing, while a new "Captured with a camera" label will help distinguish authentic footage. The updates highlight the balancing act between encouraging AI use and addressing users' concerns about it.
 
-Facebook expanded (https://lnkd.in/p/gKrPFQyW) its Creator Fast Track (https://lindseygamble.beehiiv.com/p/facebook-s-new-creator-monetization-program-targets-tiktok-youtube-creators) program to U.S. college creators. Through Creator Fast Track College Edition, those with at least 1,000 followers on Instagram, YouTube, or TikTok can apply for increased Reels reach and immediate access to monetization. Creators with at least 20,000 followers can qualify for three months of guaranteed payments ranging from $100 to $3,000 per month, depending on follower count. Recruiting college creators could help Facebook attract younger audiences while building relationships with emerging talent.
+Google is combining  (https://blog.google/products-and-platforms/products/search/discovery-updates-insights/)Preferred Sources in Search and Follows in Discover into a single feature called Favorites. Users' preferences will carry across Top Stories, AI features in Search, and Discover. With users twice as likely to click through to preferred sites, the update could help creators and publishers drive more traffic.
 
-Meta is rolling out (https://creators.instagram.com/blog/introducing-content-protection/) Content Protection for Instagram creators, which scans Instagram and Facebook for videos matching those of enrolled creators. Creators can track matching videos' performance, hide them, add a credit link, or take no action. Alongside its efforts to reward original content (https://lindseygamble.beehiiv.com/p/original-content-please), Meta is giving creators more control over how their work is used.
+Twitch plans (https://blog.twitch.tv/en/2026/11/13/twitchcon-san-diego-2026/) to bring classic TV shows to creator co-streams in early 2027, allowing streamers to watch and react to episodes live with their communities. Part of Twitch's broader push into connected TV, the initiative gives creators new ways to engage their audiences while helping studios breathe new life into older shows and reach younger viewers.
 
-Meta is testing (https://about.fb.com/news/2026/11/introducing-direct-an-app-just-for-messaging/) Direct, a standalone messaging app for individual and group chats that can be used with or without an Instagram account. It includes customizable themes, Notes, stickers, and more. The app taps into existing behavior, particularly among younger users who increasingly socialize through private messaging.
+LinkedIn is testing  (https://lnkd.in/p/gQZ9kiFu)dedicated feeds around professional interests. Through a new Explore Topics feature, users can discover content and conversations on topics ranging from social media changes to AI's impact on the workforce. Beyond giving users more control over their feeds, it could help creators reach new, relevant audiences.
 
-TikTok is rolling out (https://newsroom.tiktok.com/more-tools-to-provide-clarity-and-control-around-ai-generated-content?lang=en-GB) Likeness Detection, an opt-in tool that helps eligible creators and public figures identify and report AI-generated content using their likeness without consent. Similar to YouTube's efforts, the tool gives creators a way to protect their identities as AI-generated deepfakes become more prevalent.
+Acast has agreed to acquire  (https://investors.acast.com/press-releases/acast-to-acquire-podcast-pioneer-libsyn-creating-the-largest-pure-play-podcasting-company-in-the-us)podcast hosting and advertising platform Libsyn for $103 million. The deal would make Acast the largest pure-play podcasting company in the U.S., connecting more than 200,000 podcasts with over 5,000 advertisers globally and expanding monetization opportunities across audio and video.
 
-TikTok is rewarding (https://www.instagram.com/reel/DgBGG9QzS_Q/?bqrl=MzRlODBiNWFlZA%3D%3D&avpt=MzRlODBiNWFlZA%3D%3D) creators who link their YouTube accounts to their TikTok profiles with exclusive benefits. Creators with at least 10,000 YouTube subscribers and 1,000 TikTok followers can access content similarity detection, early access to the Creator Rewards Program, and priority customer support. It's another example of platforms using incentives to attract established talent from competing platforms.
+Snapchat expanded (https://forbusiness.snapchat.com/blog/snap-smart-assistant-now-available-globally?_sp=af0b17e0-e752-46bc-ab55-adefafa40561.1796640592168) its AI-powered Snap Smart Assistant to all advertisers globally. Built into Ads Manager, it helps with campaign setup, troubleshooting, and recommendations. Human support chats dropped by nearly half in early testing, bringing Snapchat a step closer to its vision of a fully agentic advertising assistant.
 
-YouTube is now including (https://support.google.com/youtube/thread/472646918) co-views, which estimate how many people watch together on the same TV, in public view counts for long-form videos, Shorts, and live streams. With more than 1 billion hours of YouTube watched on TVs daily, the update brings its measurement closer to traditional TV standards and helps creators better demonstrate their reach to brands.
+X rolled out (https://x.com/XBusiness/status/2125618337828798535) new video creation tools, including the ability to turn horizontal videos into vertical clips, generate captions, and add custom thumbnails. Creators can also share carousels of up to 20 photos and videos. With video being its fastest-growing segment, X continues to give creators more reasons to publish natively.
 
-LinkedIn rolled out (https://members.linkedin.com/business-card) digital Business Cards to all users. Cards can be customized with different layouts, fonts, colors, backgrounds, and stickers, shared directly from profiles, and added to digital wallets. The feature helps bridge online and offline networking, making it easier to turn in-person interactions into LinkedIn connections.
+Epidemic Sound and Roblox are partnering (https://corporate.epidemicsound.com/press-and-media/press-releases/2026/epidemic-sound-partners-with-roblox-to-bring-royalty-free-music-to-games-and-on-platform-creator-content/) to bring royalty-free music to games and gameplay clips. Driven by demand from Roblox creators already using Epidemic Sound for YouTube and TikTok content, the partnership opens up another channel for music discovery.
 
-Pinterest introduced its inaugural class of 20 Creators to Watch for 2027 ahead of Pinterest Predicts (https://pinterestpredicts2027webinar.com/E1), highlighting talent across fashion, beauty, home, and more. The initiative gives native talent more visibility while providing brands with a starting point for creator partnerships on the platform.
-
-Snapchat expanded (https://forbusiness.snapchat.com/blog/snapchat-expands-creator-ad-solutions?lang=en-US) its creator marketing solutions, moving its AI-powered Snap Creator Network into open beta, enabling creator discovery by campaign goal, audience, and category. It also rolled out Visited By globally for creator-led business discovery on Snap Map and introduced a Creator Agency Partner Program. These updates give Snapchat a more direct role in creator marketing, a growing driver of advertising revenue (https://lindseygamble.beehiiv.com/p/linkedin-finally-has-a-creator-marketplace) for social platforms.
-
-Apple is bringing (https://podcasters.apple.com/support/5643-video-podcasts-apple-tv-app) video podcasts to the Apple TV app, where they will be free to watch without a subscription. The move comes as the number of shows publishing video on Apple Podcasts has more than doubled in three months. Apple has been slower to embrace (https://lindseygamble.beehiiv.com/p/why-netflix-wants-your-favorite-podcasts) video podcasts than competitors, but it's accelerating its efforts, expanding its content library while giving podcasters another distribution channel
+The Estée Lauder Companies now seeds (https://lnkd.in/p/gvJxP2zR) products to tens of thousands of influencers globally for new launches, adopting an approach from DECIEM, the parent company of The Ordinary, which it fully acquired in 2024. It's another example of how creator-led emerging brands are reshaping legacy companies' marketing playbooks.
 
 BY THE NUMBERS 
 
-Unilever 
+Meta 
 
-Unilever now works with more than 500,000 creators (https://www.unilever.com/files/hpc-pureplay-fernando-fernandez-transcript.pdf), up from 300,000 in July, representing roughly 67% growth (https://lindseygamble.beehiiv.com/p/unilever-ceo-20x-more-influencers). Its creator network is now nearly seven times the size it was in 2024, when it worked with 75,000 creators. (Unilever)
+94% (https://www.facebook.com/business/2026-meta-holiday-insights-center/customer-insights) of social shoppers look to creators for holiday shopping guidance, with 57% saying creator content is likely to influence their purchases. Shoppers find product reviews (44%) and help finding deals and discounts (44%) most helpful, followed by exclusive promo codes (35%) and product demos (34%). (Meta & Ipsos)
 
-Nearly three-quarters (https://www.mastercard.com/us/en/news-and-trends/stories/2026/creator-economy-small-business-financial-tools.html) of small and medium-sized businesses create content as part of their business, while 40% are “content-powered,” meaning social media, video, and other digital content are meaningful drivers of growth, customer acquisition, or revenue. (Mastercard, Dreamonomics)
+$1 billion+ (https://newsroom.tiktok.com/tiktok-shop-sales-growth-black-friday-cyber-monday-event?lang=en) in U.S. sales were driven by creators during TikTok Shop's November 11–30 holiday event. More than 2.5 million creators participated and earned commissions, while livestream sales grew more than 255% year over year. (TikTok)
 
-94%  (https://newsroom.tiktok.com/94-of-global-hits-went-viral-on-tiktok-first-reveals-new-2026-music-impact-report?lang=en)of global music hits that entered the Billboard Global 200 in 2025 went viral on TikTok first, up from 84%, according to TikTok and Luminate. (Luminate x TikTok, 2026 Music Impact Report)
+67% (https://www.iab.com/news/iab-launches-trusted-creator-brand-deal-initiative/) of industry leaders identified measurement as the top challenge in the creator economy, while 66% want a common definition of a "view.” (IAB)
 
 THANK YOU FOR READING
 
-If you found this useful, please consider sharing it with a colleague or your network. You can also upgrade to the paid tier (https://lindseygamble.beehiiv.com/upgrade?_&_gl=1*tjq9qk*_gcl_aw*R0NMLjE3NzMxMDIwMTEuQ2owS0NRanczN25OQmhEa0FSSXNBRUJHSThPT0ZscTRxb0NvaF9pTVJuZ0VmcDNfZHMtMUZ2N0M4QUhUd2FTUjRTUFRLOXVRYUg0UExzRWFBdlFURUFMd193Y0I.*_gcl_au*MzA5ODcwNzEuMTc2ODMxNTcxNC4yNTkyOTc1NDcuMTc3MzEzNTczOS4xNzczMTM1NzM4*_ga*MTQ2NTk5NzY0OC4xNzY4MzE1NzE0*_ga_E6Y4WLQ2EC*czE3NzMxMzU2NzEkbzYxJGcxJHQxNzczMTM3MzY4JGo1OSRsMCRoNzY3ODU3NDYx) for bonus newsletters, including exclusive insights, guides, and frameworks. If you’re interested in working together, get in touch. (https://www.lindseygamble.com/contact)
+If you found this useful, please consider sharing it with a colleague or your network.  If you’re interested in working together, get in touch. (https://www.lindseygamble.com/contact)
 
 Reply
 Newest first
@@ -176,6 +172,7 @@ Already a subscriber? Sign in (https://lindseygamble.beehiiv.com/login).
 
 Not now (https://lindseygamble.beehiiv.com/)
 
+3
 0
 Search
 Home

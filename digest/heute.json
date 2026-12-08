@@ -1,5 +1,5 @@
 {
- "lauf": "2026-12-07T08:00:10.299930+00:00",
+ "lauf": "2026-12-08T07:44:45.738779+00:00",
  "quellen": [
   {
    "id": "smt_news",
@@ -8,51 +8,82 @@
    "test": false,
    "neu": [
     {
+     "titel": "Meta launches Muse in the EU",
+     "link": "https://www.socialmediatoday.com/news/meta-launches-muse-in-the-eu/876634/",
+     "datum": "2026-12-07T22:48:31+00:00",
+     "text": "The rollout comes amid ongoing concerns about privacy and the tool’s access to user data.",
+     "art": "neu"
+    },
+    {
+     "titel": "Meta says it has banned more than 1.5M teen accounts in Australia",
+     "link": "https://www.socialmediatoday.com/news/meta-says-it-has-banned-more-than-15m-teen-accounts-in-australia/876633/",
+     "datum": "2026-12-07T22:45:09+00:00",
+     "text": "The new report comes a year after the country enacted its landmark under-16 social media ban.",
+     "art": "neu"
+    },
+    {
+     "titel": "TikTok tests comment search feature",
+     "link": "https://www.socialmediatoday.com/news/tiktok-tests-comment-search-feature/876631/",
+     "datum": "2026-12-07T22:41:37+00:00",
+     "text": "The option may improve discovery and offer an easy way to find out what app users are thinking about a given topic.",
+     "art": "neu"
+    },
+    {
+     "titel": "YouTube launches platform insights dashboard",
+     "link": "https://www.socialmediatoday.com/news/youtube-launches-platform-insights-dashboard/876629/",
+     "datum": "2026-12-07T22:37:53+00:00",
+     "text": "The updated tool is an expansion of Google’s Insights Finder, and enables brands to get platform-specific information on trends and discussion topics.",
+     "art": "neu"
+    },
+    {
+     "titel": "Threads shares insights into content distribution",
+     "link": "https://www.socialmediatoday.com/news/threads-shares-insights-into-content-distribution/876628/",
+     "datum": "2026-12-07T18:52:02+00:00",
+     "text": "Meta shared an overview of how the app’s algorithm functions, based on follows, topics, engagement and community.",
+     "art": "neu"
+    },
+    {
+     "titel": "Your 2027 social mantra: Relevance beats reach",
+     "link": "https://www.socialmediatoday.com/spons/your-2027-social-mantra-relevance-beats-reach/875951/",
+     "datum": "2026-12-07T10:00:00+00:00",
+     "text": "The brands that connect culturally on social know their audience, understand what matters to them and use intelligence to create content that feels relevant.",
+     "art": "neu"
+    },
+    {
      "titel": "YouTube tests Watch With expansion",
      "link": "https://www.socialmediatoday.com/news/youtube-tests-watch-with-expansion/876517/",
      "datum": "2026-12-06T21:27:35+00:00",
-     "text": "The feature enables users to broadcast real-time reactions using their mobile device cameras.",
-     "art": "neu"
+     "text": "The feature enables users to broadcast real-time reactions using the camera on their mobile devices.",
+     "art": "48h"
     },
     {
      "titel": "LinkedIn teases new posting features",
      "link": "https://www.socialmediatoday.com/news/linkedin-teases-new-posting-features/876516/",
      "datum": "2026-12-06T21:25:12+00:00",
-     "text": "The platform is adding text formatting, post previews and expanded insights as it works to make itself more appealing to creators.",
-     "art": "neu"
+     "text": "The latest tools include text formatting, post previews and expanded insights as the platform works to make itself more appealing to creators.",
+     "art": "48h"
     },
     {
-     "titel": "TikTok shares top trends for 2026",
+     "titel": "TikTok looks back on top trends of 2026",
      "link": "https://www.socialmediatoday.com/news/tiktok-shares-top-trends-for-2026/876514/",
      "datum": "2026-12-06T21:18:37+00:00",
-     "text": "The app highlighted videos of the Artemis II shuttle, performances by athlete Alysa Liu and musician Ariana Grande, and an Empire State Building tribute to Dolly Parton.",
-     "art": "neu"
+     "text": "Highlights include videos of the Artemis II shuttle, performances by athlete Alysa Liu and singer Ariana Grande, and an Empire State Building tribute to Dolly Parton.",
+     "art": "48h"
     },
     {
      "titel": "YouTube demonetizes AI-generated music",
      "link": "https://www.socialmediatoday.com/news/youtube-demonetizes-ai-generated-music/876513/",
      "datum": "2026-12-06T21:15:42+00:00",
-     "text": "The platform said it wants to connect fans with “high-quality music made by humans” and also added more likeness detection tools.",
-     "art": "neu"
-    },
-    {
-     "titel": "Threads tests auto-translations",
-     "link": "https://www.socialmediatoday.com/news/threads-tests-auto-translations/876512/",
-     "datum": "2026-12-06T21:13:25+00:00",
-     "text": "The app will automatically update posts before they’re displayed, with initial trials focused on translating Chinese, Japanese and Korean to English for people in the U.S.",
-     "art": "neu"
+     "text": "The platform says it wants to connect fans with “high-quality music made by humans,” and it has added more likeness detection tools to support its efforts.",
+     "art": "48h"
     }
    ],
    "hinweise": [],
    "status": "✅",
-   "neuester": "2026-12-06T21:27:35+00:00",
+   "neuester": "2026-12-07T22:48:31+00:00",
    "anzahl_im_feed": 10,
-   "schon_gemeldet": 0,
+   "schon_gemeldet": 4,
    "verlauf": [
-    [
-     "05.12.",
-     "✅"
-    ],
     [
      "05.12.",
      "✅"
@@ -76,6 +107,10 @@
     [
      "07.12.",
      "✅"
+    ],
+    [
+     "08.12.",
+     "✅"
     ]
    ]
   },
@@ -84,17 +119,21 @@
    "name": "Social Media Today (Instagram-Feed)",
    "liste": "A",
    "test": false,
-   "neu": [],
+   "neu": [
+    {
+     "titel": "Meta says it has banned more than 1.5M teen accounts in Australia",
+     "link": "https://www.socialmediatoday.com/news/meta-says-it-has-banned-more-than-15m-teen-accounts-in-australia/876633/",
+     "datum": "2026-12-07T22:45:09+00:00",
+     "text": "Meta has provided an update on its compliance with Australia’s under-16 social media ban , which went into effect in December 2025. As the company works to improve its measures to detect underage users , Meta said that it had now removed more than 1.5 …",
+     "art": "neu"
+    }
+   ],
    "hinweise": [],
-   "status": "💤",
-   "neuester": "2026-12-02T23:52:20+00:00",
+   "status": "✅",
+   "neuester": "2026-12-07T22:45:09+00:00",
    "anzahl_im_feed": 20,
    "schon_gemeldet": 0,
    "verlauf": [
-    [
-     "05.12.",
-     "💤"
-    ],
     [
      "05.12.",
      "💤"
@@ -118,6 +157,10 @@
     [
      "07.12.",
      "💤"
+    ],
+    [
+     "08.12.",
+     "✅"
     ]
    ]
   },
@@ -128,23 +171,33 @@
    "test": false,
    "neu": [
     {
+     "titel": "TikTok tests comment search feature",
+     "link": "https://www.socialmediatoday.com/news/tiktok-tests-comment-search-feature/876631/",
+     "datum": "2026-12-07T22:41:37+00:00",
+     "text": "TikTok is experimenting with a new featured comments section within its search functionality, which would enable users to see what people are saying about a given topic in the app. As shown in these examples, posted by app researcher Radu Oncescu on Threads, …",
+     "art": "neu"
+    },
+    {
+     "titel": "Your 2027 social mantra: Relevance beats reach",
+     "link": "https://www.socialmediatoday.com/spons/your-2027-social-mantra-relevance-beats-reach/875951/",
+     "datum": "2026-12-07T10:00:00+00:00",
+     "text": "If you work in social, you have more audience data at your fingertips than ever. You can see what people are talking about and which conversations are gaining momentum. You can track competitors, creators and trends in real time. But more information does …",
+     "art": "neu"
+    },
+    {
      "titel": "TikTok looks back on top trends of 2026",
      "link": "https://www.socialmediatoday.com/news/tiktok-shares-top-trends-for-2026/876514/",
      "datum": "2026-12-06T21:18:37+00:00",
      "text": "TikTok has published its annual listing of the biggest trends in the app , including the top moments, songs and games. And given TikTok’s usage and influence over trends, the listing also provides an overview of the broader cultural landscape, and what got …",
-     "art": "neu"
+     "art": "48h"
     }
    ],
    "hinweise": [],
    "status": "✅",
-   "neuester": "2026-12-06T21:18:37+00:00",
+   "neuester": "2026-12-07T22:41:37+00:00",
    "anzahl_im_feed": 20,
-   "schon_gemeldet": 0,
+   "schon_gemeldet": 1,
    "verlauf": [
-    [
-     "05.12.",
-     "✅"
-    ],
     [
      "05.12.",
      "✅"
@@ -167,6 +220,10 @@
     ],
     [
      "07.12.",
+     "✅"
+    ],
+    [
+     "08.12.",
      "✅"
     ]
    ]
@@ -178,36 +235,43 @@
    "test": false,
    "neu": [
     {
-     "titel": "TikTok looks back on top trends of 2026",
-     "link": "https://www.socialmediatoday.com/news/tiktok-shares-top-trends-for-2026/876514/",
+     "titel": "Threads shares insights into content distribution",
+     "link": "https://www.socialmediatoday.com/news/threads-shares-insights-into-content-distribution/876628/",
      "datum": null,
      "text": "",
      "art": "seite"
     },
     {
-     "titel": "YouTube demonetizes AI-generated music",
-     "link": "https://www.socialmediatoday.com/news/youtube-demonetizes-ai-generated-music/876513/",
+     "titel": "Meta says it has banned more than 1.5M teen accounts in Australia",
+     "link": "https://www.socialmediatoday.com/news/meta-says-it-has-banned-more-than-15m-teen-accounts-in-australia/876633/",
      "datum": null,
      "text": "",
      "art": "seite"
     },
     {
-     "titel": "Threads tests automatic post translations",
-     "link": "https://www.socialmediatoday.com/news/threads-tests-auto-translations/876512/",
+     "titel": "Your 2027 social mantra: Relevance beats reach",
+     "link": "https://www.socialmediatoday.com/spons/your-2027-social-mantra-relevance-beats-reach/875951/",
      "datum": null,
      "text": "",
      "art": "seite"
     },
     {
-     "titel": "LinkedIn teases new posting features",
-     "link": "https://www.socialmediatoday.com/news/linkedin-teases-new-posting-features/876516/",
+     "titel": "TikTok tests comment search feature",
+     "link": "https://www.socialmediatoday.com/news/tiktok-tests-comment-search-feature/876631/",
      "datum": null,
      "text": "",
      "art": "seite"
     },
     {
-     "titel": "YouTube tests Watch With expansion",
-     "link": "https://www.socialmediatoday.com/news/youtube-tests-watch-with-expansion/876517/",
+     "titel": "Meta launches Muse in the EU",
+     "link": "https://www.socialmediatoday.com/news/meta-launches-muse-in-the-eu/876634/",
+     "datum": null,
+     "text": "",
+     "art": "seite"
+    },
+    {
+     "titel": "YouTube launches platform insights dashboard",
+     "link": "https://www.socialmediatoday.com/news/youtube-launches-platform-insights-dashboard/876629/",
      "datum": null,
      "text": "",
      "art": "seite"
@@ -216,14 +280,10 @@
    "hinweise": [],
    "status": "✅",
    "neuester": null,
-   "links_auf_seite": 35,
-   "zeichen": 6620,
+   "links_auf_seite": 36,
+   "zeichen": 6933,
    "schon_gemeldet": 0,
    "verlauf": [
-    [
-     "05.12.",
-     "💤"
-    ],
     [
      "05.12.",
      "💤"
@@ -246,6 +306,10 @@
     ],
     [
      "07.12.",
+     "✅"
+    ],
+    [
+     "08.12.",
      "✅"
     ]
    ]
@@ -280,15 +344,15 @@
      "💤"
     ],
     [
-     "05.12.",
-     "💤"
-    ],
-    [
      "06.12.",
      "💤"
     ],
     [
      "07.12.",
+     "💤"
+    ],
+    [
+     "08.12.",
      "💤"
     ]
    ]
@@ -298,12 +362,21 @@
    "name": "TikTok Newsroom (US)",
    "liste": "A",
    "test": false,
-   "neu": [],
+   "neu": [
+    {
+     "titel": "Don Toliver and TikTok celebrate the release of new album NITROUS with exclusive in-app fan experience",
+     "link": "https://newsroom.tiktok.com/don-toliver-and-tiktok-celebrate-the-release-of-new-album-nitrous-with-exclusive-in-app-fan-experience?lang=en",
+     "datum": null,
+     "text": "",
+     "art": "seite",
+     "datei": "seiten/artikel/2026-12-08_tiktok_newsroom_77a3b91315.md"
+    }
+   ],
    "hinweise": [],
-   "status": "💤",
+   "status": "✅",
    "neuester": null,
    "links_auf_seite": 11,
-   "zeichen": 10963,
+   "zeichen": 4005,
    "schon_gemeldet": 0,
    "verlauf": [
     [
@@ -323,16 +396,16 @@
      "💤"
     ],
     [
-     "05.12.",
-     "💤"
-    ],
-    [
      "06.12.",
      "💤"
     ],
     [
      "07.12.",
      "💤"
+    ],
+    [
+     "08.12.",
+     "✅"
     ]
    ]
   },
@@ -344,22 +417,15 @@
    "neu": [
     {
      "titel": "Announcing the TikTok Awards US: The Ones Who Spark It, Hosted by Ariana Madix",
-     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1667ace9f0452d8a34561c6a34e172&url=https%3a%2f%2fnewsroom.tiktok.com%2ftiktok-awards-us-announcement%3flang%3den&c=601792777969915560&mkt=en-us",
+     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17b5967c0e40958ff395978f40308c&url=https%3a%2f%2fnewsroom.tiktok.com%2ftiktok-awards-us-announcement%3flang%3den&c=601792777969915560&mkt=en-us",
      "datum": "2026-12-02T16:00:00+00:00",
      "text": "TikTok is the world's leading destination for short-form mobile videos. Our mission is to capture and present the world's creativity, knowledge, and moments that matter in everyday life. TikTok ...",
      "art": "nachtrag"
     },
     {
      "titel": "U.S. businesses on TikTok Shop see 84% year-over-year sales growth during Black Friday and Cyber Monday event",
-     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1667ace9f0452d8a34561c6a34e172&url=https%3a%2f%2fnewsroom.tiktok.com%2ftiktok-shop-sales-growth-black-friday-cyber-monday-event%3flang%3den&c=14663973815010617806&mkt=en-us",
+     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17b5967c0e40958ff395978f40308c&url=https%3a%2f%2fnewsroom.tiktok.com%2ftiktok-shop-sales-growth-black-friday-cyber-monday-event%3flang%3den&c=14663973815010617806&mkt=en-us",
      "datum": "2026-12-01T16:00:00+00:00",
-     "text": "TikTok is the world's leading destination for short-form mobile videos. Our mission is to capture and present the world's creativity, knowledge, and moments that matter in everyday life. TikTok ...",
-     "art": "nachtrag"
-    },
-    {
-     "titel": "It's TIIIIME! Mariah Carey brings the magic of Christmas to TikTok with Mariah Carey’s Christmastime LIVE",
-     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1667ace9f0452d8a34561c6a34e172&url=https%3a%2f%2fnewsroom.tiktok.com%2fits-tiiiime-mariah-carey-brings-the-magic-of-christmas-to-tiktok-with-mariah-careys-christmastime-live%3flang%3den&c=10858524906764407316&mkt=en-us",
-     "datum": "2026-11-30T16:00:00+00:00",
      "text": "TikTok is the world's leading destination for short-form mobile videos. Our mission is to capture and present the world's creativity, knowledge, and moments that matter in everyday life. TikTok ...",
      "art": "nachtrag"
     }
@@ -387,15 +453,15 @@
      "✅"
     ],
     [
-     "05.12.",
-     "✅"
-    ],
-    [
      "06.12.",
      "✅"
     ],
     [
      "07.12.",
+     "✅"
+    ],
+    [
+     "08.12.",
      "✅"
     ]
    ]
@@ -405,29 +471,12 @@
    "name": "The Verge",
    "liste": "A",
    "test": false,
-   "neu": [
-    {
-     "titel": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
-     "link": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
-     "datum": "2026-12-07T01:05:21+00:00",
-     "text": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times notes that these sorts of settlements …",
-     "art": "neu",
-     "datei": "seiten/artikel/2026-12-07_the_verge_86c09723bd.md"
-    },
-    {
-     "titel": "YouTube is demonetizing AI music",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-     "datum": "2026-12-06T16:21:15+00:00",
-     "text": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness …",
-     "art": "neu",
-     "datei": "seiten/artikel/2026-12-07_the_verge_59c6f2f7c7.md"
-    }
-   ],
+   "neu": [],
    "hinweise": [],
    "status": "✅",
-   "neuester": "2026-12-07T01:05:21+00:00",
+   "neuester": "2026-12-08T00:40:03+00:00",
    "anzahl_im_feed": 10,
-   "ausgefiltert": 4,
+   "ausgefiltert": 10,
    "schon_gemeldet": 0,
    "verlauf": [
     [
@@ -447,15 +496,15 @@
      "✅"
     ],
     [
-     "05.12.",
-     "✅"
-    ],
-    [
      "06.12.",
      "✅"
     ],
     [
      "07.12.",
+     "✅"
+    ],
+    [
+     "08.12.",
      "✅"
     ]
    ]
@@ -467,16 +516,16 @@
    "test": false,
    "neu": [
     {
-     "titel": "Kurioser Diebstahl bei der Nasa: Mann bietet Mondrover-Rad auf Facebook an",
-     "link": "https://t3n.de/news/nasa-mondrover-rad-diebstahl-facebook-1777197/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-     "datum": "2026-12-06T18:55:37+00:00",
-     "text": "Auf digitalen Marktplätzen stehen täglich gebrauchte Autoreifen und Felgen für kleines Geld zum Verkauf. Als im Sommer 2025 jedoch ein einzelnes Metallrad im Netz auftauchte, schalteten sich US-Bundesermittler:innen ein. weiterlesen auf t3n.de",
+     "titel": "Meta startet Muse in Deutschland: Was der KI-Assistent für dich erledigen kann",
+     "link": "https://t3n.de/news/meta-muse-deutschland-ki-assistent-1777369/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+     "datum": "2026-12-07T15:15:07+00:00",
+     "text": "Deutsche User:innen mussten sich eine Weile gedulden, jetzt ist es soweit. Metas KI-Assistent Muse startet hierzulande durch. Wie du auf die Künstliche Intelligenz zugreifen kannst. weiterlesen auf t3n.de",
      "art": "neu"
     }
    ],
    "hinweise": [],
    "status": "✅",
-   "neuester": "2026-12-07T07:00:03+00:00",
+   "neuester": "2026-12-08T07:15:29+00:00",
    "anzahl_im_feed": 20,
    "ausgefiltert": 19,
    "schon_gemeldet": 0,
@@ -498,15 +547,15 @@
      "✅"
     ],
     [
-     "05.12.",
-     "✅"
-    ],
-    [
      "06.12.",
      "✅"
     ],
     [
      "07.12.",
+     "✅"
+    ],
+    [
+     "08.12.",
      "✅"
     ]
    ]
@@ -518,20 +567,41 @@
    "test": false,
    "neu": [
     {
+     "titel": "Introducing Scam Alert on WhatsApp",
+     "link": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/",
+     "datum": "2026-12-08T05:00:30+00:00",
+     "text": "We’re adding another layer of protection to WhatsApp with Scam Alert, a feature that warns you when a message may be a scam. The post Introducing Scam Alert on WhatsApp appeared first on Meta Newsroom .",
+     "art": "neu"
+    },
+    {
+     "titel": "Learn How to Make Your Posts Go Further on Threads",
+     "link": "https://about.fb.com/news/2026/12/how-to-make-your-posts-go-further-on-threads/",
+     "datum": "2026-12-07T16:30:02+00:00",
+     "text": "We're sharing an overview of how posts get recommended on Threads, with practical guidance to help your posts find an audience. The post Learn How to Make Your Posts Go Further on Threads appeared first on Meta Newsroom .",
+     "art": "neu"
+    },
+    {
+     "titel": "Meet Muse: Your Personal AI Agent, Now in the EU",
+     "link": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+     "datum": "2026-12-07T14:00:55+00:00",
+     "text": "From booking a ski weekend in the French Alps to finding the fashion from your saved Reels in Milan, or sourcing handmade gifts at Berlin’s Christmas markets to suit the people on your list – Muse can help you get it done. And from today, Meta’s personal AI …",
+     "art": "neu"
+    },
+    {
      "titel": "One-year update on Meta’s compliance with Australia’s social media ban",
      "link": "https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban/",
      "datum": "2026-12-07T03:33:51+00:00",
-     "text": "From December 2025 to 30 November 2026, we removed access to more than 1.5 million Facebook and Instagram accounts in Australia that we assessed as belonging to people under 16. Throughout 2026, we’ve strengthened AI detection, made reporting easier and …",
-     "art": "neu"
+     "text": "Ahead of the first anniversary of Australia’s social media ban on 10 December, we’re sharing our latest account removal figures and the improvements we’ve made this year. In our January 2026 update, we said that ongoing compliance would be “a multi-layered …",
+     "art": "48h"
     }
    ],
    "hinweise": [],
    "status": "✅",
-   "neuester": "2026-12-07T03:33:51+00:00",
+   "neuester": "2026-12-08T05:00:30+00:00",
    "anzahl_im_feed": 10,
    "links_auf_seite": 18,
-   "zeichen": 3637,
-   "schon_gemeldet": 0,
+   "zeichen": 3576,
+   "schon_gemeldet": 1,
    "verlauf": [
     [
      "05.12.",
@@ -550,15 +620,15 @@
      "✅"
     ],
     [
-     "05.12.",
-     "✅"
-    ],
-    [
      "06.12.",
      "✅"
     ],
     [
      "07.12.",
+     "✅"
+    ],
+    [
+     "08.12.",
      "✅"
     ]
    ]
@@ -593,15 +663,15 @@
      "💤"
     ],
     [
-     "05.12.",
-     "💤"
-    ],
-    [
      "06.12.",
      "💤"
     ],
     [
      "07.12.",
+     "💤"
+    ],
+    [
+     "08.12.",
      "💤"
     ]
    ]
@@ -611,12 +681,21 @@
    "name": "WhatsApp Blog",
    "liste": "B",
    "test": false,
-   "neu": [],
+   "neu": [
+    {
+     "titel": "Scam Alert: your new scam-spotting sidekick",
+     "link": "https://blog.whatsapp.com/scam-alert-your-new-scam-spotting-sidekick",
+     "datum": null,
+     "text": "",
+     "art": "seite",
+     "datei": "seiten/artikel/2026-12-08_whatsapp_blog_47b26b5765.md"
+    }
+   ],
    "hinweise": [],
-   "status": "💤",
+   "status": "✅",
    "neuester": null,
    "links_auf_seite": 14,
-   "zeichen": 3523,
+   "zeichen": 3560,
    "schon_gemeldet": 0,
    "verlauf": [
     [
@@ -636,16 +715,16 @@
      "💤"
     ],
     [
-     "05.12.",
-     "💤"
-    ],
-    [
      "06.12.",
      "💤"
     ],
     [
      "07.12.",
      "💤"
+    ],
+    [
+     "08.12.",
+     "✅"
     ]
    ]
   },
@@ -656,26 +735,33 @@
    "test": false,
    "neu": [
     {
+     "titel": "WhatsApp is testing a new premium profile badge on Android",
+     "link": "https://wabetainfo.com/whatsapp-is-testing-a-new-premium-profile-badge-on-android/",
+     "datum": "2026-12-08T00:00:08+00:00",
+     "text": "WhatsApp is working on a new feature that shows a premium badge in the profile page and the chat info screen. WhatsApp will automatically display the profile badge once users subscribe to the premium plan. This update will give their profile a recognizable …",
+     "art": "neu"
+    },
+    {
+     "titel": "WhatsApp is rolling out update insights in channels on iOS",
+     "link": "https://wabetainfo.com/whatsapp-is-rolling-out-update-insights-in-channels-on-ios/",
+     "datum": "2026-12-07T10:00:04+00:00",
+     "text": "WhatsApp is introducing a feature that lets channel admins get insights for individual updates. Admins can tap and hold any update to open the message menu and access the insights screen. WhatsApp offers insights for views, reactions, forwards, and stars. …",
+     "art": "neu"
+    },
+    {
      "titel": "WhatsApp is rolling out channel update insights on Android",
      "link": "https://wabetainfo.com/whatsapp-is-rolling-out-channel-update-insights-on-android/",
      "datum": "2026-12-07T00:00:05+00:00",
      "text": "WhatsApp is rolling out a new feature that lets channel admins check the performance of individual updates. Admins can open the insights screen for a specific update to see certain metrics. This feature allows admins to understand which update their audience …",
-     "art": "neu"
-    },
-    {
-     "titel": "WhatsApp is updating the username key on Android and iOS",
-     "link": "https://wabetainfo.com/whatsapp-is-updating-the-username-key-on-android-and-ios/",
-     "datum": "2026-12-06T00:00:08+00:00",
-     "text": "WhatsApp is rolling out an update to the username key that makes it longer and harder to guess. With this feature, users can now set a username key with 6 characters instead of 4. In addition, they can choose between a numeric and an alphanumeric format. …",
      "art": "48h"
     }
    ],
    "hinweise": [],
    "status": "✅",
-   "neuester": "2026-12-07T00:00:05+00:00",
+   "neuester": "2026-12-08T00:00:08+00:00",
    "anzahl_im_feed": 10,
    "links_auf_seite": 10,
-   "zeichen": 4640,
+   "zeichen": 4674,
    "schon_gemeldet": 1,
    "verlauf": [
     [
@@ -695,15 +781,15 @@
      "✅"
     ],
     [
-     "05.12.",
-     "✅"
-    ],
-    [
      "06.12.",
      "✅"
     ],
     [
      "07.12.",
+     "✅"
+    ],
+    [
+     "08.12.",
      "✅"
     ]
    ]
@@ -718,13 +804,9 @@
    "status": "💤",
    "neuester": null,
    "links_auf_seite": 18,
-   "zeichen": 5945,
+   "zeichen": 6128,
    "schon_gemeldet": 0,
    "verlauf": [
-    [
-     "05.12.",
-     "💤"
-    ],
     [
      "05.12.",
      "💤"
@@ -747,6 +829,10 @@
     ],
     [
      "07.12.",
+     "💤"
+    ],
+    [
+     "08.12.",
      "💤"
     ]
    ]
@@ -756,19 +842,23 @@
    "name": "YouTube Official Blog",
    "liste": "B",
    "test": false,
-   "neu": [],
+   "neu": [
+    {
+     "titel": "Chucky (MrBeast) on Dynamic Thumbnails, Video A/B, and the YouTube Algorithm",
+     "link": "https://blog.youtube/creator-and-artist-stories/chucky-mrbeast-dynamic-thumbnails-video-ab-youtube-algorithm/",
+     "datum": "2026-12-07T15:00:00+00:00",
+     "text": "MrBeast’s Chucky and YouTube’s Todd Beaupré explain how Dynamic Thumbnails and A/B testing optimize viewer engagement.",
+     "art": "neu"
+    }
+   ],
    "hinweise": [],
-   "status": "💤",
-   "neuester": "2026-12-04T21:40:00+00:00",
+   "status": "✅",
+   "neuester": "2026-12-07T15:00:00+00:00",
    "anzahl_im_feed": 20,
    "links_auf_seite": 19,
-   "zeichen": 7281,
+   "zeichen": 7371,
    "schon_gemeldet": 0,
    "verlauf": [
-    [
-     "05.12.",
-     "✅"
-    ],
     [
      "05.12.",
      "✅"
@@ -792,6 +882,10 @@
     [
      "07.12.",
      "💤"
+    ],
+    [
+     "08.12.",
+     "✅"
     ]
    ]
   },
@@ -800,10 +894,18 @@
    "name": "YouTube Creator Insider (Kanal-Feed)",
    "liste": "B",
    "test": false,
-   "neu": [],
+   "neu": [
+    {
+     "titel": "New! Likeness Detection on Mobile",
+     "link": "https://www.youtube.com/shorts/YQLiELVJISQ",
+     "datum": "2026-12-07T17:19:39+00:00",
+     "text": "YouTube is making it easier than ever to protect your identity… by expanding likeness detection to mobile! You can now onboard, receive alerts for potential AI-generated or altered matches of your face, and submit removal requests directly from the YouTube …",
+     "art": "neu"
+    }
+   ],
    "hinweise": [],
-   "status": "💤",
-   "neuester": "2026-12-01T14:42:37+00:00",
+   "status": "✅",
+   "neuester": "2026-12-07T17:19:39+00:00",
    "feed_adresse": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGg-UqjRgzhYDPJMr-9HXCg",
    "anzahl_im_feed": 15,
    "schon_gemeldet": 0,
@@ -819,6 +921,10 @@
     [
      "07.12.",
      "💤"
+    ],
+    [
+     "08.12.",
+     "✅"
     ]
    ]
   },
@@ -827,12 +933,39 @@
    "name": "Tubefilter",
    "liste": "B",
    "test": false,
-   "neu": [],
-   "hinweise": [
-    "seit über 48 Std. nichts Neues (letztes: 05.12. 02:45)"
+   "neu": [
+    {
+     "titel": "Top 50 Most Subscribed YouTube Channels Worldwide • Week Of 12/06/2026",
+     "link": "https://www.tubefilter.com/2026/12/07/top-50-most-subscribed-youtube-channels-worldwide-week-of-12-06-2026/",
+     "datum": "2026-12-08T00:01:44+00:00",
+     "text": "An official YouTube channel is on top of this week's Global Sub Top 50. YouTube Presents, a hub the platform uses to present partnerships with international stars like LISA, added one million new subscribers during the first week of December. MrBeast and The …",
+     "art": "neu"
+    },
+    {
+     "titel": "Top 50 Most Viewed YouTube Channels Worldwide • Week Of 12/06/2026",
+     "link": "https://www.tubefilter.com/2026/12/07/top-50-most-viewed-youtube-channels-worldwide-week-of-12-06-2026/",
+     "datum": "2026-12-07T23:24:01+00:00",
+     "text": "Cadel and Mia are no strangers to the top of our charts, and this week, they returned to the #1 position in the Global Top 50. The Australian couple channel collected 1.14 billion weekly views to outpace all other YouTube hubs during the first week of …",
+     "art": "neu"
+    },
+    {
+     "titel": "YouTube wants people to stop uploading AI music slop—but it won’t ban generated tracks",
+     "link": "https://www.tubefilter.com/2026/12/07/youtube-demonetizing-ai-music/",
+     "datum": "2026-12-07T20:20:34+00:00",
+     "text": "YouTube is effectively demonetizing all 100% AI-generated music tracks, plus expanding its celebrity deepfake detection system to voice matches. As we’ve written before, YouTube–and all other big tech-owned social media platforms–are in a pickle. They want …",
+     "art": "neu"
+    },
+    {
+     "titel": "Despite resistance from broadcasters and regulators, YouTube dominates Europe’s biggest markets",
+     "link": "https://www.tubefilter.com/2026/12/07/youtube-vs-broadcast-networks-europe-big-five-markets/",
+     "datum": "2026-12-07T20:20:02+00:00",
+     "text": "YouTube's viewership among European audiences has reached a tipping point. According to a report published by Ampere Analysis, YouTube is now outpacing traditional broadcast networks within Europe's busiest territories. London-based Ampere spread its …",
+     "art": "neu"
+    }
    ],
-   "status": "❄️",
-   "neuester": "2026-12-05T01:45:12+00:00",
+   "hinweise": [],
+   "status": "✅",
+   "neuester": "2026-12-08T00:01:44+00:00",
    "anzahl_im_feed": 12,
    "schon_gemeldet": 0,
    "verlauf": [
@@ -853,16 +986,16 @@
      "✅"
     ],
     [
-     "05.12.",
-     "✅"
-    ],
-    [
      "06.12.",
      "✅"
     ],
     [
      "07.12.",
      "❄️"
+    ],
+    [
+     "08.12.",
+     "✅"
     ]
    ]
   },
@@ -871,17 +1004,21 @@
    "name": "TechCrunch (Social)",
    "liste": "B",
    "test": false,
-   "neu": [],
+   "neu": [
+    {
+     "titel": "Reddit tightens teens’ access to chat, mature content, and more",
+     "link": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/",
+     "datum": "2026-12-07T17:00:00+00:00",
+     "text": "The social platform is disabling teens' access to public profiles and followers and will now only allow teens to initiate chat requests and prevent them from receiving requests from other users.",
+     "art": "neu"
+    }
+   ],
    "hinweise": [],
-   "status": "💤",
-   "neuester": "2026-12-04T22:22:13+00:00",
+   "status": "✅",
+   "neuester": "2026-12-07T17:00:00+00:00",
    "anzahl_im_feed": 20,
    "schon_gemeldet": 0,
    "verlauf": [
-    [
-     "05.12.",
-     "✅"
-    ],
     [
      "05.12.",
      "✅"
@@ -905,6 +1042,10 @@
     [
      "07.12.",
      "💤"
+    ],
+    [
+     "08.12.",
+     "✅"
     ]
    ]
   },
@@ -915,32 +1056,105 @@
    "test": false,
    "neu": [
     {
+     "titel": "Unified Pricing View In Google Merchant Center",
+     "link": "https://www.seroundtable.com/google-merchant-center-unified-pricing-view-42706.html",
+     "datum": "2026-12-07T20:22:00+00:00",
+     "text": "Google Merchant Center is rolling out a new Unified Pricing View that shows you a centralized dashboard pricing strategy across Google. Google said this allows \"you to evaluate your overall pricing impact at a glance without having to switch between multiple …",
+     "art": "neu"
+    },
+    {
+     "titel": "Google Shares A Notification Over Blocking Googlebot With HTTP 403",
+     "link": "https://www.seroundtable.com/google-notification-blocking-googlebot-http-403-42705.html",
+     "datum": "2026-12-07T20:05:00+00:00",
+     "text": "John Mueller from Google shared an example notification his team may send a site that is blocking Google, specifically blocking Googlebot with HTTP 403 headers. I believe this would be manually sent but through Google Search Console for some sites that may …",
+     "art": "neu"
+    },
+    {
+     "titel": "Google Search Console Precision Improvements In Branded Query Classification",
+     "link": "https://www.seroundtable.com/google-search-console-improvements-in-branded-query-classification-42704.html",
+     "datum": "2026-12-07T17:38:00+00:00",
+     "text": "You may see a decrease in clicks and impressions when filtering to branded queries starting from December 5, 2026, due to \"precision improvements in branded query classification\" that Google made to the Search Console performance reports. This would appear …",
+     "art": "neu"
+    },
+    {
+     "titel": "Bing Search Hanukkah Dreidel Game",
+     "link": "https://www.seroundtable.com/bing-hanukkah-dreidel-game-42702.html",
+     "datum": "2026-12-07T16:20:00+00:00",
+     "text": "If you search for Hanukkah on Bing, you will get this fun interactive dreidel game that you can spin. Google has its Menorah for the holiday and you can always ask Google to spin a dreidel but now Bing has it if you just search for Hanukkah.",
+     "art": "neu"
+    },
+    {
+     "titel": "Report: $130 Billion Public Company Dropped Out Of Google Search Over Tech Issue?",
+     "link": "https://www.seroundtable.com/billion-dollar-google-penalty-42701.html",
+     "datum": "2026-12-07T15:52:00+00:00",
+     "text": "The SEO community is buzzing about a $130 billion company named Fortinet that has reportedly been hit by a Google Search penalty, a manual action, and has seen its homepage delisted from Google Search and its overall search ranking decline, along with huge …",
+     "art": "neu"
+    },
+    {
+     "titel": "Daily Search Forum Recap: December 7, 2026",
+     "link": "https://www.seroundtable.com/recap-12-07-2026-42698.html",
+     "datum": "2026-12-07T15:00:00+00:00",
+     "text": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web. Google Discover is now combating AI slop with alignment with search signals...",
+     "art": "neu"
+    },
+    {
+     "titel": "Google Discover Combats AI Slop & Eligibility Gate",
+     "link": "https://www.seroundtable.com/google-discover-ai-slop-eligibility-gate-42689.html",
+     "datum": "2026-12-07T12:51:00+00:00",
+     "text": "At the Google Search Central Live event in Zurich this past Friday, Google spoke about its efforts in preventing AI slop from showing up in Google Discover. What caught my eye was a bit different from the rest of the SEO world, in that the slide showed \"To …",
+     "art": "neu"
+    },
+    {
+     "titel": "Google Ads Are Coming To Gemini Suggests Google Job Posting",
+     "link": "https://www.seroundtable.com/google-ads-to-gemini-42692.html",
+     "datum": "2026-12-07T12:41:00+00:00",
+     "text": "For the past year or two, Google has repeatedly said it has no plans to bring ads to Gemini or the Gemini app. Well, that might change, as a new Google job listing says it is looking to bring advertising to the Gemini app.",
+     "art": "neu"
+    },
+    {
+     "titel": "OpenAI Tests More Visual ChatGPT Ads With Call-To-Action",
+     "link": "https://www.seroundtable.com/visual-chatgpt-ads-42697.html",
+     "datum": "2026-12-07T12:31:00+00:00",
+     "text": "OpenAI is testing more visual call-to-action ads with not just a single image but multiple images. Earlier, OpenAI announced \"new call-to-action added to single image ads,\" but now it seems these ChatGPT ads have call-to-actions added to multiple-image ads.",
+     "art": "neu"
+    },
+    {
+     "titel": "Google Ads Excluded Products Filter",
+     "link": "https://www.seroundtable.com/google-ads-filter-excluded-products-42687.html",
+     "datum": "2026-12-07T12:21:00+00:00",
+     "text": "Google Ads has a new feature for advertisers to quickly filter excluded products by (a) display excluded products or (b) hide excluded products. This should make it a bit faster to go through your products ads within Google Ads.",
+     "art": "neu"
+    },
+    {
+     "titel": "Google Updates Crawling Errors, Sitemaps, Multi-Regional/Lingual Sites",
+     "link": "https://www.seroundtable.com/google-updates-seo-docs-42696.html",
+     "datum": "2026-12-07T12:15:00+00:00",
+     "text": "Google updated four of its search developer help documents this morning including the Troubleshoot Google Search crawling errors, Build and submit a sitemap, Managing multi-regional and multilingual sites, and Manage your sitemaps with a sitemap index file. …",
+     "art": "neu"
+    },
+    {
+     "titel": "Google Added googsrc=ai-uk To UK Google Search AI Features On Dec 1",
+     "link": "https://www.seroundtable.com/googsrc-ai-uk-42686.html",
+     "datum": "2026-12-07T12:11:00+00:00",
+     "text": "I keep getting messages from SEOs and site owners saying they are seeing googsrc=ai-uk in their logs and in the URL parameters of referrals from Google Search. I covered this in my big December 1 story, but I guess it was missed. When searchers in the United …",
+     "art": "neu"
+    },
+    {
      "titel": "Google Search Interview On 2027, Search Console Releases, AI Agents & More",
      "link": "https://www.seroundtable.com/google-search-interview-2027-42695.html",
      "datum": "2026-12-06T15:55:00+00:00",
      "text": "Aleyda Solis sat down with John Mueller, Martin Splitt, and Daniel Waisberg of the Google Search team for an hour-long interview. Aleyda summed up the interview on her blog if you don't want to watch the whole interview, but the key points that I liked were …",
-     "art": "neu"
-    },
-    {
-     "titel": "Google Search Engine Optimization",
-     "link": "https://www.seroundtable.com/category/google-seo",
-     "datum": null,
-     "text": "",
-     "art": "seite"
+     "art": "48h"
     }
    ],
    "hinweise": [],
    "status": "✅",
-   "neuester": "2026-12-06T15:55:00+00:00",
+   "neuester": "2026-12-07T20:22:00+00:00",
    "anzahl_im_feed": 15,
    "links_auf_seite": 28,
-   "zeichen": 4119,
-   "schon_gemeldet": 0,
+   "zeichen": 4190,
+   "schon_gemeldet": 1,
    "verlauf": [
-    [
-     "05.12.",
-     "✅"
-    ],
     [
      "05.12.",
      "✅"
@@ -964,6 +1178,10 @@
     [
      "07.12.",
      "✅"
+    ],
+    [
+     "08.12.",
+     "✅"
     ]
    ]
   },
@@ -972,21 +1190,44 @@
    "name": "onlinemarketing.de (Social Media)",
    "liste": "B",
    "test": false,
-   "neu": [],
-   "hinweise": [
-    "seit über 48 Std. nichts Neues (letztes: 04.12. 12:17)"
+   "neu": [
+    {
+     "titel": "LinkedIn bekommt Topics-Bereich, Post Previews und lässt dich endlich Text fetten",
+     "link": "https://onlinemarketing.de/social-media-marketing/linkedin-topics-bereich-post-previews-text-fetten",
+     "datum": "2026-12-07T10:00:27+00:00",
+     "text": "Lang erwartete Updates für die Textformatierung, eine Vorschau von Posts und ein ganz neuer Topics-Reiter sollen die Plattformerfahrung auf LinkedIn optimieren. Doch nicht alle User können diese Vorteile direkt nutzen.",
+     "art": "neu"
+    },
+    {
+     "titel": "Muse startet in Deutschland",
+     "link": "https://onlinemarketing.de/technologie/muse-startet-in-deutschland",
+     "datum": "2026-12-07T08:27:11+00:00",
+     "text": "Metas Vorzeige-Agent Muse kommt nach dem erfolgreichen US-Start und dem Roll-out auf Instagram jetzt endlich in die EU. Der Download und die Nutzung sind auch in Deutschland schon möglich.",
+     "art": "neu"
+    },
+    {
+     "titel": "OpenAI dots: Persönliche Agents für Pro und Plus User in Deutschland",
+     "link": "https://onlinemarketing.de/technologie/openai-dots-pro-plus-user-deutschland",
+     "datum": "2026-12-07T08:12:00+00:00",
+     "text": "Mit Marken wie CHECK24, Kleinanzeigen, Knuspr launcht OpenAI die dots für Privat-User mit Pro- und Plus-Zugang für ChatGPT in Deutschland. Ein dot kann hochpersonalisiert Aufgaben für dich übernehmen.",
+     "art": "48h"
+    },
+    {
+     "titel": "Google-Suche soll 2027 zum Personal Knowledge Agent werden",
+     "link": "https://onlinemarketing.de/seo/google-suche-2027-personal-knowledge-agent",
+     "datum": "2026-12-07T07:55:00+00:00",
+     "text": "Als Antwort auf populäre Agents möchte Google laut internen Dokumenten die Suche in eine persönliche Agent-Umgebung verwandeln. Das würde die Internetsuche grundlegend verändern. Google baut dafür die Verknüpfung mit Apps wie Gemini, Gmail und Co. aus, …",
+     "art": "neu"
+    }
    ],
-   "status": "❄️",
-   "neuester": "2026-12-04T11:17:55+00:00",
+   "hinweise": [],
+   "status": "✅",
+   "neuester": "2026-12-07T10:00:27+00:00",
    "anzahl_im_feed": 10,
    "links_auf_seite": 35,
-   "zeichen": 6179,
-   "schon_gemeldet": 0,
+   "zeichen": 6286,
+   "schon_gemeldet": 1,
    "verlauf": [
-    [
-     "05.12.",
-     "✅"
-    ],
     [
      "05.12.",
      "✅"
@@ -1010,6 +1251,10 @@
     [
      "07.12.",
      "❄️"
+    ],
+    [
+     "08.12.",
+     "✅"
     ]
    ]
   },
@@ -1018,18 +1263,47 @@
    "name": "Dr. Web",
    "liste": "B",
    "test": false,
-   "neu": [],
+   "neu": [
+    {
+     "titel": "FIRST STARS aus Berlin: Performance-Marketing-Agentur mit Erfolgsbonus",
+     "link": "https://www.drweb.de/first-stars/",
+     "datum": "2026-12-08T05:08:31+00:00",
+     "text": "FIRST STARS aus Berlin steuert Werbekampagnen bei Google, Meta, TikTok und Pinterest sowie Partnerprogramme beim Netzwerk AWIN. Einen Teil ihres Honorars bekommt die Agentur erst, wenn die Kampagnen das vereinbarte Ziel erreichen. Gründer Henning Hock …",
+     "art": "neu",
+     "datei": "seiten/artikel/2026-12-08_drweb_9eb38a75f0.md"
+    },
+    {
+     "titel": "Meta startet den KI-Agenten Muse in der EU, und das KI-Training ist ab Werk eingeschaltet",
+     "link": "https://www.drweb.de/meta-muse-eu-start-ki-training/",
+     "datum": "2026-12-07T17:50:57+00:00",
+     "text": "Meta bietet seinen KI-Agenten Muse seit dem 7. Dezember auch Erwachsenen in der EU an, als App für iOS und Android sowie im Browser unter muse.ai. Ein KI-Agent beantwortet nicht nur Fragen, sondern erledigt Aufgaben selbst, etwa eine Reise buchen oder eine …",
+     "art": "neu",
+     "datei": "seiten/artikel/2026-12-08_drweb_5f4f723f3c.md"
+    },
+    {
+     "titel": "Click to Chat: Alte WhatsApp-Buttons nehmen ungeprüft Skriptcode an",
+     "link": "https://www.drweb.de/click-to-chat-sicherheitsluecke-alte-oberflaeche/",
+     "datum": "2026-12-07T17:41:27+00:00",
+     "text": "Das WordPress-Plugin Click to Chat hat in seiner alten Oberfläche eine Sicherheitslücke, über die sich fremde Skripte dauerhaft in Seiten hinterlegen lassen. Wordfence, ein US-Anbieter für WordPress-Sicherheit, bewertet den Fehler nach CVSS 3.1 mit 7,2, also …",
+     "art": "neu",
+     "datei": "seiten/artikel/2026-12-08_drweb_829444ea74.md"
+    },
+    {
+     "titel": "Eine Vektordatenbank findet auch Texte, in denen das Suchwort fehlt",
+     "link": "https://www.drweb.de/vektordatenbank/",
+     "datum": "2026-12-07T11:38:05+00:00",
+     "text": "Die Suche von Spotify fand zur Eingabe „electric cars climate impact“, auf Deutsch etwa „Klimafolgen von Elektroautos“, keine einzige Podcastfolge, obwohl passende Folgen im Katalog standen. In keinem Titel dieser Folgen kamen alle vier Suchwörter vor. Im …",
+     "art": "neu",
+     "datei": "seiten/artikel/2026-12-08_drweb_318ee240e2.md"
+    }
+   ],
    "hinweise": [],
    "status": "✅",
-   "neuester": "2026-12-07T07:36:39+00:00",
+   "neuester": "2026-12-08T07:34:50+00:00",
    "anzahl_im_feed": 50,
-   "ausgefiltert": 39,
+   "ausgefiltert": 46,
    "schon_gemeldet": 0,
    "verlauf": [
-    [
-     "05.12.",
-     "✅"
-    ],
     [
      "05.12.",
      "✅"
@@ -1052,6 +1326,10 @@
     ],
     [
      "07.12.",
+     "✅"
+    ],
+    [
+     "08.12.",
      "✅"
     ]
    ]
@@ -1085,15 +1363,15 @@
      "💤"
     ],
     [
-     "05.12.",
-     "💤"
-    ],
-    [
      "06.12.",
      "💤"
     ],
     [
      "07.12.",
+     "💤"
+    ],
+    [
+     "08.12.",
      "💤"
     ]
    ]
@@ -1105,11 +1383,11 @@
    "test": false,
    "neu": [],
    "hinweise": [],
-   "status": "💤",
+   "status": "✅",
    "neuester": null,
    "links_auf_seite": 113,
-   "zeichen": 21001,
-   "ausgefiltert": 0,
+   "zeichen": 20976,
+   "ausgefiltert": 2,
    "schon_gemeldet": 0,
    "verlauf": [
     [
@@ -1129,16 +1407,16 @@
      "💤"
     ],
     [
-     "05.12.",
-     "💤"
-    ],
-    [
      "06.12.",
      "💤"
     ],
     [
      "07.12.",
      "💤"
+    ],
+    [
+     "08.12.",
+     "✅"
     ]
    ]
   },
@@ -1168,10 +1446,6 @@
     ],
     [
      "05.12.",
-     "✅"
-    ],
-    [
-     "05.12.",
      "💤"
     ],
     [
@@ -1180,6 +1454,10 @@
     ],
     [
      "07.12.",
+     "💤"
+    ],
+    [
+     "08.12.",
      "💤"
     ]
    ]
@@ -1191,33 +1469,33 @@
    "test": false,
    "neu": [
     {
+     "titel": "YouTube Is Moving Beyond Thumbnail Testing",
+     "link": "https://wersm.com/youtube-is-moving-beyond-thumbnail-testing/",
+     "datum": "2026-12-07T23:28:07+00:00",
+     "text": "YouTube is expanding creator experimentation from thumbnail tests toward a broader system that connects packaging, audience segments, openings and retention.",
+     "art": "neu"
+    },
+    {
+     "titel": "Publicis Puts Social, AI and Creators Under One New Practice",
+     "link": "https://wersm.com/publicis-le-truc-social-ai-creator-practice/",
+     "datum": "2026-12-07T23:26:26+00:00",
+     "text": "Publicis’ Le Truc has launched Le C.L.I.C., a new practice combining social, creators, earned influence, AI and data under Julianna Richter.",
+     "art": "neu"
+    },
+    {
      "titel": "YouTube Will Exclude Fully AI-Generated Tracks From Subscription Payouts",
      "link": "https://wersm.com/youtube-exclude-fully-ai-generated-tracks-subscription-payouts/",
      "datum": "2026-12-06T13:00:47+00:00",
      "text": "YouTube says fully AI-generated tracks will be excluded from subscription payouts, while AI-assisted music remains in a different category.",
-     "art": "neu"
-    },
-    {
-     "titel": "TikTok Turns Its 2026 Recap Into A Searchable In-App Experience",
-     "link": "https://wersm.com/tiktok-turns-2026-recap-into-searchable-in-app-experience/",
-     "datum": "2026-12-05T17:36:50+00:00",
-     "text": "TikTok's 2026 year-end recap turns the platform's biggest moments into a searchable, interactive in-app experience built around personal memories, rankings and collectible rewards.",
-     "art": "48h"
-    },
-    {
-     "titel": "YouTube Recap 2026 Turns Viewing History Into a Fandom Identity",
-     "link": "https://wersm.com/youtube-recap-2026-viewing-history-fandom-identity/",
-     "datum": "2026-12-05T17:29:59+00:00",
-     "text": "YouTube Recap 2026 adds a six-year scrapbook, interactive trivia, and top-fan status, turning viewing history into a shareable identity product.",
      "art": "48h"
     }
    ],
    "hinweise": [],
    "status": "✅",
-   "neuester": "2026-12-07T00:11:18+00:00",
+   "neuester": "2026-12-07T23:29:27+00:00",
    "anzahl_im_feed": 60,
-   "ausgefiltert": 2,
-   "schon_gemeldet": 2,
+   "ausgefiltert": 4,
+   "schon_gemeldet": 1,
    "verlauf": [
     [
      "05.12.",
@@ -1236,15 +1514,15 @@
      "✅"
     ],
     [
-     "05.12.",
-     "✅"
-    ],
-    [
      "06.12.",
      "✅"
     ],
     [
      "07.12.",
+     "✅"
+    ],
+    [
+     "08.12.",
      "✅"
     ]
    ]
@@ -1286,15 +1564,15 @@
      "💤"
     ],
     [
-     "05.12.",
-     "💤"
-    ],
-    [
      "06.12.",
      "💤"
     ],
     [
      "07.12.",
+     "💤"
+    ],
+    [
+     "08.12.",
      "💤"
     ]
    ]
@@ -1304,17 +1582,25 @@
    "name": "Lindsey Gamble Newsletter",
    "liste": "B",
    "test": false,
-   "neu": [],
+   "neu": [
+    {
+     "titel": "Dec 7, 2026 • 5 min read Creators Are More Than an Alternative to Traditional Media 📺 Creator audiences may be undervalued compared to traditional TV audiences, according to new research from Comscore",
+     "link": "https://lindseygamble.beehiiv.com/p/creators-are-more-than-an-alternative-to-traditional-media",
+     "datum": null,
+     "text": "",
+     "art": "seite"
+    }
+   ],
    "hinweise": [],
-   "status": "💤",
+   "status": "✅",
    "neuester": null,
    "links_auf_seite": 9,
-   "zeichen": 2323,
+   "zeichen": 2318,
    "ausgabe": {
-    "link": "https://lindseygamble.beehiiv.com/p/where-116b-in-creator-marketing-spend-is-going",
-    "titel": "Creator Economy News: Paid Media Growth, Instagram Affiliate Links, and Creator Monetization Updates",
-    "zeichen": 12351,
-    "neu": false,
+    "link": "https://lindseygamble.beehiiv.com/p/creators-are-more-than-an-alternative-to-traditional-media",
+    "titel": "Creator Marketing vs. TV Advertising: Are Creators Undervalued?",
+    "zeichen": 9667,
+    "neu": true,
     "datei": "seiten/lindsey_gamble_neueste.md"
    },
    "schon_gemeldet": 0,
@@ -1336,16 +1622,16 @@
      "💤"
     ],
     [
-     "05.12.",
-     "💤"
-    ],
-    [
      "06.12.",
      "💤"
     ],
     [
      "07.12.",
      "💤"
+    ],
+    [
+     "08.12.",
+     "✅"
     ]
    ]
   },
@@ -1354,10 +1640,35 @@
    "name": "Spotify Newsroom",
    "liste": "C",
    "test": false,
-   "neu": [],
+   "neu": [
+    {
+     "titel": "Creators transformam podcasts em experiência imersiva do Spotify para fãs no Brasil",
+     "link": "https://newsroom.spotify.com/2026-12-07/brasil-podcasts-evento-fas-episodios-especiais/",
+     "datum": "2026-12-07T18:34:14+00:00",
+     "text": "Se tem algo melhor do que dar play no seu podcast favorito, é poder mergulhar no universo dele. E foi exatamente isso que 600 fãs fizeram durante um fim de semana de setembro, em São Paulo, na primeira edição do Podcast In Real Life do Spotify. Na Casa …",
+     "art": "neu",
+     "datei_fehler": "HTTP 406"
+    },
+    {
+     "titel": "Creators Brought Their Podcasts to Life at Spotify’s Fan Experience in Brazil",
+     "link": "https://newsroom.spotify.com/2026-12-07/brazil-podcasts-fan-event-special-episodes/",
+     "datum": "2026-12-07T17:42:03+00:00",
+     "text": "There’s nothing better than settling in to watch or listen to your favorite podcast…except maybe stepping inside it. Over one weekend in September, 600 fans did exactly that at Spotify’s first-ever Podcast In Real Life event in São Paulo, Brazil. Creators …",
+     "art": "neu",
+     "datei_fehler": "HTTP 406"
+    },
+    {
+     "titel": "The One and Only Elton John Will Headline Spotify’s Sixth Billions Club Live in London",
+     "link": "https://newsroom.spotify.com/2026-12-07/elton-john-billions-club-live/",
+     "datum": "2026-12-07T17:27:28+00:00",
+     "text": "You can’t write the history of modern music without Elton John, and on December 17, he’s bringing that history home. Elton will headline the next installment of Billions Club Live with a special one-night-only concert in London, played exclusively for his …",
+     "art": "neu",
+     "datei_fehler": "HTTP 406"
+    }
+   ],
    "hinweise": [],
-   "status": "💤",
-   "neuester": "2026-12-02T16:45:16+00:00",
+   "status": "✅",
+   "neuester": "2026-12-07T18:34:14+00:00",
    "anzahl_im_feed": 10,
    "schon_gemeldet": 0,
    "verlauf": [
@@ -1378,16 +1689,16 @@
      "💤"
     ],
     [
-     "05.12.",
-     "💤"
-    ],
-    [
      "06.12.",
      "💤"
     ],
     [
      "07.12.",
      "💤"
+    ],
+    [
+     "08.12.",
+     "✅"
     ]
    ]
   },
@@ -1421,15 +1732,15 @@
      "💤"
     ],
     [
-     "05.12.",
-     "💤"
-    ],
-    [
      "06.12.",
      "💤"
     ],
     [
      "07.12.",
+     "💤"
+    ],
+    [
+     "08.12.",
      "💤"
     ]
    ]
@@ -1439,12 +1750,55 @@
    "name": "Hypebot",
    "liste": "C",
    "test": false,
-   "neu": [],
+   "neu": [
+    {
+     "titel": "Recording in Paradise: 8 of the World's Most Beautiful Recording Studios",
+     "link": "https://www.hypebot.com/recording-in-paradise-8-of-the-worlds-most-beautiful-recording-studios/",
+     "datum": null,
+     "text": "",
+     "art": "seite"
+    },
+    {
+     "titel": "Leaked Label Report Exposes Unlabeled AI Music on Streamers",
+     "link": "https://www.hypebot.com/leaked-label-report-exposes-unlabeled-ai-music-on-streamers/",
+     "datum": null,
+     "text": "",
+     "art": "seite"
+    },
+    {
+     "titel": "YouTube Cuts AI Music Royalties, Adds Voice Clone Detector",
+     "link": "https://www.hypebot.com/youtube-cuts-ai-music-royalties-adds-voice-clone-detector/",
+     "datum": null,
+     "text": "",
+     "art": "seite"
+    },
+    {
+     "titel": "Accessibility Shouldn’t Be a Research Project: Meet Full Circle Access",
+     "link": "https://www.hypebot.com/accessibility-shouldnt-be-a-research-project-meet-full-circle-access/",
+     "datum": null,
+     "text": "",
+     "art": "seite"
+    },
+    {
+     "titel": "Your Morning Coffee Podcast: Top Label News, Spotify Wrapped & Songwriter Wars, AI on YouTube",
+     "link": "https://www.hypebot.com/your-morning-coffee-podcast-top-label-news-spotify-wrapped-songwriter-wars-ai-on-youtube/",
+     "datum": null,
+     "text": "",
+     "art": "seite"
+    },
+    {
+     "titel": "The Latest Music Industry News",
+     "link": "https://www.hypebot.com/the-latest-music-industry-news/",
+     "datum": null,
+     "text": "",
+     "art": "seite"
+    }
+   ],
    "hinweise": [],
-   "status": "💤",
+   "status": "✅",
    "neuester": null,
-   "links_auf_seite": 30,
-   "zeichen": 4442,
+   "links_auf_seite": 31,
+   "zeichen": 4650,
    "schon_gemeldet": 0,
    "verlauf": [
     [
@@ -1464,16 +1818,16 @@
      "💤"
     ],
     [
-     "05.12.",
-     "💤"
-    ],
-    [
      "06.12.",
      "💤"
     ],
     [
      "07.12.",
      "💤"
+    ],
+    [
+     "08.12.",
+     "✅"
     ]
    ]
   },
@@ -1484,19 +1838,26 @@
    "test": false,
    "neu": [
     {
-     "titel": "YouTube is cutting fully AI-generated tracks out of its subscription payouts – and launching a tool to detect AI clones of artists’ singing voices",
-     "link": "https://www.musicbusinessworldwide.com/youtube-is-cutting-fully-ai-generated-tracks-out-of-its-subscription-payouts-and-launching-a-tool-to-detect-ai-clones-of-artists-singing-voices/",
-     "datum": "2026-12-05T08:20:10+00:00",
-     "text": "\"When fans pay for a music subscription on YouTube, that money should benefit the people who make the music,\" says Google giant Source",
-     "art": "48h"
+     "titel": "Plot twist: Suno backs YouTube move to demonetize 100% AI music",
+     "link": "https://www.musicbusinessworldwide.com/plot-twist-suno-backs-youtube-move-to-demonetize-100-ai-music/",
+     "datum": "2026-12-07T18:38:10+00:00",
+     "text": "Suno's post carries the subheading: \"Why demonetizing low-intent music is good for the music ecosystem.\" Source",
+     "art": "neu"
+    },
+    {
+     "titel": "The MBW Podcast: ElevenLabs, Suno, Michael Caine, Spotify’s ‘Marketplace’",
+     "link": "https://www.musicbusinessworldwide.com/the-mbw-podcast-elevenlabs-suno-michael-caine-spotifys-marketplace/",
+     "datum": "2026-12-07T17:50:54+00:00",
+     "text": "It's available to watch/listen to right here, or on your favorite podcast platform now (Spotify, YouTube, Apple Podcasts, etc.) Source",
+     "art": "neu"
     }
    ],
    "hinweise": [],
    "status": "✅",
-   "neuester": "2026-12-05T08:20:10+00:00",
+   "neuester": "2026-12-07T18:38:10+00:00",
    "anzahl_im_feed": 10,
-   "ausgefiltert": 0,
-   "schon_gemeldet": 1,
+   "ausgefiltert": 4,
+   "schon_gemeldet": 0,
    "verlauf": [
     [
      "05.12.",
@@ -1515,15 +1876,15 @@
      "✅"
     ],
     [
-     "05.12.",
-     "✅"
-    ],
-    [
      "06.12.",
      "✅"
     ],
     [
      "07.12.",
+     "✅"
+    ],
+    [
+     "08.12.",
      "✅"
     ]
    ]
@@ -1533,10 +1894,46 @@
    "name": "RouteNote Blog",
    "liste": "C",
    "test": false,
-   "neu": [],
+   "neu": [
+    {
+     "titel": "The biggest music industry news | November 2026 roundup",
+     "link": "https://routenote.com/blog/music-industry-news-november-2026/",
+     "datum": "2026-12-07T15:48:24+00:00",
+     "text": "Updates to the RouteNote app, Spotify launches Artist Profile Protection and gives Wrapped tips, and YouTube tidies its navigation. Plus, Instagram’s Story editing, UMG’s research, and SoundCloud and Tidal’s clampdown on AI music. New updates to the …",
+     "art": "neu"
+    },
+    {
+     "titel": "Sonos brings one-tap music playback to iPhone Home Screen with new widgets",
+     "link": "https://routenote.com/blog/sonos-ios-home-screen-widgets/",
+     "datum": "2026-12-07T13:42:43+00:00",
+     "text": "Sonos has introduced three new iOS widgets, giving iPhone users quicker access to their favourite music, recently played tracks and personalised playback presets. The post Sonos brings one-tap music playback to iPhone Home Screen with new widgets appeared …",
+     "art": "neu"
+    },
+    {
+     "titel": "UK petition calls for personality rights to protect artists from AI deepfakes",
+     "link": "https://routenote.com/blog/uk-petition-personality-rights-ai-deepfakes/",
+     "datum": "2026-12-07T12:30:24+00:00",
+     "text": "Intellectual property expert Hayleigh Bosher is calling for new legal protections that would give artists and performers greater control over how AI uses their voices, images and likenesses. Intellectual property expert Hayleigh Bosher has launched a UK …",
+     "art": "neu"
+    },
+    {
+     "titel": "YouTube introduces new protections for artists as AI music grows",
+     "link": "https://routenote.com/blog/youtube-new-ai-music-artist-protections/",
+     "datum": "2026-12-07T11:02:36+00:00",
+     "text": "YouTube is introducing voice likeness detection, changes to music subscription payouts and improved music discovery to protect human artists from the growing impact of AI-generated music. The post YouTube introduces new protections for artists as AI music …",
+     "art": "neu"
+    },
+    {
+     "titel": "Instagram adds Apple Music integration to make saving songs easier",
+     "link": "https://routenote.com/blog/instagram-adds-apple-music-integration/",
+     "datum": "2026-12-07T09:27:54+00:00",
+     "text": "Instagram users can now save music directly to Apple Music, making it easier for artists to turn social media discoveries into streams. The post Instagram adds Apple Music integration to make saving songs easier appeared first on RouteNote Blog .",
+     "art": "neu"
+    }
+   ],
    "hinweise": [],
-   "status": "💤",
-   "neuester": "2026-12-04T15:13:27+00:00",
+   "status": "✅",
+   "neuester": "2026-12-07T15:48:24+00:00",
    "anzahl_im_feed": 5,
    "schon_gemeldet": 0,
    "verlauf": [
@@ -1557,16 +1954,16 @@
      "✅"
     ],
     [
-     "05.12.",
-     "✅"
-    ],
-    [
      "06.12.",
      "✅"
     ],
     [
      "07.12.",
      "💤"
+    ],
+    [
+     "08.12.",
+     "✅"
     ]
    ]
   },
@@ -1601,15 +1998,15 @@
      "💤"
     ],
     [
-     "05.12.",
-     "💤"
-    ],
-    [
      "06.12.",
      "💤"
     ],
     [
      "07.12.",
+     "💤"
+    ],
+    [
+     "08.12.",
      "💤"
     ]
    ]
@@ -1644,15 +2041,15 @@
      "💤"
     ],
     [
-     "05.12.",
-     "💤"
-    ],
-    [
      "06.12.",
      "💤"
     ],
     [
      "07.12.",
+     "💤"
+    ],
+    [
+     "08.12.",
      "💤"
     ]
    ]
@@ -1686,15 +2083,15 @@
      "💤"
     ],
     [
-     "05.12.",
-     "💤"
-    ],
-    [
      "06.12.",
      "💤"
     ],
     [
      "07.12.",
+     "💤"
+    ],
+    [
+     "08.12.",
      "💤"
     ]
    ]
@@ -1707,15 +2104,11 @@
    "neu": [],
    "hinweise": [],
    "status": "✅",
-   "neuester": "2026-12-07T08:00:00+00:00",
+   "neuester": "2026-12-07T20:58:04+00:00",
    "anzahl_im_feed": 20,
-   "ausgefiltert": 3,
+   "ausgefiltert": 8,
    "schon_gemeldet": 0,
    "verlauf": [
-    [
-     "05.12.",
-     "✅"
-    ],
     [
      "05.12.",
      "✅"
@@ -1739,6 +2132,10 @@
     [
      "07.12.",
      "✅"
+    ],
+    [
+     "08.12.",
+     "✅"
     ]
    ]
   },
@@ -1749,63 +2146,84 @@
    "test": false,
    "neu": [
     {
-     "titel": "CREATOR ECONOMY JOB MARKET · Q4 2026 $119K typical posted US salary Median posted salary by seniority Entry level $69K Mid-senior $136K Director $175K Executive $196K Download the full report →",
-     "link": "https://www.netinfluencer.com/jobs/market-report/?utm_source=netinfluencer&utm_medium=site_rail&utm_campaign=job-market-report-q4-2026&utm_content=rail-b",
-     "datum": null,
-     "text": "",
-     "art": "seite"
+     "titel": "How the Try Guys Built a Subscription Business to Get Off the Brand-Deal Rollercoaster",
+     "link": "https://www.netinfluencer.com/try-guys-2nd-try-subscription-business/",
+     "datum": "2026-12-07T21:19:47+00:00",
+     "text": "The Try Guys, the former BuzzFeed comedy group whose YouTube channel has nearly 7.9 million subscribers, launched a paid streaming service, 2nd try, after their brand-deal income collapsed, co-founders Zach Kornfeld and Keith Habersberger said on “Colin and …",
+     "art": "neu"
     },
     {
-     "titel": "Sr. Coordinator, Football Excel Sports Management · Irvine, United States",
-     "link": "https://www.netinfluencer.com/jobs/sr-coordinator-football-at-excel-sports-management/",
-     "datum": null,
-     "text": "",
-     "art": "seite"
+     "titel": "Meta Lists IRL, a Standalone Local Events App That Pulls Listings From Instagram",
+     "link": "https://www.netinfluencer.com/meta-lists-irl-a-standalone-local-events-app-that-pulls-listings-from-instagram/",
+     "datum": "2026-12-07T17:03:37+00:00",
+     "text": "Meta has listed IRL, a free iPhone app for finding local events, on Apple’s App Store with an expected launch date of April 27, 2027, TechCrunch reported on December 1, making it the latest in a string of standalone apps from the owner of Facebook and …",
+     "art": "neu"
     },
     {
-     "titel": "Sales Manager, Connexity Connexity · New York City, United States",
-     "link": "https://www.netinfluencer.com/jobs/sales-manager-connexity-at-connexity-skimlinks-a-taboola-company/",
-     "datum": null,
-     "text": "",
-     "art": "seite"
+     "titel": "IShowSpeed Says Every Brand Deal Must Pass Three Tests, and “Would My Fans Love It?” Comes First",
+     "link": "https://www.netinfluencer.com/ishowspeed-brand-deal-three-tests/",
+     "datum": "2026-12-07T16:37:02+00:00",
+     "text": "Darren “IShowSpeed” Watkins Jr., the 21-year-old streamer with more than 63 million YouTube subscribers, said he checks every brand deal against three tests and ranks fan reaction above the rest, in an interview with Emma Grede on “Aspire with Emma Grede” …",
+     "art": "neu"
     },
     {
-     "titel": "Affiliate Manager Pixiandpop · Los Angeles, United States",
-     "link": "https://www.netinfluencer.com/jobs/affiliate-manager-at-pixiandpop/",
-     "datum": null,
-     "text": "",
-     "art": "seite"
+     "titel": "Streamers Are Buying Proven YouTube Ideas, but Creator Control Is the Sticking Point",
+     "link": "https://www.netinfluencer.com/streamers-are-buying-proven-youtube-ideas-but-creator-control-is-the-sticking-point/",
+     "datum": "2026-12-07T12:50:42+00:00",
+     "text": "Netflix began streaming “Good Mythical Morning” in September on the same day episodes go up on YouTube, weeks after Disney ordered 20 episodes from Dhar Mann Studios. Ed Simpson, CEO of Wonderloom Media, reads those deals as streamers going where new shows …",
+     "art": "neu"
     },
     {
-     "titel": "Sr. Executive Assistant Viral Nation · Toronto, Canada",
-     "link": "https://www.netinfluencer.com/jobs/sr-executive-assistant-at-viral-nation-toronto/",
-     "datum": null,
-     "text": "",
-     "art": "seite"
+     "titel": "Kapwing Connects Its Video Editor to Claude and ChatGPT, Giving Creators the Final Edit",
+     "link": "https://www.netinfluencer.com/kapwing-connects-its-video-editor-to-claude-and-chatgpt-giving-creators-the-final-edit/",
+     "datum": "2026-12-07T12:49:35+00:00",
+     "text": "During a feedback call, a Kapwing user shared their screen and showed Katherine Mayer how they had Claude edit a video, adding graphics and subtitles, before moving it into Kapwing to fine-tune. The problem? The edits Claude produced could not be changed …",
+     "art": "neu"
     },
     {
-     "titel": "Creator Economy Companies Raised $3.3 Billion in 2026, With 72% Going to Four of Them",
-     "link": "https://www.netinfluencer.com/creator-economy-funding-2026-3-1-billion-80-rounds/",
-     "datum": null,
-     "text": "",
-     "art": "seite"
+     "titel": "Oleg Bevz on Fintech Creator Campaigns: Match the Audience, Vet the Jurisdiction, Pay Flat Fees",
+     "link": "https://www.netinfluencer.com/oleg-bevz-on-fintech-creator-campaigns-match-the-audience-vet-the-jurisdiction-pay-flat-fees/",
+     "datum": "2026-12-07T12:47:45+00:00",
+     "text": "A flag emoji on a creator’s month-old post can tie a finance campaign to the rules of a country where the client holds no license. For Oleg Bevz, co-founder of INPUT Global, that is one reason creator campaigns for finance brands are decided before anything …",
+     "art": "neu"
+    },
+    {
+     "titel": "DualStream Wants to Replace the OBS Plugin Stack With One Studio for Everyday Streamers",
+     "link": "https://www.netinfluencer.com/dualstream-wants-to-replace-the-obs-plugin-stack-with-one-studio-for-everyday-streamers/",
+     "datum": "2026-12-07T12:46:04+00:00",
+     "text": "For five or six years, MDavid Low played livestreams in the background while he worked, and every streamer he listened to complained about their software. An update would land, and something would break. DualStream, the streaming studio he built in response, …",
+     "art": "neu"
+    },
+    {
+     "titel": "Pear Growth’s Tom Stanley: Brands Lose Money on TikTok Shop Black Friday Orders, and They Plan for It",
+     "link": "https://www.netinfluencer.com/pear-growth-tom-stanley-brands-lose-money-on-tiktok-shop-black-friday-orders-and-they-plan-for-it/",
+     "datum": "2026-12-07T12:44:57+00:00",
+     "text": "Most brands selling through TikTok Shop on Black Friday will lose money on the orders they take, Tom Stanley calculates, and they go in expecting to. For the co-founder of Pear Growth, a London-based TikTok Shop agency, the discounts buy visibility and new …",
+     "art": "neu"
+    },
+    {
+     "titel": "Jasmina Hodjikj-Smith Left a Commission Sales Job for UGC and Keeps Commission Pay at Arm’s Length",
+     "link": "https://www.netinfluencer.com/jasmina-hodjikj-smith-left-a-commission-sales-job-for-ugc-and-keeps-commission-pay-at-arm-length/",
+     "datum": "2026-12-07T12:44:03+00:00",
+     "text": "Jasmina Hodjikj-Smith was doing UGC work before her shifts at a luxury furniture store, after them and on her days off, and eventually she was negotiating brand deals during work hours too. The sales job paid mostly on commission, and the side income she had …",
+     "art": "neu"
+    },
+    {
+     "titel": "Influencees Wants Brands to Build Portfolios of Emerging Creators",
+     "link": "https://www.netinfluencer.com/influencees-wants-brands-to-build-portfolios-of-emerging-creators/",
+     "datum": "2026-12-07T12:43:06+00:00",
+     "text": "In July, Singapore creator platform Influencees handed 19 emerging creators the same commercial brief from “The Juicy Way” and tracked what each of them produced over 19 days. Davidson Chua, the company’s co-founder and CEO, sees an opportunity for brands to …",
+     "art": "neu"
     }
    ],
    "hinweise": [
-    "Feed hängt: die Seite zeigt Artikel, die im Feed fehlen"
+    "Seite: HTTP 403"
    ],
-   "status": "❄️",
-   "neuester": "2026-12-04T13:12:45+00:00",
+   "status": "✅",
+   "neuester": "2026-12-07T21:19:47+00:00",
    "anzahl_im_feed": 10,
-   "links_auf_seite": 48,
-   "feed_eingefroren": true,
-   "zeichen": 8724,
    "schon_gemeldet": 0,
    "verlauf": [
-    [
-     "05.12.",
-     "✅"
-    ],
     [
      "05.12.",
      "✅"
@@ -1829,6 +2247,10 @@
     [
      "07.12.",
      "❄️"
+    ],
+    [
+     "08.12.",
+     "✅"
     ]
    ]
   },
@@ -1837,18 +2259,36 @@
    "name": "9to5Mac",
    "liste": "C",
    "test": false,
-   "neu": [],
+   "neu": [
+    {
+     "titel": "WhatsApp testing new analytics tools for channel admins",
+     "link": "https://9to5mac.com/2026/12/07/whatsapp-testing-new-analytics-tools-for-channel-admins/",
+     "datum": "2026-12-08T02:16:30+00:00",
+     "text": "WhatsApp is working on expanding its channel analytics tools to give admins more detailed insights into how individual posts are performing. Here are the details. more…",
+     "art": "neu"
+    },
+    {
+     "titel": "CarPlay’s growing AI app lineup now includes Muse",
+     "link": "https://9to5mac.com/2026/12/07/carplays-growing-ai-app-lineup-now-includes-muse/",
+     "datum": "2026-12-07T21:25:31+00:00",
+     "text": "In addition to launching in the EU today, Meta’s Muse AI assistant now works with Apple CarPlay. This brings another option for voice conversations to your car’s built-in display. more…",
+     "art": "neu"
+    },
+    {
+     "titel": "Meta just expanded its Muse AI agent",
+     "link": "https://9to5mac.com/2026/12/07/metas-muse-ai-agent-expands-to-the-eu-following-us-charm-hardware-release/",
+     "datum": "2026-12-07T16:14:57+00:00",
+     "text": "Meta is bringing its Muse personal AI agent to the European Union today. The expansion follows Muse’s U.S. debut in September , when Meta launched the service to handle tasks on your behalf. more…",
+     "art": "neu"
+    }
+   ],
    "hinweise": [],
    "status": "✅",
-   "neuester": "2026-12-06T15:21:36+00:00",
+   "neuester": "2026-12-08T02:16:30+00:00",
    "anzahl_im_feed": 100,
-   "ausgefiltert": 3,
+   "ausgefiltert": 26,
    "schon_gemeldet": 0,
    "verlauf": [
-    [
-     "05.12.",
-     "✅"
-    ],
     [
      "05.12.",
      "✅"
@@ -1871,6 +2311,10 @@
     ],
     [
      "07.12.",
+     "✅"
+    ],
+    [
+     "08.12.",
      "✅"
     ]
    ]
@@ -1882,234 +2326,223 @@
    "test": false,
    "neu": [
     {
+     "titel": "Sam Thompson and Pete Wicks join the Christmas Number 1 race for charity",
+     "link": "https://ppc.land/sam-thompson-and-pete-wicks-join-the-christmas-number-1-race-for-charity/",
+     "datum": "2026-12-07T21:30:42+00:00",
+     "text": "Chrismassy, with TikTok creator Florrie Bark, is out December 18, the day counting opens. All profits go to a cancer charity. Can it get past Wham! in a week?",
+     "art": "neu"
+    },
+    {
+     "titel": "Spotify let 600 Brazilian fans walk inside their favorite podcasts",
+     "link": "https://ppc.land/spotify-let-600-brazilian-fans-walk-inside-their-favorite-podcasts/",
+     "datum": "2026-12-07T21:25:50+00:00",
+     "text": "Five Brazilian shows put out event-inspired episodes today and four more are due, as Spotify readies its first global superfan weekend for São Paulo in January.",
+     "art": "neu"
+    },
+    {
+     "titel": "YouTube opens its deepfake face scan to anyone signed in, channel or not",
+     "link": "https://ppc.land/youtube-opens-its-deepfake-face-scan-to-anyone-signed-in-channel-or-not/",
+     "datum": "2026-12-07T21:20:18+00:00",
+     "text": "Enrolment, match alerts and removal requests move into the iPhone and Android app, yet YouTube's help page still describes a desktop tool for channel owners.",
+     "art": "neu"
+    },
+    {
+     "titel": "Google's Pomelli turns a few shop photos into a free promo video",
+     "link": "https://ppc.land/googles-pomelli-turns-a-few-shop-photos-into-a-free-promo-video/",
+     "datum": "2026-12-07T21:17:41+00:00",
+     "text": "Phone clips become highlight reels and stills become loops for users 18+ in 202 listed countries, in English. Which model makes them, and how long do they run?",
+     "art": "neu"
+    },
+    {
+     "titel": "Brands posted 37% more on TikTok and got 48% fewer views per post",
+     "link": "https://ppc.land/brands-posted-37-more-on-tiktok-and-got-48-fewer-views-per-post/",
+     "datum": "2026-12-07T19:41:34+00:00",
+     "text": "Instagram carousels drew 240% more interactions than single photos in Metricool's 317M-post study. Small accounts gained ground in 2026. What about big ones?",
+     "art": "neu"
+    },
+    {
+     "titel": "Netflix courts parents with Elmo, Mark Rober and toys from four makers",
+     "link": "https://ppc.land/netflix-courts-parents-with-elmo-mark-rober-and-toys-from-four-makers/",
+     "datum": "2026-12-07T19:15:34+00:00",
+     "text": "More than 300 press, influencers and celebrities joined families at the Tudum Theater on December 5. Next on the family slate: SCHOOLED! arrives on January 1.",
+     "art": "neu"
+    },
+    {
+     "titel": "Ariana Grande wins TikTok's 2026 song of the year as decade-old hits return",
+     "link": "https://ppc.land/ariana-grande-wins-tiktoks-2026-song-of-the-year-as-decade-old-hits-return/",
+     "datum": "2026-12-07T19:13:53+00:00",
+     "text": "CORTIS is the top global artist and an Artemis II plane-window clip the most-liked US video. With no view counts published, what do TikTok's rankings rest on?",
+     "art": "neu"
+    },
+    {
+     "titel": "Meta's Muse reaches the EU with no named partners, after 15 in the UK",
+     "link": "https://ppc.land/metas-muse-reaches-the-eu-with-no-named-partners-after-15-in-the-uk/",
+     "datum": "2026-12-07T19:09:14+00:00",
+     "text": "EU adults 18 and over get the agent free on WhatsApp, iOS, Android and muse.ai. Which local retailers signed up, and when does the AI training switch arrive?",
+     "art": "neu"
+    },
+    {
+     "titel": "Meta's Australian under-16 account removals double to 1.5 million",
+     "link": "https://ppc.land/metas-australian-under-16-account-removals-double-to-1-5-million/",
+     "datum": "2026-12-07T19:08:11+00:00",
+     "text": "Instagram made up 1,059,000 of 1,536,000 removals, up from 462,000 in June. Meta gives no error rate or Threads count while eSafety's five probes stay open.",
+     "art": "neu"
+    },
+    {
+     "titel": "Google hands local businesses the off switch for their booking partners",
+     "link": "https://ppc.land/google-hands-local-businesses-the-off-switch-for-their-booking-partners/",
+     "datum": "2026-12-07T19:00:29+00:00",
+     "text": "Facebook Messenger joins WhatsApp and text as a Business Profile chat option, and restaurant order links gain logos. What do Google's help pages still omit?",
+     "art": "neu"
+    },
+    {
      "titel": "Brave sues Google over default deals as Christmas songs take over YouTube",
      "link": "https://ppc.land/brave-sues-google-over-default-deals-as-christmas-songs-take-over-youtube/",
      "datum": "2026-12-07T06:24:19+00:00",
      "text": "Brave sued Google over default search deals, US banks sent hashed Social Security numbers to Reddit and X, and Christmas songs took 45.7% of UK YouTube views.",
-     "art": "neu"
+     "art": "48h"
     },
     {
      "titel": "Mariah Carey wins YouTube's US No. 1 with 6.5 million weekly views",
      "link": "https://ppc.land/mariah-carey-wins-youtubes-us-no-1-with-6-5-million-weekly-views/",
      "datum": "2026-12-06T21:26:20+00:00",
      "text": "Choosin' Texas lost the top spot with views down 16.5%, and songs outside the season lost a fifth of their views in Thanksgiving week. Who gains in December?",
-     "art": "neu"
+     "art": "48h"
     },
     {
      "titel": "Christmas songs take 45.7% of UK YouTube chart views, up from 30.1% a week ago",
      "link": "https://ppc.land/christmas-songs-take-45-7-of-uk-youtube-chart-views-up-from-30-1-a-week-ago/",
      "datum": "2026-12-06T21:24:48+00:00",
      "text": "Thirty-two holiday records drew 16.9 million views, up 80%, and hold six of the top 10, though Babydoll kept No. 1. Can Wham! close the last 280,811 views?",
-     "art": "neu"
+     "art": "48h"
     },
     {
      "titel": "Blok3 holds five of the top 12 places on Türkiye's YouTube chart",
      "link": "https://ppc.land/blok3-holds-five-of-the-top-12-places-on-turkiyes-youtube-chart/",
      "datum": "2026-12-06T21:21:40+00:00",
      "text": "Sebebi Yar passed manifest's TRALALA for No. 2 as the chart shrank 2.2%, one of two countries out of 16 to fall. Umrumdışı held No. 1. Can Blok3 take the top?",
-     "art": "neu"
+     "art": "48h"
     },
     {
      "titel": "Anuel AA's new album gives the rapper 21 of Spain's top 100 YouTube songs",
      "link": "https://ppc.land/anuel-aas-new-album-gives-the-rapper-21-of-spains-top-100-youtube-songs/",
      "datum": "2026-12-06T21:17:14+00:00",
      "text": "Fourteen debuts lifted the rapper's share of Spain's chart from 8.0% to 26.1%, yet Bonito Bonito kept No. 1 by 29,026 views. Can Los Diablos take the top spot?",
-     "art": "neu"
+     "art": "48h"
     },
     {
      "titel": "Mzukulu's Ubaba wakho exits South Africa's YouTube chart from No. 3",
      "link": "https://ppc.land/mzukulus-ubaba-wakho-exits-south-africas-youtube-chart-from-no-3/",
      "datum": "2026-12-06T21:16:04+00:00",
      "text": "Last week's No. 3 drew 2,188,330 views and is now absent, while Kabza De Small's deluxe album added five new songs to the list. Will it return under a new link?",
-     "art": "neu"
+     "art": "48h"
     },
     {
      "titel": "Three versions of Terbelah Jadi Dua hold Nos. 2, 3 and 13 on YouTube Indonesia",
      "link": "https://ppc.land/three-versions-of-terbelah-jadi-dua-hold-nos-2-3-and-13-on-youtube-indonesia/",
      "datum": "2026-12-06T21:13:40+00:00",
      "text": "Jeyma Monica's recording passed Gloria Jessica Gultom's for No. 2, and the three versions drew 19 million views. How do repeat recordings shape this chart?",
-     "art": "neu"
+     "art": "48h"
     },
     {
      "titel": "Shreya Ghoshal's KALYANI remix climbs to India's YouTube No. 2 in week 42",
      "link": "https://ppc.land/shreya-ghoshals-kalyani-remix-climbs-to-indias-youtube-no-2-in-week-42/",
      "datum": "2026-12-06T21:11:02+00:00",
      "text": "Views rose 15.5% to 32.3 million while Dilruba Dilnasheen held No. 1 on 47.7 million, down 14.1%. Daddy Cool entered at No. 9. Can the old remix outlast it?",
-     "art": "neu"
+     "art": "48h"
     },
     {
      "titel": "Lagui's Roulette Russe jumps from No. 98 to No. 1 on YouTube France",
      "link": "https://ppc.land/laguis-roulette-russe-jumps-from-no-98-to-no-1-on-youtube-france/",
      "datum": "2026-12-06T21:07:54+00:00",
      "text": "Views rose from 221,120 to 1,824,891 in the song's second week, pushing Fille à Papa to third. Mauvais djo now holds six places. Can the jump last a third week?",
-     "art": "neu"
+     "art": "48h"
     },
     {
      "titel": "Wham!'s Last Christmas takes Germany's YouTube No. 1 with views up 71%",
      "link": "https://ppc.land/wham-s-last-christmas-takes-germanys-youtube-no-1-with-views-up-71/",
      "datum": "2026-12-06T21:05:32+00:00",
      "text": "Christmas songs now draw 19.4% of German chart views, double the 9.7% a week earlier, and Dai Dai slips to No. 2. How far will the holiday catalogue climb?",
-     "art": "neu"
+     "art": "48h"
     },
     {
      "titel": "Cheema Y and Gur Sidhu put 10 songs on Australia's YouTube chart in one week",
      "link": "https://ppc.land/cheema-y-and-gur-sidhu-put-10-songs-on-australias-youtube-chart-in-one-week/",
      "datum": "2026-12-06T21:03:50+00:00",
      "text": "Ten tracks from the Punjabi album Area 51 took 9.6% of views on Australia's top 100, from none a week earlier, as Babydoll took No. 1. Can the album hold on?",
-     "art": "neu"
+     "art": "48h"
     },
     {
      "titel": "Plutonio holds 20 of the top 100 on YouTube Portugal four weeks after release",
      "link": "https://ppc.land/plutonio-holds-20-of-the-top-100-on-youtube-portugal-four-weeks-after-release/",
      "datum": "2026-12-06T21:00:58+00:00",
      "text": "Vida Loka leads with views up 26.5%, six album tracks sit in the top 15, and the 20 songs take 28.3% of chart views. Christmas is climbing. Can the run last?",
-     "art": "neu"
+     "art": "48h"
     },
     {
      "titel": "Bahati's Zoza loses Kenya's YouTube No. 1 after views fall 43%",
      "link": "https://ppc.land/bahatis-zoza-loses-kenyas-youtube-no-1-after-views-fall-43/",
      "datum": "2026-12-06T20:54:53+00:00",
      "text": "Bien's I'll Be Okay took back the top spot with 2,327,877 views, and Jose Chameleone placed eight new songs at once. Can a debut No. 1 survive a second week?",
-     "art": "neu"
+     "art": "48h"
     },
     {
      "titel": "Godiego's 1979 Galaxy Express 999 debuts at No. 3 on YouTube Japan",
      "link": "https://ppc.land/godiegos-1979-galaxy-express-999-debuts-at-no-3-on-youtube-japan/",
      "datum": "2026-12-06T20:51:23+00:00",
      "text": "Written for an anime film, the song drew 4,903,223 views in its first week on the chart, behind only Yes! Tokyo and ILLIT. Can it stay in Japan's top three?",
-     "art": "neu"
+     "art": "48h"
     },
     {
      "titel": "Shah Rukh Khan remake puts Boney M.'s 1976 Daddy Cool in YouTube's top 10",
      "link": "https://ppc.land/shah-rukh-khan-remake-puts-boney-m-s-1976-daddy-cool-in-youtubes-top-10/",
      "datum": "2026-12-06T20:49:43+00:00",
      "text": "India supplied 66.6% of the song's 27.8 million weekly views, and the King promo hit No. 3 on the videos chart. Can it hold on as Christmas songs take over?",
-     "art": "neu"
+     "art": "48h"
     },
     {
      "titel": "Spotify Wrapped plays matchmaker across borders, two artists at a time",
      "link": "https://ppc.land/spotify-wrapped-plays-matchmaker-across-borders-two-artists-at-a-time/",
      "datum": "2026-12-06T09:39:42+00:00",
      "text": "Adults see a stranger's city, age, star sign and Spotify join date, plus one song. Six statuses and 25 filmed places join the 2026 recap. Can twins ever talk?",
-     "art": "neu"
+     "art": "48h"
     },
     {
      "titel": "TikTok Shop says US Black Friday sales rose 84%, but gives no total",
      "link": "https://ppc.land/tiktok-shop-says-us-black-friday-sales-rose-84-but-gives-no-total/",
      "datum": "2026-12-06T09:37:09+00:00",
      "text": "Livestream sales rose over 255% and 2.5 million creators drove more than $1bn for US sellers in the Nov 11-30 event. What does growth without a base reveal?",
-     "art": "neu"
+     "art": "48h"
     },
     {
      "titel": "YouTube's top TV ad slot now fits up to six videos for the price of one",
      "link": "https://ppc.land/youtubes-top-tv-ad-slot-now-fits-up-to-six-videos-for-the-price-of-one/",
      "datum": "2026-12-06T09:32:58+00:00",
      "text": "Advertisers booking the Masthead can add 2 to 5 shelf videos on TV at no extra cost, and the plays add public views. Desktop gets the immersive layout in 2027.",
-     "art": "neu"
+     "art": "48h"
     },
     {
      "titel": "Google's Reach Planner takes the YouTube name in early 2027",
      "link": "https://ppc.land/googles-reach-planner-takes-the-youtube-name-in-early-2027/",
      "datum": "2026-12-06T09:27:46+00:00",
      "text": "YouTube Media Planner is the new name for the video forecasting tool agencies use, and saved plans carry over. But the tool also plans TV and partner inventory.",
-     "art": "neu"
+     "art": "48h"
     },
     {
      "titel": "Google's Search app pins its own contact banner over advertisers' pages",
      "link": "https://ppc.land/googles-search-app-pins-its-own-contact-banner-over-advertisers-pages/",
      "datum": "2026-12-06T09:24:13+00:00",
      "text": "On by default for eligible lead campaigns, the beta bar offers Call, WhatsApp or Request demo under a Google logo. Who controls it, and who counts the leads?",
-     "art": "neu"
-    },
-    {
-     "titel": "Meta sued over click-fraud patents as Coca-Cola faces a suit over texts",
-     "link": "https://ppc.land/meta-sued-over-click-fraud-patents-as-coca-cola-faces-a-suit-over-texts/",
-     "datum": "2026-12-06T07:20:23+00:00",
-     "text": "A firm sued Meta over five click-fraud patents, Coca-Cola faced a class action over texts sent after opt-outs, and IAB Europe's consent team neared 900 cases.",
-     "art": "48h"
-    },
-    {
-     "titel": "Authenticlick co-founder's firm sues Meta over 5 click-fraud patents",
-     "link": "https://ppc.land/authenticlick-co-founders-firm-sues-meta-over-5-click-fraud-patents/",
-     "datum": "2026-12-06T03:56:52+00:00",
-     "text": "Three of the five expire December 6, two days after filing, and the target is the filtering that keeps bot clicks off Meta ad bills. What can a court award?",
-     "art": "48h"
-    },
-    {
-     "titel": "UK adults pick streaming TV over YouTube for ad attention, 32% to 20%",
-     "link": "https://ppc.land/uk-adults-pick-streaming-tv-over-youtube-for-ad-attention-32-to-20/",
-     "datum": "2026-12-05T21:57:20+00:00",
-     "text": "Ads on news sites make new brands seem more trustworthy than social media for 56% of 2,400 adults in six markets. How much can a video ad seller's poll prove?",
-     "art": "48h"
-    },
-    {
-     "titel": "TikTok Shop says photo carousels draw 2x the engagement of short videos",
-     "link": "https://ppc.land/tiktok-shop-says-photo-carousels-draw-2x-the-engagement-of-short-videos/",
-     "datum": "2026-12-05T21:38:52+00:00",
-     "text": "Over 70% of top photo sales come from non-followers, by TikTok's count, and sellers get a commission slider. What do the figures rest on, and what is missing?",
-     "art": "48h"
-    },
-    {
-     "titel": "TikTok Shop's profit view counts fees and ads, not what the goods cost",
-     "link": "https://ppc.land/tiktok-shops-profit-view-counts-fees-and-ads-not-what-the-goods-cost/",
-     "datum": "2026-12-05T21:37:39+00:00",
-     "text": "US sellers on the Advance Version see net earnings per product and per LIVE session, in windows up to three months. Which costs do the December 4 guides omit?",
-     "art": "48h"
-    },
-    {
-     "titel": "TikTok Shop puts Australia on the calendar for the first half of 2027",
-     "link": "https://ppc.land/tiktok-shop-puts-australia-on-the-calendar-for-the-first-half-of-2027/",
-     "datum": "2026-12-05T21:35:58+00:00",
-     "text": "Over 100 Australian brands and creators joined an 18-hour TikTok LIVE that closed with the news. Fees, seller rules and a launch month have not been published.",
-     "art": "48h"
-    },
-    {
-     "titel": "Balsio brings WhatsApp users into group chats of up to 20 people",
-     "link": "https://ppc.land/balsio-brings-whatsapp-users-into-group-chats-of-up-to-20-people/",
-     "datum": "2026-12-05T21:33:25+00:00",
-     "text": "About one in three Balsio messages over six months went to WhatsApp users in the EEA. Voice and video calls, the DMA's third stage, fall due in September 2027.",
-     "art": "48h"
-    },
-    {
-     "titel": "Meta gives AI startup Twin 30 days to stop WhatsApp chats in most markets",
-     "link": "https://ppc.land/meta-gives-ai-startup-twin-30-days-to-stop-whatsapp-chats-in-most-markets/",
-     "datum": "2026-12-05T21:30:52+00:00",
-     "text": "Only the EEA, Brazil and Türkiye escape the January 4, 2027 cutoff, each a market where regulators stepped in. Where can rivals to Meta's Muse still operate?",
-     "art": "48h"
-    },
-    {
-     "titel": "Meta puts its Muse agent in a $299 pocket device with no apps",
-     "link": "https://ppc.land/meta-puts-its-muse-agent-in-a-299-pocket-device-with-no-apps/",
-     "datum": "2026-12-05T21:28:39+00:00",
-     "text": "US adults only: 12 months of Verizon 5G included, then a paid plan at a price Meta has not given. Two cameras feed Muse's buy-list. Where do the ads fit in?",
-     "art": "48h"
-    },
-    {
-     "titel": "Google turns Insights Finder into YouTube Insights for advertisers",
-     "link": "https://ppc.land/google-turns-insights-finder-into-youtube-insights-for-advertisers/",
-     "datum": "2026-12-05T21:19:16+00:00",
-     "text": "Paid and organic reach overlap enters beta for eligible advertisers and agencies, beside AI trend tracking. What changes from the old tool, and who gets access?",
-     "art": "48h"
-    },
-    {
-     "titel": "Fully AI songs lose their cut of YouTube subscription money",
-     "link": "https://ppc.land/fully-ai-songs-lose-their-cut-of-youtube-subscription-money/",
-     "datum": "2026-12-05T21:16:53+00:00",
-     "text": "Music partners are asked to tag tracks all, partly or no AI via DDEX or CSV, as singers get a voice scanner. If they stay silent, YouTube's own signals decide.",
      "art": "48h"
     }
    ],
    "hinweise": [],
    "status": "✅",
-   "neuester": "2026-12-07T07:37:47+00:00",
+   "neuester": "2026-12-08T06:20:29+00:00",
    "anzahl_im_feed": 100,
-   "ausgefiltert": 33,
-   "schon_gemeldet": 11,
+   "ausgefiltert": 41,
+   "schon_gemeldet": 20,
    "verlauf": [
-    [
-     "05.12.",
-     "✅"
-    ],
     [
      "05.12.",
      "✅"
@@ -2132,6 +2565,10 @@
     ],
     [
      "07.12.",
+     "✅"
+    ],
+    [
+     "08.12.",
      "✅"
     ]
    ]
@@ -2141,18 +2578,31 @@
    "name": "Android Authority",
    "liste": "C",
    "test": false,
-   "neu": [],
+   "neu": [
+    {
+     "titel": "YouTube is already testing another new look for its mobile app",
+     "link": "https://www.androidauthority.com/youtube-mobile-december-redesign-test-3743819/",
+     "datum": "2026-12-08T07:04:21+00:00",
+     "text": "Bringing gradient-textured buttons and more translucent elements.",
+     "art": "neu",
+     "datei": "seiten/artikel/2026-12-08_androidauthority_28aa9f6a18.md"
+    },
+    {
+     "titel": "Here’s an early look at the YouTube app on Android Auto: Full app, 2160p playback, and PiP",
+     "link": "https://www.androidauthority.com/youtube-android-auto-hands-on-early-look-3743772/",
+     "datum": "2026-12-08T04:11:09+00:00",
+     "text": "YouTube on Android Auto is looking like a surprisingly big deal, but don't get too excited just yet.",
+     "art": "neu",
+     "datei": "seiten/artikel/2026-12-08_androidauthority_cb5e30f4b1.md"
+    }
+   ],
    "hinweise": [],
    "status": "✅",
-   "neuester": "2026-12-07T07:14:29+00:00",
+   "neuester": "2026-12-08T07:38:51+00:00",
    "anzahl_im_feed": 80,
-   "ausgefiltert": 7,
+   "ausgefiltert": 47,
    "schon_gemeldet": 0,
    "verlauf": [
-    [
-     "05.12.",
-     "✅"
-    ],
     [
      "05.12.",
      "✅"
@@ -2175,6 +2625,10 @@
     ],
     [
      "07.12.",
+     "✅"
+    ],
+    [
+     "08.12.",
      "✅"
     ]
    ]
@@ -2184,18 +2638,22 @@
    "name": "MacRumors",
    "liste": "C",
    "test": false,
-   "neu": [],
+   "neu": [
+    {
+     "titel": "Meta Brings Muse AI Agent to CarPlay",
+     "link": "https://www.macrumors.com/2026/12/07/meta-muse-carplay/",
+     "datum": "2026-12-08T00:45:10+00:00",
+     "text": "Meta today added CarPlay integration to its Muse AI app , so Muse users can now talk to the AI agent using their in-car infotainment system. Muse conversations sync from the iPhone to the ‌CarPlay‌ interface, with support for starting a new conversation or …",
+     "art": "neu"
+    }
+   ],
    "hinweise": [],
    "status": "✅",
-   "neuester": "2026-12-07T01:20:18+00:00",
+   "neuester": "2026-12-08T00:45:10+00:00",
    "anzahl_im_feed": 20,
-   "ausgefiltert": 4,
+   "ausgefiltert": 19,
    "schon_gemeldet": 0,
    "verlauf": [
-    [
-     "05.12.",
-     "✅"
-    ],
     [
      "05.12.",
      "✅"
@@ -2218,6 +2676,10 @@
     ],
     [
      "07.12.",
+     "✅"
+    ],
+    [
+     "08.12.",
      "✅"
     ]
    ]
