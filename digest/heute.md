@@ -1,4 +1,4 @@
-# RVZ Vorleser – 09.12.2026, 09:17 Uhr (Berlin)
+# RVZ Vorleser – 10.12.2026, 09:31 Uhr (Berlin)
 
 Alle Quellen wurden vollständig gelesen (kein 40.000-Zeichen-Limit, Seiten mit echtem Browser).
 „neu“ = erstmals gesehen und jünger als 48 Std. · „48h“ = stand schon im letzten Lauf, ist aber noch jünger als 48 Std. (Sicherheits-Überlappung) · „nachtrag“ = erstmals gesehen, älter als 48 Std. · „seite“ = neuer Link auf der Webseite (Datum steht im Artikel)
@@ -8,47 +8,47 @@ Bei breiten Quellen (filter) stehen nur Einträge zu den abgedeckten Plattformen
 
 | Quelle | Liste | Status | Verlauf (7 Läufe) | Neuester Eintrag | Neu | Hinweis |
 |---|---|---|---|---|---|---|
-| Social Media Today (Hauptfeed) | A | ✅ | ✅ ✅ ✅ ❄️ ✅ ✅ ✅ | 08.12. 23:22 | 10 (davon 5 schon im letzten Lauf) |  |
-| Social Media Today (Instagram-Feed) | A | ✅ | 💤 💤 💤 💤 💤 ✅ ✅ | 07.12. 23:45 | 1 (davon 1 schon im letzten Lauf) |  |
-| Social Media Today (TikTok-Feed) | A | ✅ | ✅ ✅ ✅ 💤 ✅ ✅ ✅ | 07.12. 23:41 | 2 (davon 2 schon im letzten Lauf) |  |
-| Social Media Today (Startseite) | A | ✅ | 💤 💤 💤 💤 ✅ ✅ ✅ | – | 5 |  |
+| Social Media Today (Hauptfeed) | A | ✅ | ✅ ✅ ❄️ ✅ ✅ ✅ ✅ | 10.12. 01:34 | 10 (davon 5 schon im letzten Lauf) |  |
+| Social Media Today (Instagram-Feed) | A | ✅ | 💤 💤 💤 💤 ✅ ✅ ✅ | 09.12. 22:17 | 1 |  |
+| Social Media Today (TikTok-Feed) | A | ✅ | ✅ ✅ 💤 ✅ ✅ ✅ ✅ | 10.12. 01:31 | 2 |  |
+| Social Media Today (Startseite) | A | ✅ | 💤 💤 💤 ✅ ✅ ✅ ✅ | – | 5 |  |
 | Instagram Blog | A | 💤 | 💤 💤 💤 💤 💤 💤 💤 | – | 0 |  |
-| TikTok Newsroom (US) | A | 💤 | 💤 💤 💤 💤 💤 ✅ 💤 | – | 0 |  |
-| TikTok Newsroom (Bing-News-Feed) | A | ✅ | ✅ ✅ ✅ ✅ ✅ ✅ ✅ | 02.12. 17:00 | 2 |  |
-| The Verge | A | ✅ | ✅ ✅ ✅ ✅ ✅ ✅ ✅ | 08.12. 23:37 | 1 (9 andere Themen) |  |
-| t3n | A | ✅ | ✅ ✅ ✅ ✅ ✅ ✅ ✅ | 09.12. 09:00 | 2 (18 andere Themen) |  |
-| Meta Newsroom | B | ✅ | ✅ ✅ ✅ ✅ ✅ ✅ ✅ | 08.12. 14:19 | 6 (davon 3 schon im letzten Lauf) |  |
+| TikTok Newsroom (US) | A | 💤 | 💤 💤 💤 💤 ✅ 💤 💤 | – | 0 |  |
+| TikTok Newsroom (Bing-News-Feed) | A | ✅ | ✅ ✅ ✅ ✅ ✅ ✅ ✅ | 08.12. 17:01 | 1 |  |
+| The Verge | A | ✅ | ✅ ✅ ✅ ✅ ✅ ✅ ✅ | 10.12. 06:00 | 1 (9 andere Themen) |  |
+| t3n | A | ✅ | ✅ ✅ ✅ ✅ ✅ ✅ ✅ | 10.12. 09:00 | 1 (18 andere Themen) |  |
+| Meta Newsroom | B | ✅ | ✅ ✅ ✅ ✅ ✅ ✅ ✅ | 09.12. 22:26 | 5 (davon 3 schon im letzten Lauf) |  |
 | Meta for Business News | B | 💤 | 💤 💤 💤 💤 💤 💤 💤 | – | 0 |  |
-| WhatsApp Blog | B | 💤 | 💤 💤 💤 💤 💤 ✅ 💤 | – | 0 |  |
-| WABetaInfo | B | ✅ | ✅ ✅ ✅ ✅ ✅ ✅ ✅ | 09.12. 01:00 | 4 (davon 2 schon im letzten Lauf) |  |
-| TikTok for Business Blog | B | 💤 | ✅ 💤 💤 💤 💤 💤 💤 | – | 0 |  |
-| YouTube Official Blog | B | ✅ | ✅ ✅ ✅ ✅ 💤 ✅ ✅ | 08.12. 16:00 | 2 (davon 1 schon im letzten Lauf) |  |
-| YouTube Creator Insider (Kanal-Feed) | B | ✅ | 💤 💤 💤 ✅ ✅ | 07.12. 18:19 | 1 (davon 1 schon im letzten Lauf) |  |
-| Tubefilter | B | ✅ | ✅ ✅ ✅ ✅ ❄️ ✅ ✅ | 09.12. 03:58 | 9 (davon 4 schon im letzten Lauf) |  |
-| TechCrunch (Social) | B | ✅ | ✅ ✅ ✅ ✅ 💤 ✅ ✅ | 07.12. 18:00 | 1 (davon 1 schon im letzten Lauf) |  |
-| Search Engine Roundtable | B | ✅ | ✅ ✅ ✅ ✅ ✅ ✅ ✅ | 08.12. 21:15 | 15 (davon 6 schon im letzten Lauf) |  |
-| onlinemarketing.de (Social Media) | B | ✅ | ✅ ✅ ✅ ✅ ❄️ ✅ ✅ | 09.12. 00:02 | 8 (davon 2 schon im letzten Lauf) |  |
-| Dr. Web | B | ✅ | ✅ ✅ ✅ ✅ ✅ ✅ ✅ | 09.12. 09:07 | 2 (48 andere Themen) |  |
+| WhatsApp Blog | B | 💤 | 💤 💤 💤 💤 ✅ 💤 💤 | – | 0 |  |
+| WABetaInfo | B | ✅ | ✅ ✅ ✅ ✅ ✅ ✅ ✅ | – | 2 | Feed: Feed leer oder kein Feed (Inhalt ist evtl. eine normale Webseite); Feed ausgefallen, Seite als Ersatz gelesen |
+| TikTok for Business Blog | B | ✅ | 💤 💤 💤 💤 💤 💤 ✅ | – | 1 |  |
+| YouTube Official Blog | B | ✅ | ✅ ✅ ✅ 💤 ✅ ✅ ✅ | 08.12. 16:00 | 3 (davon 1 schon im letzten Lauf) |  |
+| YouTube Creator Insider (Kanal-Feed) | B | ✅ | 💤 💤 💤 ✅ ✅ ✅ | 09.12. 19:47 | 1 |  |
+| Tubefilter | B | ✅ | ✅ ✅ ✅ ❄️ ✅ ✅ ✅ | 09.12. 23:08 | 8 (davon 5 schon im letzten Lauf) |  |
+| TechCrunch (Social) | B | 💤 | ✅ ✅ ✅ 💤 ✅ ✅ 💤 | 07.12. 18:00 | 0 |  |
+| Search Engine Roundtable | B | ✅ | ✅ ✅ ✅ ✅ ✅ ✅ ✅ | 09.12. 16:00 | 15 (davon 5 schon im letzten Lauf) |  |
+| onlinemarketing.de (Social Media) | B | ✅ | ✅ ✅ ✅ ❄️ ✅ ✅ ✅ | 09.12. 13:54 | 7 (davon 5 schon im letzten Lauf) |  |
+| Dr. Web | B | ✅ | ✅ ✅ ✅ ✅ ✅ ✅ ✅ | 10.12. 09:22 | 4 (46 andere Themen) |  |
 | AllSocial | B | 💤 | 💤 💤 💤 💤 💤 💤 💤 | 30.11. 10:52 | 0 |  |
-| OMR | B | ✅ | 💤 💤 💤 💤 💤 ✅ ✅ | – | 0 (2 andere Themen) |  |
-| Social Media Watchblog | B | 💤 | ✅ ✅ 💤 💤 💤 💤 💤 | 03.12. 14:23 | 0 |  |
-| WERSM | B | ✅ | ✅ ✅ ✅ ✅ ✅ ✅ ✅ | 09.12. 00:35 | 5 (2 andere Themen, davon 2 schon im letzten Lauf) |  |
+| OMR | B | ✅ | 💤 💤 💤 💤 ✅ ✅ ✅ | – | 1 (3 andere Themen) |  |
+| Social Media Watchblog | B | 💤 | ✅ 💤 💤 💤 💤 💤 💤 | 03.12. 14:23 | 0 |  |
+| WERSM | B | 🚫 | ✅ ✅ ✅ ✅ ✅ ✅ 🚫 | – | 0 | Feed: Feed leer oder kein Feed (Inhalt ist evtl. eine normale Webseite) |
 | Geekout by Matt Navarra | B | 💤 | 💤 💤 💤 💤 💤 💤 💤 | – | 0 |  |
-| Lindsey Gamble Newsletter | B | 💤 | 💤 💤 💤 💤 💤 ✅ 💤 | – | 0 |  |
-| Spotify Newsroom | C | ✅ | 💤 💤 💤 💤 💤 ✅ ✅ | 09.12. 08:06 | 6 (davon 3 schon im letzten Lauf) |  |
+| Lindsey Gamble Newsletter | B | 💤 | 💤 💤 💤 💤 ✅ 💤 💤 | – | 0 |  |
+| Spotify Newsroom | C | ✅ | 💤 💤 💤 💤 ✅ ✅ ✅ | 09.12. 18:18 | 5 (davon 3 schon im letzten Lauf) |  |
 | Apple Music for Artists | C | 💤 | 💤 💤 💤 💤 💤 💤 💤 | – | 0 |  |
-| Hypebot | C | ✅ | 💤 💤 💤 💤 💤 ✅ ✅ | – | 7 |  |
-| Music Business Worldwide | C | ✅ | ✅ ✅ ✅ ✅ ✅ ✅ ✅ | 09.12. 05:01 | 0 (10 andere Themen) |  |
-| RouteNote Blog | C | ✅ | ✅ ✅ ✅ ✅ 💤 ✅ ✅ | 08.12. 16:19 | 5 (davon 2 schon im letzten Lauf) |  |
-| Sterling Sky Blog | C | 💤 | 💤 💤 💤 💤 💤 💤 💤 | 25.11. 06:00 | 0 |  |
+| Hypebot | C | ✅ | 💤 💤 💤 💤 ✅ ✅ ✅ | – | 7 |  |
+| Music Business Worldwide | C | ✅ | ✅ ✅ ✅ ✅ ✅ ✅ ✅ | 10.12. 01:01 | 1 (7 andere Themen) |  |
+| RouteNote Blog | C | ✅ | ✅ ✅ ✅ 💤 ✅ ✅ ✅ | 09.12. 16:03 | 5 (davon 1 schon im letzten Lauf) |  |
+| Sterling Sky Blog | C | 💤 | 💤 💤 💤 💤 💤 💤 💤 | – | 0 | Feed: Feed leer oder kein Feed (Inhalt ist evtl. eine normale Webseite); Feed ausgefallen, Seite als Ersatz gelesen |
 | Near Media | C | 💤 | 💤 💤 💤 💤 💤 💤 💤 | – | 0 |  |
 | Search Engine Journal (Local Search) | C | 💤 | 💤 💤 💤 💤 💤 💤 💤 | 28.10. 23:11 | 0 |  |
-| Search Engine Journal (Hauptfeed) | C | ✅ | ✅ ✅ ✅ 💤 ✅ ✅ ✅ | 09.12. 07:00 | 1 (8 andere Themen, davon 1 schon im letzten Lauf) |  |
-| Net Influencer | C | ✅ | ✅ ✅ ✅ ✅ ❄️ ✅ ✅ | 09.12. 02:35 | 10 | Seite: HTTP 403 |
-| 9to5Mac | C | ✅ | ✅ ✅ ✅ ✅ ✅ ✅ ✅ | 09.12. 02:21 | 8 (32 andere Themen, davon 3 schon im letzten Lauf) |  |
-| PPC Land | C | ✅ | ✅ ✅ ✅ ✅ ✅ ✅ ✅ | 09.12. 09:00 | 18 (38 andere Themen, davon 10 schon im letzten Lauf) |  |
-| Android Authority | C | ✅ | ✅ ✅ ✅ ✅ ✅ ✅ ✅ | 09.12. 09:01 | 6 (39 andere Themen, davon 2 schon im letzten Lauf) |  |
-| MacRumors | C | ✅ | ✅ ✅ ✅ ✅ ✅ ✅ ✅ | 09.12. 02:26 | 4 (12 andere Themen, davon 1 schon im letzten Lauf) |  |
+| Search Engine Journal (Hauptfeed) | C | ✅ | ✅ ✅ 💤 ✅ ✅ ✅ ✅ | 09.12. 21:00 | 0 (5 andere Themen) |  |
+| Net Influencer | C | ✅ | ✅ ✅ ✅ ❄️ ✅ ✅ ✅ | 10.12. 03:08 | 10 | Seite: HTTP 403 |
+| 9to5Mac | C | ✅ | ✅ ✅ ✅ ✅ ✅ ✅ ✅ | 10.12. 01:55 | 9 (23 andere Themen, davon 5 schon im letzten Lauf) |  |
+| PPC Land | C | ✅ | ✅ ✅ ✅ ✅ ✅ ✅ ✅ | 10.12. 07:56 | 12 (86 andere Themen, davon 1 schon im letzten Lauf) |  |
+| Android Authority | C | ✅ | ✅ ✅ ✅ ✅ ✅ ✅ ✅ | 10.12. 09:17 | 11 (45 andere Themen, davon 3 schon im letzten Lauf) |  |
+| MacRumors | C | ✅ | ✅ ✅ ✅ ✅ ✅ ✅ ✅ | 10.12. 01:21 | 5 (7 andere Themen, davon 2 schon im letzten Lauf) |  |
 
 ## 2. Sofort-Warnungen (2 Läufe hintereinander ❄️ oder 🚫)
 
@@ -57,369 +57,353 @@ Bei breiten Quellen (filter) stehen nur Einträge zu den abgedeckten Plattformen
 ## 3. Komplett gespeicherte Texte
 
 - Geekout by Matt Navarra: [Instagram’s Latest Update Stops Recommending Unlabeled AI](https://geekout.mattnavarra.com/p/instagram-update-december-2026-ai-label-rule) – 28396 Zeichen, gleiche Ausgabe wie letzter Lauf → Datei `seiten/geekout_neueste.md`
-- Lindsey Gamble Newsletter: [Creator Marketing vs. TV Advertising: Are Creators Undervalued?](https://lindseygamble.beehiiv.com/p/creators-are-more-than-an-alternative-to-traditional-media) – 10282 Zeichen, gleiche Ausgabe wie letzter Lauf → Datei `seiten/lindsey_gamble_neueste.md`
+- Lindsey Gamble Newsletter: [Creator Marketing vs. TV Advertising: Are Creators Undervalued?](https://lindseygamble.beehiiv.com/p/creators-are-more-than-an-alternative-to-traditional-media) – 10220 Zeichen, gleiche Ausgabe wie letzter Lauf → Datei `seiten/lindsey_gamble_neueste.md`
 
 ## 4. Neue Einträge je Quelle
 
 ### Social Media Today (Hauptfeed)
 
-- [neu] 08.12. 23:22 · **Reddit enacts teen usage restrictions** – https://www.socialmediatoday.com/news/reddit-enacts-teen-usage-restrictions/876770/
+- [neu] 10.12. 01:34 · **Threads simplifies Q&A sessions** – https://www.socialmediatoday.com/news/threads-simplifies-qa-sessions/876913/
+  The app now lets users type “ask me anything” to automatically turn their post into an interactive format of side-scrolling queries.
+- [neu] 10.12. 01:31 · **TikTok showcases top-performing brands of 2026** – https://www.socialmediatoday.com/news/tiktok-showcases-top-performing-brands-of-2026/876912/
+  Some of the most successful brands on the app included E.l.f. Beauty, Gucci and Deliveroo, each of which found innovative ways to connect with in-app communities.
+- [neu] 09.12. 23:10 · **TikTok fined for breaches of Australia’s under-16 social media ban** – https://www.socialmediatoday.com/news/tiktok-fined-for-breaches-of-australias-under-16-social-media-ban/876904/
+  It’s the first social media platform to be fined under the country’s law, which was enacted last year.
+- [neu] 09.12. 22:17 · **Meta launches new initiatives to combat scam activity** – https://www.socialmediatoday.com/news/meta-launches-new-initiatives-to-combat-scam-activity/876890/
+  The platform introduced new sextortion alerts for parents who manage kids’ accounts and posted guides to help older users avoid being taken advantage of.
+- [neu] 09.12. 20:50 · **Google shares its 2026 Year in Search overview** – https://www.socialmediatoday.com/news/google-shares-its-2026-year-in-search-overview/876882/
+  The annual report highlights which events, people, products and trends created the most user interest across more than 70 countries.
+- [48h] 08.12. 23:22 · **Reddit enacts teen usage restrictions** – https://www.socialmediatoday.com/news/reddit-enacts-teen-usage-restrictions/876770/
   The platform is limiting access to chat and public profiles and implementing Safe Search by default for users between ages 13 and 17.
-- [neu] 08.12. 23:00 · **WhatsApp rolls out in-stream scam alerts** – https://www.socialmediatoday.com/news/whatsapp-rolls-out-in-stream-scam-alerts/876765/
+- [48h] 08.12. 23:00 · **WhatsApp rolls out in-stream scam alerts** – https://www.socialmediatoday.com/news/whatsapp-rolls-out-in-stream-scam-alerts/876765/
   A new system will alert users to potentially harmful messages while still protecting their data.
-- [neu] 08.12. 22:55 · **YouTube CEO supports new TV and film production bill** – https://www.socialmediatoday.com/news/youtube-ceo-supports-new-tv-and-film-production-bill/876760/
+- [48h] 08.12. 22:55 · **YouTube CEO supports new TV and film production bill** – https://www.socialmediatoday.com/news/youtube-ceo-supports-new-tv-and-film-production-bill/876760/
   Neal Mohan said the Motion Picture, Television and Entertainment Revitalization Act would help online creators and reflect “modern production realities.”
-- [neu] 08.12. 22:34 · **Google Analytics adds AI data tool** – https://www.socialmediatoday.com/news/google-analytics-adds-ai-data-tool/876758/
+- [48h] 08.12. 22:34 · **Google Analytics adds AI data tool** – https://www.socialmediatoday.com/news/google-analytics-adds-ai-data-tool/876758/
   The feature uses advanced Gemini models to create an agentic artificial intelligence conversation experience meant to accelerate data analysis.
-- [neu] 08.12. 20:21 · **Pinterest shares 2027 predictions** – https://www.socialmediatoday.com/news/pinterest-shares-2027-predictions/876755/
+- [48h] 08.12. 20:21 · **Pinterest shares 2027 predictions** – https://www.socialmediatoday.com/news/pinterest-shares-2027-predictions/876755/
   The Pinterest Predicts report highlights 21 trends that are likely to see momentum in the year ahead.
-- [48h] 07.12. 23:48 · **Meta launches Muse in the EU** – https://www.socialmediatoday.com/news/meta-launches-muse-in-the-eu/876634/
-  The move comes amid ongoing concerns about privacy and the AI tool’s access to user data.
-- [48h] 07.12. 23:45 · **Meta says it has banned more than 1.5M teen accounts in Australia** – https://www.socialmediatoday.com/news/meta-says-it-has-banned-more-than-15m-teen-accounts-in-australia/876633/
-  The report comes one year after the country enacted its landmark social media ban for users under the age of 16.
-- [48h] 07.12. 23:41 · **TikTok tests comment search feature** – https://www.socialmediatoday.com/news/tiktok-tests-comment-search-feature/876631/
-  The option may improve discovery and offer an easy way to find out what app users are thinking about a given topic.
-- [48h] 07.12. 23:37 · **YouTube launches platform insights dashboard** – https://www.socialmediatoday.com/news/youtube-launches-platform-insights-dashboard/876629/
-  The updated tool is an expansion of Google’s Insights Finder and enables brands to get platform-specific information on trends and discussion topics.
-- [48h] 07.12. 19:52 · **Threads shares insights into content distribution** – https://www.socialmediatoday.com/news/threads-shares-insights-into-content-distribution/876628/
-  A new overview breaks down how the Meta-owned app’s algorithm functions based on follows, topics, engagement and community.
 
 ### Social Media Today (Instagram-Feed)
 
-- [48h] 07.12. 23:45 · **Meta says it has banned more than 1.5M teen accounts in Australia** – https://www.socialmediatoday.com/news/meta-says-it-has-banned-more-than-15m-teen-accounts-in-australia/876633/
-  Meta has provided an update on its compliance with Australia’s under-16 social media ban , which went into effect in December 2025. As the company works to improve its measures to detect underage users , Meta said that it had now removed more than 1.5 …
+- [neu] 09.12. 22:17 · **Meta launches new initiatives to combat scam activity** – https://www.socialmediatoday.com/news/meta-launches-new-initiatives-to-combat-scam-activity/876890/
+  Meta is working to help users avoid scams during the holiday shopping rush by implementing new efforts to combat sextortion scams in its apps and teach older users how to spot possible scam behavior. Earlier this week, Meta launched new alerts for parents …
 
 ### Social Media Today (TikTok-Feed)
 
-- [48h] 07.12. 23:41 · **TikTok tests comment search feature** – https://www.socialmediatoday.com/news/tiktok-tests-comment-search-feature/876631/
-  TikTok is experimenting with a new featured comments section within its search functionality, which would enable users to see what people are saying about a given topic in the app. As shown in these examples, posted by app researcher Radu Oncescu on Threads, …
-- [48h] 07.12. 11:00 · **Your 2027 social mantra: Relevance beats reach** – https://www.socialmediatoday.com/spons/your-2027-social-mantra-relevance-beats-reach/875951/
-  If you work in social, you have more audience data at your fingertips than ever. You can see what people are talking about and which conversations are gaining momentum. You can track competitors, creators and trends in real time. But more information does …
+- [neu] 10.12. 01:31 · **TikTok showcases top-performing brands of 2026** – https://www.socialmediatoday.com/news/tiktok-showcases-top-performing-brands-of-2026/876912/
+  TikTok published its first-ever High Growth 30 listing , which highlights the brands from across Europe and Israel that saw significant improvement in their TikTok performance throughout 2026. As explained by TikTok: “ Spanning sectors from beauty, food and …
+- [neu] 09.12. 23:10 · **TikTok fined for breaches of Australia’s under-16 social media ban** – https://www.socialmediatoday.com/news/tiktok-fined-for-breaches-of-australias-under-16-social-media-ban/876904/
+  Australia’s government has taken the first steps in increasing enforcement of its under-16 social media ban by imposing a $239,814 fine on TikTok for failing to share required information on its enforcement efforts. As reported by the BBC , Australia’s …
 
 ### Social Media Today (Startseite)
 
-- [seite] (Datum im Artikel) · **Pinterest shares 2027 predictions** – https://www.socialmediatoday.com/news/pinterest-shares-2027-predictions/876755/
-- [seite] (Datum im Artikel) · **Reddit enacts teen usage restrictions** – https://www.socialmediatoday.com/news/reddit-enacts-teen-usage-restrictions/876770/
-- [seite] (Datum im Artikel) · **WhatsApp rolls out in-stream scam alerts** – https://www.socialmediatoday.com/news/whatsapp-rolls-out-in-stream-scam-alerts/876765/
-- [seite] (Datum im Artikel) · **Google Analytics adds AI data tool** – https://www.socialmediatoday.com/news/google-analytics-adds-ai-data-tool/876758/
-- [seite] (Datum im Artikel) · **YouTube CEO supports new TV and film production bill** – https://www.socialmediatoday.com/news/youtube-ceo-supports-new-tv-and-film-production-bill/876760/
+- [seite] (Datum im Artikel) · **Google shares its 2026 Year in Search overview** – https://www.socialmediatoday.com/news/google-shares-its-2026-year-in-search-overview/876882/
+- [seite] (Datum im Artikel) · **Meta launches new initiatives to combat scam activity** – https://www.socialmediatoday.com/news/meta-launches-new-initiatives-to-combat-scam-activity/876890/
+- [seite] (Datum im Artikel) · **TikTok fined for breaches of Australia’s under-16 social media ban** – https://www.socialmediatoday.com/news/tiktok-fined-for-breaches-of-australias-under-16-social-media-ban/876904/
+- [seite] (Datum im Artikel) · **Threads simplifies Q&A sessions** – https://www.socialmediatoday.com/news/threads-simplifies-qa-sessions/876913/
+- [seite] (Datum im Artikel) · **TikTok showcases top-performing brands of 2026** – https://www.socialmediatoday.com/news/tiktok-showcases-top-performing-brands-of-2026/876912/
 
 ### TikTok Newsroom (Bing-News-Feed)
 
-- [nachtrag] 02.12. 17:00 · **Announcing the TikTok Awards US: The Ones Who Spark It, Hosted by Ariana Madix** – http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b190eb69f4a45cc8e7a4479226812dd&url=https%3a%2f%2fnewsroom.tiktok.com%2ftiktok-awards-us-announcement%3flang%3den&c=601792777969915560&mkt=en-us
+- [neu] 08.12. 17:01 · **High Growth 30: TikTok reveals for the first time the 30 most outstanding brands of the year** – http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a6388f6e14a86a2236ecd6ef708f5&url=https%3a%2f%2fnewsroom.tiktok.com%2fhigh-growth-30-tiktok-reveals-for-the-first-time-the-30-most-outstanding-brands-of-the-year%3flang%3den-150&c=16343279015591046957&mkt=en-us
   TikTok is the world's leading destination for short-form mobile videos. Our mission is to capture and present the world's creativity, knowledge, and moments that matter in everyday life. TikTok ...
-- [nachtrag] 02.12. 17:00 · **TikTok Shop UK breaks all-time sales record this Black Friday** – http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b190eb69f4a45cc8e7a4479226812dd&url=https%3a%2f%2fnewsroom.tiktok.com%2ftiktokshopblackfridayrecord&c=6524140085729447863&mkt=en-us
-  TikTok Shop UK sales more than doubled year-on-year across Cyber Week, with Black Friday marking the platform’s biggest-ever sales day to date, driven by 190% uplift in LIVE Shopping sales. This Black ...
 
 ### The Verge
 
-- [neu] 08.12. 23:37 · **Skydance’s co-CEO thinks it could be as big as YouTube** – https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube
-  Skydance co-CEO Ynon Kreiz says he believes the newly merged company will be able to keep up with YouTube's viewership. During the UBS Global Media and Communications Conference on Tuesday, Kreiz said, "We believe we can compete with YouTube in terms of …
-  → komplett gespeichert: `seiten/artikel/2026-12-09_the_verge_797e3e7eed.md`
+- [neu] 09.12. 20:47 · **YouTube now shows different thumbnails to different people** – https://www.theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails
+  The YouTube thumbnail you see might now be different than what the platform shows to somebody else thanks to dynamic thumbnails, which are rolling out now. Creators can upload up to three thumbnails for one video and "YouTube will show the version that …
+  → komplett gespeichert: `seiten/artikel/2026-12-10_the_verge_2ddb9ed1a0.md`
 
 ### t3n
 
-- [neu] 09.12. 08:00 · **Ernüchternde Bilanz: Was das Social-Media-Verbot in Australien nach einem Jahr wirklich gebracht hat** – https://t3n.de/news/ernuechternde-bilanz-was-das-social-media-verbot-in-australien-nach-einem-jahr-wirklich-gebracht-hat-1777630/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed
-  Australien wollte Kinder und Jugendliche als erstes Land der Welt von sozialen Medien fernhalten. Millionen Konten wurden gesperrt. Doch hat sich das Nutzungsverhalten ein Jahr später geändert? weiterlesen auf t3n.de
-- [neu] 08.12. 13:25 · **Scam Alert: So warnt die neue Whatsapp-Funktion vor Betrug** – https://t3n.de/news/neue-whatsapp-funktion-scam-alert-betrug-1777449/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed
-  Whatsapp führt eine neue Funktion namens „Scam Alert“ ein, die Betrugsversuche über den Messengerdienst erschweren soll. So funktioniert sie und so kann sie aktiviert werden. weiterlesen auf t3n.de
+- [neu] 09.12. 15:45 · **Mehr Speicherplatz: Whatsapp testet neues KI-Tool zum Löschen von Screenshots** – https://t3n.de/news/mehr-speicherplatz-whatsapp-ki-1777732/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed
+  Bildschirmaufnahmen werden in Whatsapp besonders häufig geteilt – und verstopfen so den Speicher der Nutzer:innen. Dank einer neuen, lokalen KI-Funktion sollen sich diese bald automatisch identifizieren lassen. weiterlesen auf t3n.de
 
 ### Meta Newsroom
 
-- [neu] 08.12. 14:19 · **Aneet Padda and Ahaan Panday are the first international guests on Instagram’s original series Close Friends Only** – https://about.fb.com/news/2026/12/aneet-padda-and-ahaan-panday-are-the-first-international-guests-on-instagrams-original-series-close-friends-only/
+- [neu] 09.12. 22:26 · **Introducing ReelTalk: Jimmy Rees asks what shapes your Instagram algorithms** – https://about.fb.com/news/2026/12/introducing-reeltalk-jimmy-rees-asks-what-shapes-your-instagram-algorithms/
+  In a new Instagram video podcast series, Jimmy Rees put people’s questions about algorithms to Instagram's VP of Product, Tessa Lyons. The post Introducing ReelTalk: Jimmy Rees asks what shapes your Instagram algorithms appeared first on Meta Newsroom .
+- [neu] 09.12. 13:00 · **Helping Older Adults Stay Safe From Scams** – https://about.fb.com/news/2026/12/helping-older-adults-stay-safe-from-scams/
+  We're partnering with the American Society on Aging to help older adults and their families recognize commong scams. The post Helping Older Adults Stay Safe From Scams appeared first on Meta Newsroom .
+- [48h] 08.12. 14:19 · **Aneet Padda and Ahaan Panday are the first international guests on Instagram’s original series Close Friends Only** – https://about.fb.com/news/2026/12/aneet-padda-and-ahaan-panday-are-the-first-international-guests-on-instagrams-original-series-close-friends-only/
   Today Instagram dropped a new episode of its original series Close Friends Only with Indian actors Aneet Padda and Ahaan Panday. Close Friends Only is Instagram’s original series, where your favorite duos and friend groups connect a little deeper, reveal a …
-- [neu] 08.12. 13:35 · **WhatsApp Launches Scam Alert; Strengthens Collaboration With SEBI To Drive Awareness On Investment Scams In India** – https://about.fb.com/news/2026/12/whatsapp-launches-scam-alert-strengthens-collaboration-with-sebi-to-drive-awareness-on-investment-scams-in-india/
+- [48h] 08.12. 13:35 · **WhatsApp Launches Scam Alert; Strengthens Collaboration With SEBI To Drive Awareness On Investment Scams In India** – https://about.fb.com/news/2026/12/whatsapp-launches-scam-alert-strengthens-collaboration-with-sebi-to-drive-awareness-on-investment-scams-in-india/
   The Securities and Exchange Board of India (SEBI) and WhatsApp have reinforced their ongoing collaboration to combat frauds and scams, with a continued focus on investor awareness and helping people make informed choices online. The post WhatsApp Launches …
-- [neu] 08.12. 13:00 · **Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents** – https://about.fb.com/news/2026/12/meta-continues-fight-against-sextortion-educating-teens-and-empowering-parents/
+- [48h] 08.12. 13:00 · **Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents** – https://about.fb.com/news/2026/12/meta-continues-fight-against-sextortion-educating-teens-and-empowering-parents/
   We're introducing new alerts and educational resources to help teens and parents recognize and avoid sextortion scams. The post Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents appeared first on Meta Newsroom .
-- [48h] 08.12. 06:00 · **Introducing Scam Alert on WhatsApp** – https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/
-  We’re adding another layer of protection to WhatsApp with Scam Alert, a feature that warns you when a message may be a scam. The post Introducing Scam Alert on WhatsApp appeared first on Meta Newsroom .
-- [48h] 07.12. 17:30 · **Learn How to Make Your Posts Go Further on Threads** – https://about.fb.com/news/2026/12/how-to-make-your-posts-go-further-on-threads/
-  We're sharing an overview of how posts get recommended on Threads, with practical guidance to help your posts find an audience. The post Learn How to Make Your Posts Go Further on Threads appeared first on Meta Newsroom .
-- [48h] 07.12. 15:00 · **Meet Muse: Your Personal AI Agent, Now in the EU** – https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/
-  From booking a ski weekend in the French Alps to finding the fashion from your saved Reels in Milan, or sourcing handmade gifts at Berlin’s Christmas markets to suit the people on your list – Muse can help you get it done. And from today, Meta’s personal AI …
 
 ### WABetaInfo
 
-- [neu] 09.12. 01:00 · **WhatsApp is testing a feature to delete screenshots on Android** – https://wabetainfo.com/whatsapp-is-testing-a-feature-to-delete-screenshots-on-android/
-  WhatsApp is working on a new storage tool that lets users find and delete screenshots from their chats. WhatsApp uses a local AI model to identify screenshots and keep them private. The update will make it easier for users to free up storage by reviewing and …
-- [neu] 08.12. 12:18 · **WhatsApp announces Scam Alert on Android and iOS** – https://wabetainfo.com/whatsapp-announces-scam-alert-on-android-and-ios/
-  WhatsApp is rolling out a feature that warns users when a message from an unknown sender contains patterns that scammers use to deceive people. The feature pauses the chat to give users the information they need to decide whether to block the sender or …
-- [48h] 08.12. 01:00 · **WhatsApp is testing a new premium profile badge on Android** – https://wabetainfo.com/whatsapp-is-testing-a-new-premium-profile-badge-on-android/
-  WhatsApp is working on a new feature that shows a premium badge in the profile page and the chat info screen. WhatsApp will automatically display the profile badge once users subscribe to the premium plan. This update will give their profile a recognizable …
-- [48h] 07.12. 11:00 · **WhatsApp is rolling out update insights in channels on iOS** – https://wabetainfo.com/whatsapp-is-rolling-out-update-insights-in-channels-on-ios/
-  WhatsApp is introducing a feature that lets channel admins get insights for individual updates. Admins can tap and hold any update to open the message menu and access the insights screen. WhatsApp offers insights for views, reactions, forwards, and stars. …
+- [seite] (Datum im Artikel) · **WhatsApp is testing scheduled status updates on Android** – https://wabetainfo.com/whatsapp-is-testing-scheduled-status-updates-on-android/
+- [seite] (Datum im Artikel) · **WhatsApp is testing post-quantum encryption on Android** – https://wabetainfo.com/whatsapp-is-testing-post-quantum-encryption-on-android/
+
+### TikTok for Business Blog
+
+- [seite] (Datum im Artikel) · **December 09, 2026 From content creation to campaign management: Explore what's possible with AI on TikTok Learn how to put AI to work across content creation, campaign management, and agentic workflow** – https://ads.tiktok.com/business/en-US/blog/tiktok-academy-ai-solutions
 
 ### YouTube Official Blog
 
-- [neu] 08.12. 16:00 · **Smart policy decisions made now will drive the creator economy to new heights in the future** – https://blog.youtube/inside-youtube/modernizing-creator-economy-policy/
-- [48h] 07.12. 16:00 · **Chucky (MrBeast) on Dynamic Thumbnails, Video A/B, and the YouTube Algorithm** – https://blog.youtube/creator-and-artist-stories/chucky-mrbeast-dynamic-thumbnails-video-ab-youtube-algorithm/
-  MrBeast’s Chucky and YouTube’s Todd Beaupré explain how Dynamic Thumbnails and A/B testing optimize viewer engagement.
+- [48h] 08.12. 16:00 · **Smart policy decisions made now will drive the creator economy to new heights in the future** – https://blog.youtube/inside-youtube/modernizing-creator-economy-policy/
+- [seite] (Datum im Artikel) · **Welcome to YouTube Insider** – https://blog.youtube/inside-youtube/welcome-youtube-insider/
+- [seite] (Datum im Artikel) · **sign up for our newsletter** – https://blog.youtube/newsletter/
 
 ### YouTube Creator Insider (Kanal-Feed)
 
-- [48h] 07.12. 18:19 · **New! Likeness Detection on Mobile** – https://www.youtube.com/shorts/YQLiELVJISQ
-  YouTube is making it easier than ever to protect your identity… by expanding likeness detection to mobile! You can now onboard, receive alerts for potential AI-generated or altered matches of your face, and submit removal requests directly from the YouTube …
+- [neu] 09.12. 19:47 · **Creator Insider is now... YouTube Insider!** – https://www.youtube.com/shorts/mli_DCVhCfo
+  Creator Insider is now YouTube insider, with a new look and a - slightly! - expanded mission! This is super inside baseball but for a while now the YouTube Editorial team has been running a few different things under a few different names - the Official …
 
 ### Tubefilter
 
-- [neu] 09.12. 03:58 · **YouTube’s CEO says creators should qualify for the same tax breaks film & TV production studios get. There’s just one problem…** – https://www.tubefilter.com/2026/12/08/neal-mohan-youtube-creator-tax-breaks/
+- [neu] 09.12. 23:08 · **Twitch wants Chat to be absolutely epic with Legendary Emotes** – https://www.tubefilter.com/2026/12/09/twitch-chat-legendary-emotes-subscription-chests/
+  Twitch is bringing loot box mechanics to its chat window. Users who tune into their favorite streamers and purchase subscriptions will be able to claim "Emote Chests," which will be filled with Legendary Emotes that can be deployed in chat. There will be …
+- [neu] 09.12. 22:40 · **Social media ban updates: Australia moves forward with TikTok fine while U.K. enacts its law** – https://www.tubefilter.com/2026/12/09/australia-uk-teen-social-media-ban-tiktok-fine/
+  One year after it imposed a landmark ban on youth social media access, the Australian government has issued its first fine pursuant to that law. Officials in Canberra have penalized TikTok by ordering the app to pay A$364,000 (which is equivalent to about …
+- [neu] 09.12. 20:02 · **As Vevo shuts down, labels are working with YouTube to secure music video distribution** – https://www.tubefilter.com/2026/12/09/vevo-shut-down-music-video-channels-youtube/
+  After 17 years, it’s time to say goodbye to Vevo. The platform that acted as an official distributor for artist music videos on platforms like YouTube is ceasing operations, with plans to transition control of its video library. It’s the end of an era for …
+- [48h] 09.12. 03:58 · **YouTube’s CEO says creators should qualify for the same tax breaks film & TV production studios get. There’s just one problem…** – https://www.tubefilter.com/2026/12/08/neal-mohan-youtube-creator-tax-breaks/
   As all Tubefilter readers likely know, digital content creation is a bona fide business. Creators and the content they produce are at the center of a thriving industry pumping hundreds of billions of dollars into the global economy. But though creators are …
-- [neu] 08.12. 23:56 · **Moose Toys has its eye on adult collectors. Can a longtime Mattel vet draw them in?** – https://www.tubefilter.com/2026/12/08/moose-toys-ray-adler-hire-vp/
+- [48h] 08.12. 23:56 · **Moose Toys has its eye on adult collectors. Can a longtime Mattel vet draw them in?** – https://www.tubefilter.com/2026/12/08/moose-toys-ray-adler-hire-vp/
   Moose Toys has become a go-to partner for creators looking to expand into the toy aisle. Now, as the Melbourne-based company turns its attention to adult-focused games and collectibles, it’s onboarding executive talent straight from Mattel. Moose Toys—which …
-- [neu] 08.12. 22:49 · **Can Meta’s IRL app convince social media users to touch grass?** – https://www.tubefilter.com/2026/12/08/meta-irl-app-in-person-social-media/
+- [48h] 08.12. 22:49 · **Can Meta’s IRL app convince social media users to touch grass?** – https://www.tubefilter.com/2026/12/08/meta-irl-app-in-person-social-media/
   Meta has spent years designing systems that keep its customers scrolling for as much time as possible. Now, it's reversing its course by preparing to launch an app that will encourage users to (temporarily) log off and enjoy local experiences. That's the …
-- [neu] 08.12. 21:06 · **Kai Cenat’s “groundbreaking” Amazon deal covers ad sales, originals, and pop culture tentpoles** – https://www.tubefilter.com/2026/12/08/kai-cenat-uta-deal-amazon-mgm-studios-prime-video/
+- [48h] 08.12. 21:06 · **Kai Cenat’s “groundbreaking” Amazon deal covers ad sales, originals, and pop culture tentpoles** – https://www.tubefilter.com/2026/12/08/kai-cenat-uta-deal-amazon-mgm-studios-prime-video/
   The creator who calls his fans the "mafia" has accepted an offer he couldn't refuse. Kai Cenat is going into business with Amazon through a wide-reaching agreement that reportedly carries a nine-digit price tag. The deal spans multiple Amazon divisions, …
-- [neu] 08.12. 16:00 · **Twitch’s 2026 Recap has arrived—and GTA VI is front and center** – https://www.tubefilter.com/2026/12/08/twitchs-2026-recap-has-arrived-and-gta-vi-is-front-and-center/
+- [48h] 08.12. 16:00 · **Twitch’s 2026 Recap has arrived—and GTA VI is front and center** – https://www.tubefilter.com/2026/12/08/twitchs-2026-recap-has-arrived-and-gta-vi-is-front-and-center/
   So far, December has brought us Spotify Wrapped, YouTube Recap, and Year on TikTok. Now, Twitch is adding its own 2026 look-back into the mix. Twitch Recaps have taken on different formats over the last few years. In 2023, the platform took a gamified …
-- [48h] 08.12. 01:01 · **Top 50 Most Subscribed YouTube Channels Worldwide • Week Of 12/06/2026** – https://www.tubefilter.com/2026/12/07/top-50-most-subscribed-youtube-channels-worldwide-week-of-12-06-2026/
-  An official YouTube channel is on top of this week's Global Sub Top 50. YouTube Presents, a hub the platform uses to present partnerships with international stars like LISA, added one million new subscribers during the first week of December. MrBeast and The …
-- [48h] 08.12. 00:24 · **Top 50 Most Viewed YouTube Channels Worldwide • Week Of 12/06/2026** – https://www.tubefilter.com/2026/12/07/top-50-most-viewed-youtube-channels-worldwide-week-of-12-06-2026/
-  Cadel and Mia are no strangers to the top of our charts, and this week, they returned to the #1 position in the Global Top 50. The Australian couple channel collected 1.14 billion weekly views to outpace all other YouTube hubs during the first week of …
-- [48h] 07.12. 21:20 · **YouTube wants people to stop uploading AI music slop—but it won’t ban generated tracks** – https://www.tubefilter.com/2026/12/07/youtube-demonetizing-ai-music/
-  YouTube is effectively demonetizing all 100% AI-generated music tracks, plus expanding its celebrity deepfake detection system to voice matches. As we’ve written before, YouTube–and all other big tech-owned social media platforms–are in a pickle. They want …
-- [48h] 07.12. 21:20 · **Despite resistance from broadcasters and regulators, YouTube dominates Europe’s biggest markets** – https://www.tubefilter.com/2026/12/07/youtube-vs-broadcast-networks-europe-big-five-markets/
-  YouTube's viewership among European audiences has reached a tipping point. According to a report published by Ampere Analysis, YouTube is now outpacing traditional broadcast networks within Europe's busiest territories. London-based Ampere spread its …
-
-### TechCrunch (Social)
-
-- [48h] 07.12. 18:00 · **Reddit tightens teens’ access to chat, mature content, and more** – https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/
-  The social platform is disabling teens' access to public profiles and followers and will now only allow teens to initiate chat requests and prevent them from receiving requests from other users.
 
 ### Search Engine Roundtable
 
-- [neu] 08.12. 21:15 · **Nick Fox: Google Is Reinventing Its Search Ads Experience** – https://www.seroundtable.com/google-reinventing-search-ads-42720.html
+- [neu] 09.12. 16:00 · **Daily Search Forum Recap: December 9, 2026** – https://www.seroundtable.com/recap-12-09-2026-42725.html
+  Here is a recap of what happened in the search forums today...
+- [neu] 09.12. 15:05 · **Google Adds API For Search Console AI Performance Data & Platform Properties** – https://www.seroundtable.com/google-sc-ai-api-access-42726.html
+  Google announced it has now given us API access to both the AI performance data and platform properties within Google Search Console. Google wrote, "Today, we're bringing generative AI performance data and platform properties to the Search Console API."
+- [neu] 09.12. 13:51 · **OpenAI ChatGPT Hero Ad Units Still Rolling Out** – https://www.seroundtable.com/openai-chatgpt-hero-ad-units-42712.html
+  OpenAI updated its help documentation to note that the ChatGPT hero ad unit is not fully rolled out yet. OpenAI wrote, "Hero image ads (16:9) are still rolling out in Ads Manager and may not yet be available for your account."
+- [neu] 09.12. 13:45 · **Google December 2026 Spam Update Has Finished Rolling Out** – https://www.seroundtable.com/google-december-2026-spam-update-done-42721.html
+  The Google December 2026 spam update is now done rolling out. It started on Tuesday, December 8, 2026 at around 3:00 am ET and completed on December 9, 2026 at 7:43 am ET. This update took only one day to roll out and I suspect we will see the December 2026 …
+- [neu] 09.12. 13:41 · **Google AI Mode Broken-Hyphen Article Card Bug Drops The Citations Title Link** – https://www.seroundtable.com/google-ai-mode-broken-hyphen-article-card-bug-42690.html
+  Google AI Mode appears to have a bug with article/citation cards for some title elements that have a hyphen in the name. The article headline/title gets cut off after before the hyphen, so you don't see the full article title/headline. I can replicate this …
+- [neu] 09.12. 13:31 · **Google Shopping Ads With AI Label** – https://www.seroundtable.com/google-shopping-ads-ai-label-42711.html
+  We've covered AI labels within Google Ads many times, but here is a version of the AI disclosure label on Google Shopping Ads. This just has a circle with an i next to the AI text as the label in the Shopping Ads carousel in Google Search.
+- [neu] 09.12. 13:21 · **Google Search Iterating To Get It Right For Creators** – https://www.seroundtable.com/google-iterating-search-42719.html
+  Rajan Patel, Vice President of Engineering for Search at Google, said the company is working on making search and the AI search features better for creators. He said, "We hear the feedback and are iterating to get it right," adding, "We're working on it."
+- [neu] 09.12. 13:18 · **ChatGPT Business Hub Disables Updating Logo** – https://www.seroundtable.com/chatgpt-business-hub-logo-42724.html
+  OpenAI updated its ChatGPT Business Hub help documentation to add a note that businesses cannot update their business logos at this time. It is not clear how long it will be until the ChatGPT Business Hub allows this but that is what the document now says.
+- [neu] 09.12. 13:11 · **Google: Blocking Crawling Of Explicit Videos May Demote All Explicit Pages, Not Just Videos** – https://www.seroundtable.com/google-explicit-video-demotion-42722.html
+  Google updated its SEO guidelines for explicit content to state that blocking Googlebot from accessing explicit videos can cause Google Search to demote all explicit pages, not just video pages.
+- [neu] 09.12. 13:04 · **Google: How & What People Searched In 2026** – https://www.seroundtable.com/google-search-trends-2026-42723.html
+  Google not only shared its top trending searches for 2026, as it does every year-end, but also showed how people are searching in 2026 and how that has changed compared with previous years.
+- [48h] 08.12. 21:15 · **Nick Fox: Google Is Reinventing Its Search Ads Experience** – https://www.seroundtable.com/google-reinventing-search-ads-42720.html
   Google is "reinventing the advertising experience" within Google Search as it reinvests in the search experience, said Nick Fox, Senior Vice President of Knowledge & Information at Google. Fox said this in an interview with Andrew Nusca, Editorial Director, …
-- [neu] 08.12. 18:00 · **Nano Banana 3 Powering Google Search, AI Mode & Google Lens** – https://www.seroundtable.com/nano-banana-3-google-search-42707.html
+- [48h] 08.12. 18:00 · **Nano Banana 3 Powering Google Search, AI Mode & Google Lens** – https://www.seroundtable.com/nano-banana-3-google-search-42707.html
   Google announced its latest AI image model, Nano Banana 3, and there is a little note that this is now in Google Search. Google told me that Nano Banana 3 will power all image creation and editing queries in Search. It is available globally with no …
-- [neu] 08.12. 16:00 · **Daily Search Forum Recap: December 8, 2026** – https://www.seroundtable.com/recap-12-08-2026-42710.html
+- [48h] 08.12. 16:00 · **Daily Search Forum Recap: December 8, 2026** – https://www.seroundtable.com/recap-12-08-2026-42710.html
   Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web. Google has released the December 2026 spam update, not the core update yet, this morning...
-- [neu] 08.12. 13:51 · **OpenAI ChatGPT Ads Enable Agent Chats Adds Chat Button To Ads** – https://www.seroundtable.com/openai-chatgpt-ads-enable-agent-chats-42703.html
+- [48h] 08.12. 13:51 · **OpenAI ChatGPT Ads Enable Agent Chats Adds Chat Button To Ads** – https://www.seroundtable.com/openai-chatgpt-ads-enable-agent-chats-42703.html
   A few months ago, OpenAI announced the ability to add sponsored agent chats to ads, and now advertisers can "enable agent chats" on their ads. This will add to the ChatGPT ad the ability to click a chat button, the chat button can say "Chat with us," "Start …
-- [neu] 08.12. 13:41 · **Google Ads Lets You Dismiss All Recommendations For Time Period** – https://www.seroundtable.com/google-ads-dismiss-recommendations-time-period-42708.html
+- [48h] 08.12. 13:41 · **Google Ads Lets You Dismiss All Recommendations For Time Period** – https://www.seroundtable.com/google-ads-dismiss-recommendations-time-period-42708.html
   Google Ads updated the feature to dismiss recommendations in the advertiser console to let you specify (a) if you want to dismiss this recommendation or all current and future recommendations and (b) for how long you want to dismiss those recommendations.
-- [neu] 08.12. 13:31 · **Google AI Mode Gets Recipe Carousels For Unbranded Queries** – https://www.seroundtable.com/google-ai-mode-recipe-carousels-unbranded-queries-42694.html
-  Google is now showing the recipe carousel cards in the AI Mode results for unbranded queries. Supposedly, Google would only show recipe carousels for branded queries, but not for generic queries like [butter sandwich recipe].
-- [neu] 08.12. 13:21 · **Google News GAI Features: Story Previews, Audio Briefings & Multimedia** – https://www.seroundtable.com/google-news-gai-features-42691.html
-  Google posted a new help document in the Google Publisher Center named About Google News GAI features and publisher partnerships. This document talks about how Google News licenses content that "powers Google News GAI features." These features include story …
-- [neu] 08.12. 13:11 · **Google Ads Suggested Reporting Columns** – https://www.seroundtable.com/google-ads-suggested-columns-42693.html
-  Google Ads is now testing showing "suggested" columns within reporting on the Account, Campaign, Ad Group or Ad reporting levels.
-- [neu] 08.12. 11:50 · **Google Unleashed The December 2026 Spam Update** – https://www.seroundtable.com/google-december-2026-spam-update-42709.html
-  Google announced the December 2026 spam update and said it could take up to a week to roll out (though Google posted two weeks on LinkedIn). This is a global update and impacts all languages. This only impacts sites that spam, but any update may cause …
-- [48h] 07.12. 21:22 · **Unified Pricing View In Google Merchant Center** – https://www.seroundtable.com/google-merchant-center-unified-pricing-view-42706.html
-  Google Merchant Center is rolling out a new Unified Pricing View that shows you a centralized dashboard pricing strategy across Google. Google said this allows "you to evaluate your overall pricing impact at a glance without having to switch between multiple …
-- [48h] 07.12. 21:05 · **Google Shares A Notification Over Blocking Googlebot With HTTP 403** – https://www.seroundtable.com/google-notification-blocking-googlebot-http-403-42705.html
-  John Mueller from Google shared an example notification his team may send a site that is blocking Google, specifically blocking Googlebot with HTTP 403 headers. I believe this would be manually sent but through Google Search Console for some sites that may …
-- [48h] 07.12. 18:38 · **Google Search Console Precision Improvements In Branded Query Classification** – https://www.seroundtable.com/google-search-console-improvements-in-branded-query-classification-42704.html
-  You may see a decrease in clicks and impressions when filtering to branded queries starting from December 5, 2026, due to "precision improvements in branded query classification" that Google made to the Search Console performance reports. This would appear …
-- [48h] 07.12. 17:20 · **Bing Search Hanukkah Dreidel Game** – https://www.seroundtable.com/bing-hanukkah-dreidel-game-42702.html
-  If you search for Hanukkah on Bing, you will get this fun interactive dreidel game that you can spin. Google has its Menorah for the holiday and you can always ask Google to spin a dreidel but now Bing has it if you just search for Hanukkah.
-- [48h] 07.12. 16:52 · **Report: $130 Billion Public Company Dropped Out Of Google Search Over Tech Issue?** – https://www.seroundtable.com/billion-dollar-google-penalty-42701.html
-  The SEO community is buzzing about a $130 billion company named Fortinet that has reportedly been hit by a Google Search penalty, a manual action, and has seen its homepage delisted from Google Search and its overall search ranking decline, along with huge …
-- [48h] 07.12. 16:00 · **Daily Search Forum Recap: December 7, 2026** – https://www.seroundtable.com/recap-12-07-2026-42698.html
-  Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web. Google Discover is now combating AI slop with alignment with search signals...
 
 ### onlinemarketing.de (Social Media)
 
-- [neu] 09.12. 00:02 · **Von Huang bis Hitze, von Wal bis WM: Danach googelte Deutschland 2026** – https://onlinemarketing.de/seo/huang-hitze-wal-wm-googelte-deutschland-2026
+- [neu] 09.12. 13:54 · **You’ve dot mail: dots bekommen eigene E-Mail-Adresse** – https://onlinemarketing.de/technologie/youve-dot-mail-dots-eigene-e-mail-adresse
+  Wie bei Muse von Meta: OpenAIs dots bekommen eine eigene E-Mail-Adresse und können direkt mit den Mails der User arbeiten.
+- [neu] 09.12. 12:09 · **Reels on TV: Instagram auf dem Fernseher kommt in mehr Länder** – https://onlinemarketing.de/social-media-marketing/reels-on-tv-instagram-auf-fernseher
+  Meta startete Instagram for TV, um Reels von Creatorn auf dem großen Bildschirm anzubieten. Das soll auch das gemeinsame Schauen fördern, klassische TV-Rezeption herausfordern und YouTube Konkurrenz machen – jetzt sogar auf Google TV und Samsung TV. Und dein …
+- [48h] 09.12. 10:42 · **Nano Banana 3 ist da – Image Split und 8K inklusive** – https://onlinemarketing.de/technologie/nano-banana-3-start-neon-banana
+  Googles Logan Kilpatrick teaserte erneut ein neues Nano Banana-Modell an. Jetzt ist es da und bietet umfassende neue Bildkreationsmöglichkeiten.
+- [48h] 09.12. 00:02 · **Von Huang bis Hitze, von Wal bis WM: Danach googelte Deutschland 2026** – https://onlinemarketing.de/seo/huang-hitze-wal-wm-googelte-deutschland-2026
   Spritpreise, die Sonnenfinsternis, Hamburger Reiter und Erling Haaland trieben User auf Google in Deutschland 2026 ebenso um wie das politische Geschehen in Sachsen-Anhalt. Die Top-Trending-Suchbegriffe des Jahres offenbaren, wofür das Interesse im …
-- [neu] 08.12. 12:05 · **Pinterest Predicts 2027: AI Fatigue trifft Analog-Revival – diese 21 Trends kommen** – https://onlinemarketing.de/social-media-marketing/pinterest-predicts-2027-21-trends-ai-fatigue-analog-revival
+- [48h] 08.12. 12:05 · **Pinterest Predicts 2027: AI Fatigue trifft Analog-Revival – diese 21 Trends kommen** – https://onlinemarketing.de/social-media-marketing/pinterest-predicts-2027-21-trends-ai-fatigue-analog-revival
   Die Gen Z tauscht KI-Ästhetik gegen Retro Tech, PowerPoint wird zum Party-Accessoire und die Stadttaube zur Fashion-Muse. Pinterest Predicts 2027 liefert mit 21 Trendprognosen reichlich Stoff für deine nächste Kampagne.
-- [neu] 08.12. 11:57 · **Content-Kalender 2027: Alle Marketing Highlights, Aktionstage und Digital Bashs kostenlos direkt in deinem Kalender** – https://onlinemarketing.de/social-media-marketing/content-kalender-2027-kostenlos-aktionstage-marketing-events
+- [48h] 08.12. 11:57 · **Content-Kalender 2027: Alle Marketing Highlights, Aktionstage und Digital Bashs kostenlos direkt in deinem Kalender** – https://onlinemarketing.de/social-media-marketing/content-kalender-2027-kostenlos-aktionstage-marketing-events
   Make 2027 your content year! Zwischen fünf Jahren ChatGPT, OMR Festival und Black Friday steckt das Jahr voller kreativer Kampagnen-Momente. Unser kostenloser Content-Kalender liefert dir die passenden Aufhänger – inklusive aller bisher geplanten Digital …
-- [neu] 08.12. 11:07 · **Google rollt December 2026 Spam Update aus – und erwägt Ads in Gemini App** – https://onlinemarketing.de/seo/google-december-2026-spam-update
+- [48h] 08.12. 11:07 · **Google rollt December 2026 Spam Update aus – und erwägt Ads in Gemini App** – https://onlinemarketing.de/seo/google-december-2026-spam-update
   Während die SEO-Branche auf den Start des vorangekündigten December 2026 Core Updates wartet, rollt Google ein neues Spam Update aus. Es ist das fünfte in diesem Jahr. Derweil könnten Ads bald die Gemini App erreichen.
-- [neu] 08.12. 09:42 · **Nano Banana 3 vor dem Start: Jetzt Neon Banana?** – https://onlinemarketing.de/technologie/nano-banana-3-start-neon-banana
-  Googles Logan Kilpatrick teasert erneut ein neues Nano Banana-Modell an. Vielleicht bekommt es einen neuen Namen. Darauf deuten eine erste Integration, das Promo Visual und ein aktuelles Modell von Google hin.
-- [neu] 08.12. 08:35 · **Social-Media-Verbot für unter 16-Jährige im UK ab Mai 2027: Bis zu 200 Dienste betroffen** – https://onlinemarketing.de/digitalpolitik/social-media-verbot-unter-16-jaehrige-uk
-  Das Vereinigte Königreich streicht Usern unter 16 Jahren den Zugriff auf TikTok, Snapchat, Instagram und Co. und es gibt Ausnahmen. Tech-Konzerne reagieren erwartungsgemäß ablehnend auf die kompromisslose Entscheidung, die in wenigen Monaten für Auswirkungen …
-- [48h] 07.12. 11:00 · **LinkedIn bekommt Topics-Bereich, Post Previews und lässt dich endlich Text fetten** – https://onlinemarketing.de/social-media-marketing/linkedin-topics-bereich-post-previews-text-fetten
-  Lang erwartete Updates für die Textformatierung, eine Vorschau von Posts und ein ganz neuer Topics-Reiter sollen die Plattformerfahrung auf LinkedIn optimieren. Doch nicht alle User können diese Vorteile direkt nutzen.
-- [48h] 07.12. 09:27 · **Muse startet in Deutschland** – https://onlinemarketing.de/technologie/muse-startet-in-deutschland
-  Metas Vorzeige-Agent Muse kommt nach dem erfolgreichen US-Start und dem Roll-out auf Instagram jetzt endlich in die EU. Der Download und die Nutzung sind auch in Deutschland schon möglich.
 
 ### Dr. Web
 
-- [neu] 09.12. 02:59 · **App Store, Apple Music und Apple TV sind gestört** – https://www.drweb.de/apple-stoerung-app-store-apple-music/
-  Auf seiner Statusseite führt Apple die Vorfälle bei App Store und iTunes Store als Ausfall und schreibt, man untersuche das Problem. Bei Apple Music und Apple TV können laut Apple zeitweise Fehler auftreten. Betroffen sind demnach einige Nutzer, nicht alle. …
-  → komplett gespeichert: `seiten/artikel/2026-12-09_drweb_54fefe9bfc.md`
-- [neu] 08.12. 16:43 · **Meta Box schützt Redaktionen vor präparierten Mediendaten aus Mitarbeiterkonten** – https://www.drweb.de/meta-box-sicherheitsluecke-medienfelder/
-  Das WordPress-Plugin Meta Box hat am 8. Dezember mit Version 5.15.7 eine Sicherheitslücke in seinen Medienfeldern geschlossen. Mit dem Plugin ergänzen Entwickler Beiträge um eigene Eingabefelder, etwa für Preise, Adressen oder Bildergalerien. Laut …
-  → komplett gespeichert: `seiten/artikel/2026-12-09_drweb_9704eb6d30.md`
+- [neu] 09.12. 16:46 · **Britische Wettbewerbsbehörde ermittelt, ob Meta KI-Agenten anderer Anbieter von WhatsApp aussperrt** – https://www.drweb.de/meta-whatsapp-ki-agenten-cma/
+  Die britische Wettbewerbsbehörde CMA hat am 9. Dezember 2026 eine Untersuchung gegen Meta eröffnet. Sie prüft, ob der Konzern KI-Agenten anderer Anbieter daran hindert, über WhatsApp mit Nutzern zu sprechen, während sein eigener Agent Muse dort leicht …
+  → komplett gespeichert: `seiten/artikel/2026-12-10_drweb_6f06183c76.md`
+- [neu] 09.12. 15:47 · **Kurzvideos im Browser schneiden: Formate, Untertitel, Export** – https://www.drweb.de/kurzvideos-browser-schneiden-social-media-anzeigen/
+  Im Facebook-Feed startet ein Video stumm, in den Reels läuft es laut Meta mit Ton an. Ein Werbeclip muss deshalb mit und ohne Ton in den ersten Sekunden verständlich sein, hochkant auf dem Smartphone genauso wie quer auf YouTube. Ein Marketing-Team kann die …
+  → komplett gespeichert: `seiten/artikel/2026-12-10_drweb_f6eaae75ae.md`
+- [neu] 09.12. 13:00 · **Apple greift vor dem EU-Gericht seine Kartellstrafe von 1,84 Milliarden Euro an** – https://www.drweb.de/apple-eu-gericht-kartellstrafe-spotify-berufung/
+  Apple greift am 9. Dezember 2026 vor dem Gericht der Europäischen Union in Luxemburg die Kartellstrafe von 1,84 Milliarden Euro an. Das berichtet die Nachrichtenagentur Reuters. Die EU-Kommission hat die Strafe 2024 im Streit mit Spotify verhängt. Das …
+  → komplett gespeichert: `seiten/artikel/2026-12-10_drweb_8a0b2ad365.md`
+- [neu] 09.12. 12:49 · **KI-Governance: Für die Fehler der KI steht der Betrieb gerade** – https://www.drweb.de/ki-governance/
+  Seit dem 7. Dezember können Erwachsene in der EU Metas KI-Agenten Muse mit Postfach, Kalender und Zahlungsmitteln verbinden. Nach Metas Nutzungsbedingungen verantworten die Nutzer allein, was der Agent auf ihre Anweisung kauft, verschickt oder vereinbart. …
+  → komplett gespeichert: `seiten/artikel/2026-12-10_drweb_004e8fb0b7.md`
 
-### WERSM
+### OMR
 
-- [neu] 09.12. 00:23 · **WhatsApp Now Warns You Before You Reply To A Suspected Scam** – https://wersm.com/whatsapp-scam-alert-now-rolling-out/
-  WhatsApp is introducing a new layer of protection against online fraud, using AI to identify suspicious messages before…
-- [neu] 09.12. 00:19 · **TikTok Is Testing Featured Comments In Search Results** – https://wersm.com/tiktok-featured-comments-search-results/
-  TikTok is experimenting with a new way to search the platform, and this time, it’s putting the spotlight…
-- [neu] 08.12. 13:48 · **LinkedIn Adds More Control to the Posting Experience** – https://wersm.com/linkedin-adds-more-control-to-the-posting-experience/
-  LinkedIn is adding text formatting, post previews, and expanded long-form insights as it tries to make native publishing more useful for creators.
-- [48h] 08.12. 00:28 · **YouTube Is Moving Beyond Thumbnail Testing** – https://wersm.com/youtube-is-moving-beyond-thumbnail-testing/
-  YouTube is expanding creator experimentation from thumbnail tests toward a broader system that connects packaging, audience segments, openings and retention.
-- [48h] 08.12. 00:26 · **Publicis Puts Social, AI and Creators Under One New Practice** – https://wersm.com/publicis-le-truc-social-ai-creator-practice/
-  Publicis’ Le Truc has launched Le C.L.I.C., a new practice combining social, creators, earned influence, AI and data under Julianna Richter.
+- [seite] (Datum im Artikel) · **AI Ein Plüschwesen greift nach der Kasse: Wie Meta mit Muse zum Gateway für alles werden will Metas KI-Agent Muse ist niedlich, kauft für einen ein und will an jeder Bestellung mitverdienen. Ein Selbs** – https://omr.com/de/daily/meta-muse-ki-agent-selbstversuch
 
 ### Spotify Newsroom
 
-- [neu] 09.12. 08:06 · **An Update on December 2026 Organizational Changes** – https://newsroom.spotify.com/2026-12-09/an-update-on-december-2026-organizational-changes/
+- [neu] 09.12. 18:18 · **Meet the Top GLOW, RADAR, and EQUAL Artists of 2026** – https://newsroom.spotify.com/2026-12-09/2026-glow-radar-equal-top-artists/
+  This year, Spotify’s GLOW, RADAR, and EQUAL programs introduced listeners around the world to an extraordinary slate of talent. Designed to spotlight artists on- and off-platform through editorial, marketing, and community partnerships, these global programs …
+  → komplett speichern fehlgeschlagen: HTTP 406
+- [neu] 09.12. 16:01 · **The 100 Best Songs of 2026, According to Spotify Editors** – https://newsroom.spotify.com/2026-12-09/best-songs-of-the-year/
+  All year long, Spotify’s editors have had their ears on what’s next. They spotted new trends before they took off, cheered on rising and established artists, and brought the year’s standout tracks to listeners through playlists like New Music Friday. Now …
+  → komplett speichern fehlgeschlagen: HTTP 406
+- [48h] 09.12. 08:06 · **An Update on December 2026 Organizational Changes** – https://newsroom.spotify.com/2026-12-09/an-update-on-december-2026-organizational-changes/
   Earlier today, Spotify Co-CEOs Alex Norström and Gustav Söderström shared the following message with employees. Team, Spotify has never waited for the future to arrive. We bet on access over piracy, on being everywhere instead of building a walled garden, …
   → komplett speichern fehlgeschlagen: HTTP 406
-- [neu] 08.12. 22:28 · **Spotify Experts Weigh in on 2026’s Biggest Music, Podcast, and Audiobook Trends** – https://newsroom.spotify.com/2026-12-08/music-podcast-audiobook-trends-2026-wrapped/
+- [48h] 08.12. 22:28 · **Spotify Experts Weigh in on 2026’s Biggest Music, Podcast, and Audiobook Trends** – https://newsroom.spotify.com/2026-12-08/music-podcast-audiobook-trends-2026-wrapped/
   Your Wrapped is personal, but what you streamed tells a bigger story that connects you to millions of other users around the world. As part of our 2026 Wrapped celebration, we’re taking a look back at some of the biggest trends of the year, with help from …
   → komplett speichern fehlgeschlagen: HTTP 406
-- [neu] 08.12. 17:58 · **The Nominees for the Best Podcast Golden Globe Are Here** – https://newsroom.spotify.com/2026-12-08/golden-globes-best-podcast-nominees-good-hang/
+- [48h] 08.12. 17:58 · **The Nominees for the Best Podcast Golden Globe Are Here** – https://newsroom.spotify.com/2026-12-08/golden-globes-best-podcast-nominees-good-hang/
   Awards season is in full swing, and that means big news in podcasts. This week, nominees for Best Podcast at the 84th Golden Globe Awards were announced, with Good Hang with Amy Poehler earning its second consecutive nomination after winning the category’s …
-  → komplett speichern fehlgeschlagen: HTTP 406
-- [48h] 07.12. 19:34 · **Creators transformam podcasts em experiência imersiva do Spotify para fãs no Brasil** – https://newsroom.spotify.com/2026-12-07/brasil-podcasts-evento-fas-episodios-especiais/
-  Se tem algo melhor do que dar play no seu podcast favorito, é poder mergulhar no universo dele. E foi exatamente isso que 600 fãs fizeram durante um fim de semana de setembro, em São Paulo, na primeira edição do Podcast In Real Life do Spotify. Na Casa …
-  → komplett speichern fehlgeschlagen: HTTP 406
-- [48h] 07.12. 18:42 · **Creators Brought Their Podcasts to Life at Spotify’s Fan Experience in Brazil** – https://newsroom.spotify.com/2026-12-07/brazil-podcasts-fan-event-special-episodes/
-  There’s nothing better than settling in to watch or listen to your favorite podcast…except maybe stepping inside it. Over one weekend in September, 600 fans did exactly that at Spotify’s first-ever Podcast In Real Life event in São Paulo, Brazil. Creators …
-  → komplett speichern fehlgeschlagen: HTTP 406
-- [48h] 07.12. 18:27 · **The One and Only Elton John Will Headline Spotify’s Sixth Billions Club Live in London** – https://newsroom.spotify.com/2026-12-07/elton-john-billions-club-live/
-  You can’t write the history of modern music without Elton John, and on December 17, he’s bringing that history home. Elton will headline the next installment of Billions Club Live with a special one-night-only concert in London, played exclusively for his …
   → komplett speichern fehlgeschlagen: HTTP 406
 
 ### Hypebot
 
-- [seite] (Datum im Artikel) · **BANDSINTOWN HIGH NOTES** – https://www.hypebot.com/tag/bandsintown-high-notes/
-- [seite] (Datum im Artikel) · **Bandsintown High Notes: 2026 Trends Powering Live Music** – https://www.hypebot.com/bandsintown-high-notes-2026-trends-powering-live-music/
-- [seite] (Datum im Artikel) · **KOTA the Friend on How to Make Supporting Artists Feel Normal Again** – https://www.hypebot.com/kota-the-friend-on-how-to-make-supporting-artists-feel-normal-again/
-- [seite] (Datum im Artikel) · **The Gold Coast Is Spending $40M on Live Music — Indie Venues Feel Left Out.** – https://www.hypebot.com/the-gold-coast-is-spending-40m-on-live-music-indie-venues-feel-left-out/
-- [seite] (Datum im Artikel) · **Sarah Jane Foster of The RAW Network Shares Her 2027 Music Industry Predictions** – https://www.hypebot.com/sarah-jane-foster-of-the-raw-network-shares-her-2027-music-industry-predictions/
-- [seite] (Datum im Artikel) · **Is TikTok’s Golden Era Over? 2026 Data for Music Marketers** – https://www.hypebot.com/is-tiktoks-golden-era-over-2026-data-for-music-marketers/
-- [seite] (Datum im Artikel) · **What Happens When the Artist Is the Least Financially Educated Person in the Room?** – https://www.hypebot.com/what-happens-when-the-artist-is-the-least-financially-educated-person-in-the-room/
+- [seite] (Datum im Artikel) · **Who Are the Venues and Festivals Powering London's Jazz Revival?** – https://www.hypebot.com/who-are-the-venues-and-festivals-powering-londons-jazz-revival/
+- [seite] (Datum im Artikel) · **How to Run Your Merch Table (and the Rest of Your Show)** – https://www.hypebot.com/how-to-run-your-merch-table-and-the-rest-of-your-show/
+- [seite] (Datum im Artikel) · **How to Turn Bandsintown High Notes 2026 Into 2027 Momentum** – https://www.hypebot.com/how-to-turn-bandsintown-high-notes-2026-into-2027-momentum/
+- [seite] (Datum im Artikel) · **NIVA Wants Every State to Take Live Music Seriously. Now There's a Roadmap.** – https://www.hypebot.com/niva-wants-every-state-to-take-live-music-seriously-now-theres-a-roadmap/
+- [seite] (Datum im Artikel) · **The Song Request Is a Criminally Underused Gig Tool** – https://www.hypebot.com/the-song-request-is-a-criminally-underused-gig-tool/
+- [seite] (Datum im Artikel) · **Artist Activism Needs to Be More Than Just a Headline** – https://www.hypebot.com/artist-activism-needs-to-be-more-than-just-a-headline/
+- [seite] (Datum im Artikel) · **What Indie Venues Want From Artists, Agents: Survey Results** – https://www.hypebot.com/what-indie-venues-want-from-artists-agents-survey-results/
+
+### Music Business Worldwide
+
+- [neu] 09.12. 12:48 · **Spotify cuts around 400 jobs – approximately 5% of its global workforce** – https://www.musicbusinessworldwide.com/spotify-cuts-around-400-jobs-approximately-5-of-its-global-workforce/
+  Co-CEOs Alex Norström and Gustav Söderström announced the cuts in a memo to employees on Wednesday (December 9) Source
 
 ### RouteNote Blog
 
-- [neu] 08.12. 16:19 · **TikTok Awards 2026 reveal its five breakthrough music artist nominees** – https://routenote.com/blog/tiktok-awards-2026-breakthrough-music-artist-nominees/
+- [neu] 09.12. 16:03 · **How to get Apple Music for free for 3 months** – https://routenote.com/blog/how-to-get-apple-music-for-free-for-3-months/
+  Enjoy three months of Apple Music for free with its limited-time festive offer for eligible new subscribers. The post How to get Apple Music for free for 3 months appeared first on RouteNote Blog .
+- [neu] 09.12. 14:20 · **Twitch now lets DJs earn money through paid brand sponsorships** – https://routenote.com/blog/twitch-paid-sponsorships-djs/
+  Twitch is expanding monetisation opportunities for DJs in its DJ Program, giving eligible streamers access to flat-fee and pay-per-view sponsorship deals directly through the platform. Twitch is opening up new earning opportunities for DJs, allowing …
+- [neu] 09.12. 13:21 · **Vevo is shutting down in 2027 after 17 years** – https://routenote.com/blog/vevo-shutting-down-2027/
+  Vevo is bringing its 17-year run to an end, with Sony Music and Universal Music Group set to take over its video operations. Here's what the shutdown means for music videos and independent artists. The post Vevo is shutting down in 2027 after 17 years …
+- [neu] 09.12. 09:37 · **Independent music publishing hit over $3 billion in 2025** – https://routenote.com/blog/independent-music-publishing-revenue-2025/
+  The global independent music publishing industry generated a record €2.98 billion in 2025, according to the latest IMPF report. But with major acquisitions reshaping the industry, what does the growth mean for independent songwriters and publishers? The post …
+- [48h] 08.12. 16:19 · **TikTok Awards 2026 reveal its five breakthrough music artist nominees** – https://routenote.com/blog/tiktok-awards-2026-breakthrough-music-artist-nominees/
   TikTok has announced its Breakthrough Artist of the Year nominees, celebrating five musicians whose music has made an impact on the platform. The post TikTok Awards 2026 reveal its five breakthrough music artist nominees appeared first on RouteNote Blog .
-- [neu] 08.12. 13:19 · **TikTok’s top artists, songs, and music trends of 2026** – https://routenote.com/blog/tiktoks-top-artists-songs-and-music-trends-of-2026/
-  From Ariana Grande topping the charts to CORTIS becoming TikTok’s Global Artist of the Year, here are the songs, artists, and trends that defined TikTok in 2026. The post TikTok’s top artists, songs, and music trends of 2026 appeared first on RouteNote Blog .
-- [neu] 08.12. 12:08 · **Suno makes a surprising case for human-made music** – https://routenote.com/blog/suno-ai-music-human-creativity/
-  AI music generator Suno is proposing new ways to recognise human creativity in AI-assisted music, arguing that artistic input should play a central role in how music is valued and monetised. The post Suno makes a surprising case for human-made music appeared …
-- [48h] 07.12. 16:48 · **The biggest music industry news | November 2026 roundup** – https://routenote.com/blog/music-industry-news-november-2026/
-  Updates to the RouteNote app, Spotify launches Artist Profile Protection and gives Wrapped tips, and YouTube tidies its navigation. Plus, Instagram’s Story editing, UMG’s research, and SoundCloud and Tidal’s clampdown on AI music. New updates to the …
-- [48h] 07.12. 14:42 · **Sonos brings one-tap music playback to iPhone Home Screen with new widgets** – https://routenote.com/blog/sonos-ios-home-screen-widgets/
-  Sonos has introduced three new iOS widgets, giving iPhone users quicker access to their favourite music, recently played tracks and personalised playback presets. The post Sonos brings one-tap music playback to iPhone Home Screen with new widgets appeared …
-
-### Search Engine Journal (Hauptfeed)
-
-- [48h] 07.12. 10:30 · **Three GEO Edits Did Little For AI Citations In Researchers’ Tests via @sejournal, @MattGSouthern** – https://www.searchenginejournal.com/adding-stats-quotes-barely-moved-ai-citations-study-finds/600401/
-  Researchers tested common GEO rewrites in a lab version of AI search. Adding statistics or quotes did little for citations, while targeted fixes did more. The post Three GEO Edits Did Little For AI Citations In Researchers’ Tests appeared first on Search …
 
 ### Net Influencer
 
-- [neu] 09.12. 02:35 · **Stake Will Halt New US Sign-Ups and End Deals With US-Based Streamers** – https://www.netinfluencer.com/stake-us-halts-us-signups-ends-us-streamer-deals/
-  Crypto casino operator Stake will stop registering new users at Stake.US, its US sweepstakes site, on December 11 and end partnerships with US-based influencers paid to promote it, Bloomberg reported on December 8, citing two screenshots of Telegram messages …
-- [neu] 09.12. 01:30 · **YouTube CEO Neal Mohan Urges Congress to Add Creator Studios to Federal Film Tax Credit Bill** – https://www.netinfluencer.com/neal-mohan-creator-studios-federal-film-tax-credit/
-  YouTube CEO Neal Mohan called on lawmakers to include creator-led studios in a proposed federal TV and film production incentive, writing in an op-ed that ran in Variety and on YouTube’s blog on December 8 that creators “must navigate an outdated system that …
-- [neu] 08.12. 21:13 · **Vevo Will Wind Down After 17 Years as Sony Music and UMG Take Over Its Sales and Video Operations** – https://www.netinfluencer.com/vevo-wind-down-sony-music-umg/
-  Vevo, the music video network that Universal Music Group and Sony Music backed at its 2009 launch, will wind down operations and hand its sales and video operations to the two labels in a phased transition through the first quarter of 2027, according to a …
-- [neu] 08.12. 16:00 · **Twitch Launches 2026 Recap, Reports 17B Hours Watched** – https://www.netinfluencer.com/twitch-launches-2026-recap-reports-17b-hours-watched/
-  Twitch has released its 2026 Recap. The year-end feature gives viewers and streamers a personalized look back at their activity on the platform and comes with platform-wide data showing 17 billion total hours watched on Twitch in 2026. The Recap is live at …
-- [neu] 08.12. 15:42 · **Amazon Will Sell the Ads on Kai Cenat’s YouTube Videos Under Multi-Year Deal** – https://www.netinfluencer.com/amazon-kai-cenat-multi-year-deal-twitch-prime-video-youtube-ads/
-  Kai Cenat has signed a multi-year agreement with Amazon that makes Amazon and its Wondery studio the exclusive sellers of ads and sponsorships across Cenat’s content on Twitch, YouTube and Prime Video, according to a press release Amazon shared with Net …
-- [neu] 08.12. 14:23 · **Inside SAMY’s European Creator Program for The North Face** – https://www.netinfluencer.com/inside-samy-european-creator-program-for-the-north-face/
-  The North Face has handed its European influencer work to SAMY, the agency that already runs its social channels, putting creator partnerships and organic social in the UK, Germany, France and Italy under one partner. For Paul Hickey, Managing Director of …
-- [neu] 08.12. 14:23 · **The ‘Survivor’ Alum Who Posted for Months Without Pay Before Political Comedy Became a Full-Time Career** – https://www.netinfluencer.com/the-survivor-alum-who-posted-for-months-without-pay-before-political-comedy-became-a-full-time-career/
-  Tevin Davis posted his first Kamala Harris impression from behind a theater in Bloomington, Illinois, then set his phone down and went onstage in costume for “Sense and Sensibility.” By intermission, the clip had reached a million people. Two years later, …
-- [neu] 08.12. 14:22 · **Inside America House: Sydney Thackray’s Campaign to Recruit 500 Creators to Film Daily Civic Quests** – https://www.netinfluencer.com/after-politicians-refused-her-free-civic-tools-sydney-thackray-co-founded-a-creator-house-that-gives-creators-equity/
-  Sydney Thackray tried to give her software away. After watching people pour into New York’s mayoral election, she built tools that tracked government spending and broke legislation down into plain language, then offered them free to politicians who had …
-- [neu] 08.12. 14:21 · **How a Pop-Culture Creator Who Started in Hollywood Publicity Decides Which Studio Deals to Take** – https://www.netinfluencer.com/how-a-pop-culture-creator-who-started-in-hollywood-publicity-decides-which-studio-deals-to-take/
-  The deal came with money, premiere access and a spot on the red carpet, perks Bobbi Miller had never been offered before. The film in the deal belonged to a director she calls “very maligned.” She said no, and that refusal explains how a creator who started …
-- [neu] 08.12. 14:20 · **Favorited’s Zach Ferraro Bets AI Will Push the Demand for Human Connection Into Livestreaming** – https://www.netinfluencer.com/favorited-zach-ferraro-bets-ai-will-push-the-demand-for-human-connection-into-livestreaming/
-  Zach Ferraro calls social media a “misnomer.” The co-founder of Favorited, a mobile livestreaming app, believes that as AI-generated video becomes difficult to tell apart from the real thing, people looking for human connection will move to livestreams, …
+- [neu] 10.12. 03:08 · **MrBeast’s Vyro Moves Clipper Deposits, KYC and Payouts Onto Whop’s Payments API** – https://www.netinfluencer.com/mrbeasts-vyro-moves-clipper-deposits-kyc-and-payouts-onto-whops-payments-api/
+  Vyro, the clipping and UGC marketplace built by Beast Industries, the company of Jimmy Donaldson, better known as MrBeast, now runs its deposits, identity checks and creator payouts on Whop, the $5.1 billion creator commerce company said in a December 9 …
+- [neu] 10.12. 03:07 · **YouTube Rolls Out Dynamic Thumbnails, Letting the Algorithm Pick Which Cover Each Viewer Sees** – https://www.netinfluencer.com/youtube-rolls-out-dynamic-thumbnails/
+  YouTube has started rolling out dynamic thumbnails, a feature that lets creators upload two or three thumbnails for one video and has YouTube decide which viewer sees which one, CEO Neal Mohan said in a post on X on December 9. “Dynamic thumbnails are …
+- [neu] 09.12. 15:00 · **AI Ad Startup Bigged Raises $1M to Predict Meta Ad Performance Before Launch** – https://www.netinfluencer.com/ai-ad-startup-bigged-raises-1m-usd-to-predict-meta-ad-performance-before-launch/
+  Bigged, a San Francisco startup that builds and scores video ads for ecommerce brands advertising on Meta, has raised a $1 million pre-seed round led by super{set}. The funding will expand a model the company says predicts how an ad will perform before it …
+- [neu] 09.12. 13:24 · **Topgolf And MELT Pair Empty College Stadiums With School-Tied Creators To Bring Students Into Golf** – https://www.netinfluencer.com/topgolf-and-melt-pair-empty-college-stadiums-with-school-tied-creators-to-bring-students-into-golf/
+  For four days in October, while the University of Georgia’s football team sat out its bye week, Topgolf installed 22 hitting bays in the west end zone of Sanford Stadium and let fans tee off on Dooley Field. The event launched the Topgolf Stadium Series, …
+- [neu] 09.12. 13:23 · **How ‘My Ugly Apartment’ Turns One Room Makeover Into a Month of Content and Years of Sponsor Mentions** – https://www.netinfluencer.com/how-my-ugly-apartment-turns-one-room-makeover-into-a-month-of-content-and-years-of-sponsor-mentions/
+  Sandy Saintilus named her brand after an apartment she didn’t want anyone to see. The Atlanta rental she shared with a friend from school was so bare that she avoided having people over until the two of them spent a year saving and spending about $5,000 to …
+- [neu] 09.12. 13:22 · **Click Analytic Rebuilds Social Listening Around Creators Who Post About Brands Without Tagging Them** – https://www.netinfluencer.com/click-analytic-rebuilds-social-listening-around-creators-who-post-about-brands-without-tagging-them/
+  Skyn ICELAND wanted creator partners who genuinely liked its products, so Paul Boulet‘s team built a small tool to pull every post it could find about the skincare brand. It found posts from celebrities Kristen Bell and Sydney Sweeney, and from a larger …
+- [neu] 09.12. 13:20 · **StrideHQ Wants AI Agents to Run the Back Office Behind Creator Payments** – https://www.netinfluencer.com/stridehq-wants-ai-agents-to-run-the-back-office-behind-creator-payments/
+  StrideHQ manages creator payments end to end, from onboarding and verification through payment processing, global payouts and reconciliation. AI agents handle much of that work, but the London startup leaves one step to people. A finance lead reviews the …
+- [neu] 09.12. 13:18 · **Foundwell Legal’s Casey Glasser Says ‘Standard’ Influencer Contract Terms Are Each Side’s Opening Position** – https://www.netinfluencer.com/foundwell-legal-casey-glasser-says-standard-influencer-contract-terms-are-each-sides-opening-position/
+  When a brand cancels a creator deal early, what it owes depends on whose contract is on the table. Some brands pay only for work completed to their satisfaction, while others pay a pro rata termination fee if the creator is not at fault. Some will accept, …
+- [neu] 09.12. 13:15 · **The 10 Fastest-Growing U.S. Instagram Accounts of November 2026** – https://www.netinfluencer.com/the-10-fastest-growing-us-instagram-accounts-of-november-2026/
+  Abdul El-Sayed added 4.6 million Instagram followers in November 2026, the month he won Michigan’s U.S. Senate race, more than any other U.S. account. Fellow Democrat James Talarico, the “Grand Theft Auto VI” launch, a “Hunger Games” prequel and a Netflix …
+- [neu] 09.12. 13:12 · **Netflix Buys Film Rights to ‘Call Her Daddy’ Co-Creator’s Memoir in Seven-Figure Deal** – https://www.netinfluencer.com/netflix-buys-film-rights-to-call-her-daddy-co-creator-memoir-in-seven-figure-deal/
+  Netflix has acquired the feature film rights to “Daddy Issues,” the bestselling memoir by “Call Her Daddy” co-creator Sofia Franklyn, in a deal worth seven figures, according to Deadline. The book will be the first project at the new film label run by former …
 
 ### 9to5Mac
 
-- [neu] 09.12. 02:11 · **Apple confirms ongoing outage affecting Apple TV, Apple Music, App Store, more [U]** – https://9to5mac.com/2026/12/08/apple-confirms-ongoing-outage-affecting-apple-tv-apple-music-app-store-more/
-  Update, 11:40 p.m. ET: Apple says all outages have now been resolved, except for the one affecting the App Store. Apple’s System Status page confirms an ongoing outage affecting some of its services, although the company notes that not all users are …
-- [neu] 08.12. 19:37 · **Apple Music: New features I’ve been enjoying lately** – https://9to5mac.com/2026/12/08/apple-music-new-features-ive-been-enjoying-lately/
+- [neu] 09.12. 17:30 · **YouTube adds support for 3D video recorded by iPhone, Apple Vision Pro, more** – https://9to5google.com/2026/12/09/youtube-3d-video-iphone-apple-vision-pro/
+  Google has updated its video support on YouTube, now offering support for 3D videos shot by iPhone and Apple Vision Pro. more…
+- [neu] 09.12. 15:47 · **Spotify Audiobooks+ now gives unlimited listening time for 10,000 titles** – https://9to5mac.com/2026/12/09/spotify-audiobooks-now-gives-unlimited-listening-time-for-10000-titles/
+  Spotify audiobooks fans in the US, UK, Canada, Australia, and New Zealand can now get unlimited listening time for a selection of 10,000 titles … more…
+- [neu] 09.12. 15:26 · **Apple TV unveils new crime thriller series from creator of Hijack, Lupin** – https://9to5mac.com/2026/12/09/apple-tv-unveils-new-crime-thriller-series-from-creator-of-hijack-lupin/
+  Apple TV has a new Hugh Laurie-starring crime series coming to kick off 2027: The Wanted Man. Here’s the new trailer that reveals what to expect. more…
+- [neu] 09.12. 14:03 · **Apple says EU stretched antitrust law ‘beyond breaking point’ in $2B Spotify case** – https://9to5mac.com/2026/12/09/apple-says-eu-stretched-antitrust-law-beyond-breaking-point-in-2b-spotify-case/
+  Apple was fined $2 billion back in 2024 for what the EU described as “abusive” App Store rules after Spotify filed an antitrust complaint. In its appeal against the award, Apple has today told the court that the ruling “stretched the law beyond breaking …
+- [48h] 09.12. 02:11 · **Apple confirms ongoing outage affecting Apple TV, Apple Music, App Store, more [U: Fixed]** – https://9to5mac.com/2026/12/08/apple-confirms-ongoing-outage-affecting-apple-tv-apple-music-app-store-more/
+  Update December 9, 9:04 a.m. ET: Apple says all outages have now been resolved. The original story follows below. Apple’s System Status page confirms an ongoing outage affecting some of its services, although the company notes that not all users are …
+- [48h] 08.12. 19:37 · **Apple Music: New features I’ve been enjoying lately** – https://9to5mac.com/2026/12/08/apple-music-new-features-ive-been-enjoying-lately/
   Apple Music is my go-to music streaming service, and it just keeps getting better. Here are a few Apple Music features I’ve been loving lately. 9to5Mac is supported by Sony : The Sony WH-1000XM6 feature ANC, adaptive transparency, a foldable design and up to …
-- [neu] 08.12. 19:29 · **LumaFusion maker’s AfterParty turns finished videos into YouTube, TikTok, and Instagram versions** – https://9to5mac.com/2026/12/08/lumafusion-makers-afterparty-turns-finished-videos-into-youtube-tiktok-instagram-versions/
+- [48h] 08.12. 19:29 · **LumaFusion maker’s AfterParty turns finished videos into YouTube, TikTok, and Instagram versions** – https://9to5mac.com/2026/12/08/lumafusion-makers-afterparty-turns-finished-videos-into-youtube-tiktok-instagram-versions/
   It’s an all-too-familiar scenario. You finally wrap a grueling edit, only to realize the work is far from over. There’s still a vertical cut for TikTok, a 60-second version for Reels, a thumbnail, captions, and a YouTube description with chapters to make. …
-- [neu] 08.12. 17:51 · **Muse Ember 1.1 improves coding and AI agents, free through December 15** – https://9to5mac.com/2026/12/08/muse-ember-1-1-improves-coding-and-ai-agents-free-through-december-15/
+- [48h] 08.12. 17:51 · **Muse Ember 1.1 improves coding and AI agents, free through December 15** – https://9to5mac.com/2026/12/08/muse-ember-1-1-improves-coding-and-ai-agents-free-through-december-15/
   Meta has released Muse Ember 1.1, promising better coding and AI agent performance at a lower cost. more…
-- [neu] 08.12. 13:33 · **WhatsApp adds scam alerts, Instagram teen sextortion warnings** – https://9to5mac.com/2026/12/08/whatsapp-adds-scam-alerts-instagram-teen-sextortion-warnings/
+- [48h] 08.12. 13:33 · **WhatsApp adds scam alerts, Instagram teen sextortion warnings** – https://9to5mac.com/2026/12/08/whatsapp-adds-scam-alerts-instagram-teen-sextortion-warnings/
   Two Meta apps are aiming to better protect users against scams and blackmail attempts. WhatsApp is adding scam alerts, while Instagram will notify parents when their teens are interacting with accounts associated with sextortion. Both features are being …
-- [48h] 08.12. 03:16 · **WhatsApp testing new analytics tools for channel admins** – https://9to5mac.com/2026/12/07/whatsapp-testing-new-analytics-tools-for-channel-admins/
-  WhatsApp is working on expanding its channel analytics tools to give admins more detailed insights into how individual posts are performing. Here are the details. more…
-- [48h] 07.12. 22:25 · **CarPlay’s growing AI app lineup now includes Muse** – https://9to5mac.com/2026/12/07/carplays-growing-ai-app-lineup-now-includes-muse/
-  In addition to launching in the EU today, Meta’s Muse AI assistant now works with Apple CarPlay. This brings another option for voice conversations to your car’s built-in display. more…
-- [48h] 07.12. 17:14 · **Meta just expanded its Muse AI agent** – https://9to5mac.com/2026/12/07/metas-muse-ai-agent-expands-to-the-eu-following-us-charm-hardware-release/
-  Meta is bringing its Muse personal AI agent to the European Union today. The expansion follows Muse’s U.S. debut in September , when Meta launched the service to handle tasks on your behalf. more…
 
 ### PPC Land
 
-- [neu] 09.12. 08:55 · **Google edited its ad targeting rulebook six times in under a year** – https://ppc.land/google-edited-its-ad-targeting-rulebook-six-times-in-under-a-year/
+- [neu] 10.12. 07:56 · **Meta loses EU court fight on ad data as Claude climbs Google's 2026 lists** – https://ppc.land/meta-loses-eu-court-fight-on-ad-data-as-claude-climbs-googles-2026-lists/
+  An EU court upheld the ban on Meta's behavioural ad data, Google's Year in Search put Claude on top lists in 16 countries and the CMA opened a WhatsApp probe.
+- [neu] 09.12. 21:18 · **Meta faces UK probe over blocking rival AI agents on WhatsApp** – https://ppc.land/meta-faces-uk-probe-over-blocking-rival-ai-agents-on-whatsapp/
+  Interim measures would make Meta restore the old WhatsApp terms for rival AI agents in the UK while Muse stays built in. Can London repeat what Brussels did?
+- [neu] 09.12. 18:16 · **Czechs asked Google how to do keyword analysis in 2026** – https://ppc.land/czechs-asked-google-how-to-do-keyword-analysis-in-2026/
+  Olympic ice hockey led the main list and old-age pensions came second, while website traffic and Instagram followers joined the how-to questions. What else?
+- [neu] 09.12. 16:51 · **Chile's team stayed home, but the World Cup still led its Google searches** – https://ppc.land/chiles-team-stayed-home-but-the-world-cup-still-led-its-google-searches/
+  Claude ranks second and YouTuber Gaspi third, ahead of Erling Haaland. Fuel prices and a data leak fill events and questions. What do 12 lists tell marketers?
+- [neu] 09.12. 16:20 · **Only the World Cup outran Claude in Argentina's 2026 Google searches** – https://ppc.land/only-the-world-cup-outran-claude-in-argentinas-2026-google-searches/
+  Mirtha Legrand placed third and Gemini AI fifth, while YouTuber Gaspi led the deaths list. Ten lists record what Argentines chased. What do they tell marketers?
+- [neu] 09.12. 16:03 · **Spotify's editors say 2026 belonged to niches, not one shared mainstream** – https://ppc.land/spotifys-editors-say-2026-belonged-to-niches-not-one-shared-mainstream/
+  Football podcasts charted globally for the first time, hardcore and house grew, and pirate novels had a moment. What do six Spotify editors expect in 2027?
+- [neu] 09.12. 14:57 · **Meta loses EU court fight over 2023 ban on behavioural advertising data** – https://ppc.land/meta-loses-eu-court-fight-over-2023-ban-on-behavioural-advertising-data/
+  Five judges rejected all of Meta's pleas: neither contract nor legitimate interest can justify ads built on Facebook and Instagram use. Consent is what remains.
+- [neu] 09.12. 14:41 · **YouTube's hype help pages list 99 countries for fans, 39 for creators** – https://ppc.land/youtubes-hype-help-pages-list-99-countries-for-fans-39-for-creators/
+  Argentina, Belarus, Kenya and Vietnam are among the 60 new hype markets now listed, yet the creator rule names none of them. Which text decides who gets ranked?
+- [neu] 09.12. 11:03 · **IAB folds podcast and gaming into a two-day CreatorFronts for 2027** – https://ppc.land/iab-folds-podcast-and-gaming-into-a-two-day-creatorfronts-for-2027/
+  Marketers get a July 13 AI summit in New York and a San Antonio leadership meeting on February 1-3. Six events in all - so which 2026 dates moved or merged?
+- [neu] 09.12. 10:46 · **YouTube gets some Kai Cenat streams a week after Amazon does** – https://ppc.land/youtube-gets-some-kai-cenat-streams-a-week-after-amazon-does/
+  Wondery and Amazon win exclusive ad sales and sponsorships on his content, YouTube included. No price or term was disclosed. What does that change for brands?
+- [neu] 09.12. 10:30 · **Google puts Nano Banana 3 in Search for signed-in adults worldwide** – https://ppc.land/google-puts-nano-banana-3-in-search-for-signed-in-adults-worldwide/
+  Lens, AI Mode and the Search box gain transparent backgrounds and finer edits for anyone 18 or older. What it means for ad creative remains an open question.
+- [48h] 09.12. 08:55 · **Google edited its ad targeting rulebook six times in under a year** – https://ppc.land/google-edited-its-ad-targeting-rulebook-six-times-in-under-a-year/
   Custom segments reached restricted Display ads, alcohol won YouTube personalization and Indian rummy apps lost it. Which audiences still work for sensitive ads?
-- [neu] 08.12. 22:22 · **Adora's new agent reads every ad, drafts the next and waits for a yes** – https://ppc.land/adoras-new-agent-reads-every-ad-drafts-the-next-and-waits-for-a-yes/
-  For enterprise brands on Adora, the beta agent works from Meta, TikTok, Pinterest and Reddit accounts. Its price after the free beta period is not yet public.
-- [neu] 08.12. 22:20 · **Botify will replay AI agents' shopping trips to show where sales stall** – https://ppc.land/botify-will-replay-ai-agents-shopping-trips-to-show-where-sales-stall/
-  Meta's Muse and Grok Bot come first, for enterprise retailers on a waitlist. Which agents follow next depends on whether they identify themselves to the store.
-- [neu] 08.12. 22:11 · **ICO limits what age checks can collect for UK's under-16 social media ban** – https://ppc.land/ico-limits-what-age-checks-can-collect-for-uks-under-16-social-media-ban/
-  Social media firms must not reuse age-check data or keep it longer than needed, with the UK ban set for May 26, 2027. What changes for 16- and 17-year-olds?
-- [neu] 08.12. 22:10 · **Instagram's new sextortion alert goes to the parent, not just the teen** – https://ppc.land/instagrams-new-sextortion-alert-goes-to-the-parent-not-just-the-teen/
-  Supervising parents in the US, UK, Canada and Australia now learn of accounts Meta suspects but has not removed. What triggers an alert, and what stays unsaid?
-- [neu] 08.12. 22:09 · **Invoca lets brands pit AI agents against the 24-hour sales callback** – https://ppc.land/invoca-lets-brands-pit-ai-agents-against-the-24-hour-sales-callback/
-  Leads from Google, Meta, Yelp and Angi forms can now be split between reps and AI agents by US customers. Does the winning path ever reach ad bidding systems?
-- [neu] 08.12. 22:03 · **WhatsApp's opt-in Scam Alert pauses chats from suspicious strangers** – https://ppc.land/whatsapps-opt-in-scam-alert-pauses-chats-from-suspicious-strangers/
-  SEBI's investment-fraud insights shaped the feature WhatsApp launched in India today. Checks run on the phone, for unknown senders. So what reaches WhatsApp?
-- [neu] 08.12. 21:48 · **Still standing: Elton John plays London for Spotify's top fans only** – https://ppc.land/still-standing-elton-john-plays-london-for-spotifys-top-fans-only/
-  Six songs past a billion streams and 55 million monthly listeners earn an invite-only London night on December 17. Who gets in, and when does the film air?
-- [48h] 07.12. 22:30 · **Sam Thompson and Pete Wicks join the Christmas Number 1 race for charity** – https://ppc.land/sam-thompson-and-pete-wicks-join-the-christmas-number-1-race-for-charity/
-  Chrismassy, with TikTok creator Florrie Bark, is out December 18, the day counting opens. All profits go to a cancer charity. Can it get past Wham! in a week?
-- [48h] 07.12. 22:25 · **Spotify let 600 Brazilian fans walk inside their favorite podcasts** – https://ppc.land/spotify-let-600-brazilian-fans-walk-inside-their-favorite-podcasts/
-  Five Brazilian shows put out event-inspired episodes today and four more are due, as Spotify readies its first global superfan weekend for São Paulo in January.
-- [48h] 07.12. 22:20 · **YouTube opens its deepfake face scan to anyone signed in, channel or not** – https://ppc.land/youtube-opens-its-deepfake-face-scan-to-anyone-signed-in-channel-or-not/
-  Enrolment, match alerts and removal requests move into the iPhone and Android app, yet YouTube's help page still describes a desktop tool for channel owners.
-- [48h] 07.12. 22:17 · **Google's Pomelli turns a few shop photos into a free promo video** – https://ppc.land/googles-pomelli-turns-a-few-shop-photos-into-a-free-promo-video/
-  Phone clips become highlight reels and stills become loops for users 18+ in 202 listed countries, in English. Which model makes them, and how long do they run?
-- [48h] 07.12. 20:41 · **Brands posted 37% more on TikTok and got 48% fewer views per post** – https://ppc.land/brands-posted-37-more-on-tiktok-and-got-48-fewer-views-per-post/
-  Instagram carousels drew 240% more interactions than single photos in Metricool's 317M-post study. Small accounts gained ground in 2026. What about big ones?
-- [48h] 07.12. 20:15 · **Netflix courts parents with Elmo, Mark Rober and toys from four makers** – https://ppc.land/netflix-courts-parents-with-elmo-mark-rober-and-toys-from-four-makers/
-  More than 300 press, influencers and celebrities joined families at the Tudum Theater on December 5. Next on the family slate: SCHOOLED! arrives on January 1.
-- [48h] 07.12. 20:13 · **Ariana Grande wins TikTok's 2026 song of the year as decade-old hits return** – https://ppc.land/ariana-grande-wins-tiktoks-2026-song-of-the-year-as-decade-old-hits-return/
-  CORTIS is the top global artist and an Artemis II plane-window clip the most-liked US video. With no view counts published, what do TikTok's rankings rest on?
-- [48h] 07.12. 20:09 · **Meta's Muse reaches the EU with no named partners, after 15 in the UK** – https://ppc.land/metas-muse-reaches-the-eu-with-no-named-partners-after-15-in-the-uk/
-  EU adults 18 and over get the agent free on WhatsApp, iOS, Android and muse.ai. Which local retailers signed up, and when does the AI training switch arrive?
-- [48h] 07.12. 20:08 · **Meta's Australian under-16 account removals double to 1.5 million** – https://ppc.land/metas-australian-under-16-account-removals-double-to-1-5-million/
-  Instagram made up 1,059,000 of 1,536,000 removals, up from 462,000 in June. Meta gives no error rate or Threads count while eSafety's five probes stay open.
-- [48h] 07.12. 20:00 · **Google hands local businesses the off switch for their booking partners** – https://ppc.land/google-hands-local-businesses-the-off-switch-for-their-booking-partners/
-  Facebook Messenger joins WhatsApp and text as a Business Profile chat option, and restaurant order links gain logos. What do Google's help pages still omit?
 
 ### Android Authority
 
-- [neu] 09.12. 09:01 · **Google’s Year in Search 2026 highlights World Cup fever, GTA VI, and hockey romance** – https://www.androidauthority.com/google-year-in-search-2026-3742812/
+- [neu] 10.12. 06:54 · **Spotify could make moving music to another speaker easier with Android’s Live Updates** – https://www.androidauthority.com/spotify-live-updates-device-suggestions-3744901/
+  Remember that cross-device feature Google teased at CES 2023?
+  → komplett gespeichert: `seiten/artikel/2026-12-10_androidauthority_f7fd8f42df.md`
+- [neu] 10.12. 06:21 · **Spotify could finally let you save songs directly to your preferred playlist** – https://www.androidauthority.com/spotify-default-save-playlist-3744904/
+  Save preferences will be exclusive to mobile devices.
+  → komplett gespeichert: `seiten/artikel/2026-12-10_androidauthority_81c2812e4b.md`
+- [neu] 09.12. 22:57 · **WhatsApp is working on letting users schedule status updates up to 27 days in advance** – https://www.androidauthority.com/whatsapp-status-scheduling-3744816/
+  No paywall in sight, for now.
+  → komplett gespeichert: `seiten/artikel/2026-12-10_androidauthority_aa84772dfd.md`
+- [neu] 09.12. 19:52 · **Here’s how Spotify music video downloads are going to work** – https://www.androidauthority.com/spotify-music-video-downloads-3744723/
+  Spotify’s Android app is getting closer to finishing work on this offline-friendly feature.
+  → komplett gespeichert: `seiten/artikel/2026-12-10_androidauthority_13c4a389ff.md`
+- [neu] 09.12. 19:20 · **Spotify is working on playlist stats that track listening hours, unique listeners, and saves** – https://www.androidauthority.com/spotify-playlist-stats-feature-3744719/
+  Both public and shared playlists appear to qualify.
+  → komplett gespeichert: `seiten/artikel/2026-12-10_androidauthority_95ff34a956.md`
+- [neu] 09.12. 17:05 · **Spotify’s latest bug is locking users out of their listening stats, settings, and more** – https://www.androidauthority.com/spotify-android-profile-menu-crash-3744685/
+  Thankfully, playback works just fine.
+  → komplett gespeichert: `seiten/artikel/2026-12-10_androidauthority_63505c0bfd.md`
+- [neu] 09.12. 13:05 · **YouTube expands 3D video support with native iPhone and Apple Vision Pro spatial uploads** – https://www.androidauthority.com/youtube-iphone-apple-vision-pro-spatial-video-support-3744535/
+  Apple users have been asking for this since 2024.
+  → komplett gespeichert: `seiten/artikel/2026-12-10_androidauthority_ac71c00621.md`
+- [neu] 09.12. 10:15 · **Spotify Audiobooks Plus gets over 10,000 titles that skip the 15-hour monthly listening cap** – https://www.androidauthority.com/spotify-audiobooks-unlimited-listening-catalog-3744413/
+  You can finally listen to The Lord of the Rings without constantly buying extra listening hours.
+  → komplett gespeichert: `seiten/artikel/2026-12-10_androidauthority_dd183a98a5.md`
+- [48h] 09.12. 09:01 · **Google’s Year in Search 2026 highlights World Cup fever, GTA VI, and hockey romance** – https://www.androidauthority.com/google-year-in-search-2026-3742812/
   Like a Spotify Wrapped for everything and everyone.
   → komplett gespeichert: `seiten/artikel/2026-12-09_androidauthority_fd9feed5ed.md`
-- [neu] 09.12. 08:10 · **YouTube’s likeness detection is coming to the mobile app, and anyone can use it** – https://www.androidauthority.com/youtube-expands-likeness-detection-mobile-all-users-3744338/
+- [48h] 09.12. 08:10 · **YouTube’s likeness detection is coming to the mobile app, and anyone can use it** – https://www.androidauthority.com/youtube-expands-likeness-detection-mobile-all-users-3744338/
   YouTube is making it easier to find and remove AI deepfakes of your face.
   → komplett gespeichert: `seiten/artikel/2026-12-09_androidauthority_0bf3247e0c.md`
-- [neu] 08.12. 19:26 · **Android Auto’s Google Maps black screen problem has a potential fix** – https://www.androidauthority.com/android-auto-maps-black-screen-fix-3744102/
+- [48h] 08.12. 19:26 · **Android Auto’s Google Maps black screen problem has a potential fix** – https://www.androidauthority.com/android-auto-maps-black-screen-fix-3744102/
   Google Maps showing a black screen on Android Auto? The latest beta update may fix it.
   → komplett gespeichert: `seiten/artikel/2026-12-09_androidauthority_0b4c60118b.md`
-- [neu] 08.12. 13:40 · **WhatsApp is testing an on-device AI tool to clean up your storage, starting with screenshots** – https://www.androidauthority.com/whatsapp-ai-free-up-storage-screenshots-apk-teardown-3743975/
-  The app is also working on a ‘Media shared with you’ page in Settings.
-  → komplett gespeichert: `seiten/artikel/2026-12-09_androidauthority_082149d876.md`
-- [48h] 08.12. 08:04 · **YouTube is already testing another new look for its mobile app** – https://www.androidauthority.com/youtube-mobile-december-redesign-test-3743819/
-  Bringing gradient-textured buttons and more translucent elements.
-  → komplett gespeichert: `seiten/artikel/2026-12-08_androidauthority_28aa9f6a18.md`
-- [48h] 08.12. 05:11 · **Here’s an early look at the YouTube app on Android Auto: Full app, 2160p playback, and PiP** – https://www.androidauthority.com/youtube-android-auto-hands-on-early-look-3743772/
-  YouTube on Android Auto is looking like a surprisingly big deal, but don't get too excited just yet.
-  → komplett gespeichert: `seiten/artikel/2026-12-08_androidauthority_cb5e30f4b1.md`
 
 ### MacRumors
 
-- [neu] 09.12. 00:36 · **ChatGPT Dots Can Now Have Their Own Email Addresses** – https://www.macrumors.com/2026/12/08/chatgpt-dots-email-addresses/
+- [neu] 09.12. 19:20 · **The Most Downloaded iPhone Apps and Games of 2026** – https://www.macrumors.com/2026/12/09/most-downloaded-iphone-apps-2026/
+  Apple today shared a year-end look at the most downloaded iPhone and iPad apps in the United States across 2026, with the lists available in the App Store . AI led the list, with ChatGPT and Google Gemini at the top. TikTok and WhatsApp also made the list. …
+- [neu] 09.12. 13:29 · **Instagram App for Apple TV Expands to Seven More Countries** – https://www.macrumors.com/2026/12/09/instagram-app-for-apple-tv-more-countries/
+  Meta says its Instagram TV app is rolling out in Argentina, Brazil, India, Indonesia, Japan, Mexico, and South Korea, with availability on Apple TV, Google TV, and Amazon Fire TV devices. Instagram describes the app as a way to watch together with friends …
+- [neu] 09.12. 13:01 · **Apple Fights $2 Billion EU Antitrust Fine Over Spotify Complaint** – https://www.macrumors.com/2026/12/09/apple-fights-eu-antitrust-fine-spotify/
+  Apple on Wednesday was at the EU's second-highest court to challenge a €1.8 billion ($2 billion) antitrust fine for thwarting fair competition from music-streaming rivals, more than two years since its appeal was filed. The European Commission fined Apple in …
+- [48h] 09.12. 00:36 · **ChatGPT Dots Can Now Have Their Own Email Addresses** – https://www.macrumors.com/2026/12/08/chatgpt-dots-email-addresses/
   OpenAI today said that its "Dots" AI agents can have their own email addresses, with users able to email them tasks, forward messages, and add Dots to email threads. Dots are OpenAI's answer to Meta's Muse and can proactively complete tasks on their own …
-- [neu] 08.12. 18:08 · **How to Schedule a Message in WhatsApp** – https://www.macrumors.com/how-to/whatsapp-schedule-message/
+- [48h] 08.12. 18:08 · **How to Schedule a Message in WhatsApp** – https://www.macrumors.com/how-to/whatsapp-schedule-message/
   After what seems like a long wait, WhatsApp recently added scheduled messages to its platform, finally fulfilling one of users' most requested features. It lets you compose a message and have it delivered anywhere from 10 minutes to 14 days later, and it …
-- [neu] 08.12. 15:09 · **WhatsApp Rolls Out Scam Alert That Runs Entirely On-Device** – https://www.macrumors.com/2026/12/08/whatsapp-rolls-out-scam-alert-on-device/
-  WhatsApp is rolling out a new security feature that warns users when an unsolicited message they've received is likely to be a scam. When a potential scam message is detected, the new Scam Alert feature pauses the chat and gives the user more information …
-- [48h] 08.12. 01:45 · **Meta Brings Muse AI Agent to CarPlay** – https://www.macrumors.com/2026/12/07/meta-muse-carplay/
-  Meta today added CarPlay integration to its Muse AI app , so Muse users can now talk to the AI agent using their in-car infotainment system. Muse conversations sync from the iPhone to the ‌CarPlay‌ interface, with support for starting a new conversation or …
 

@@ -1,7 +1,7 @@
 # Creator Marketing vs. TV Advertising: Are Creators Undervalued?
 
 Quelle: https://lindseygamble.beehiiv.com/p/creators-are-more-than-an-alternative-to-traditional-media
-Gelesen: 09.12. 09:17 (Berlin), 13519 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
+Gelesen: 10.12. 09:31 (Berlin), 13418 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
 
 ---
 
@@ -151,44 +151,44 @@ Login or Subscribe to participate
 
 Keep Reading
 
-Sep 8, 2026
+Jun 8, 2026
 
 •
 
-4 min read
+6 min read
 
-Chipotle Taps 100 Creators for ‘Behind the Foil’ 🌯 
+Google Gives Creators Profiles in Search 🔍
 
-Chipotle brings 100 creators into 50 restaurants to capture 345 hours of footage for its new national ad campaign.
+Google launches Search Profiles, Meta tests Series, and LinkedIn breaks down reach for creators.
 
 Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/chipotle-taps-100-creators-for-behind-the-foil)
+ (https://lindseygamble.beehiiv.com/p/google-gives-creators-profiles-in-search)
 
-Aug 17, 2026
+May 19, 2026
+
+•
+
+6 min read
+
+Streaming Is Going TikTok 📲
+
+Netflix, Prime Video, Disney+, Peacock, and more are adopting TikTok-like video feeds in their apps — why and what comes next.
+
+Lindsey Gamble
+ (https://lindseygamble.beehiiv.com/p/streaming-is-going-tiktok)
+
+Oct 1, 2026
 
 •
 
 5 min read
 
-TikTok Creators Are Coming to Disney+ 🎬
+ Best Buy Goes to TikTok Shop 📦
 
-Creators will be able to access Disney IP and potentially have their TikTok videos featured in Disney+’s Verts feed.
-
-Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/tiktok-creators-are-coming-to-disney)
-
-Oct 26, 2026
-
-•
-
-5 min read
-
-SharkNinja's Next Creator Play: Employees & Customers 🤳🏿
-
-Why more brands are tapping into their employees and customers as creators. 
+Best Buy will become the latest major brand to debut on TikTok Shop. 
 
 Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/sharkninja-s-next-creator-play-employees-customers)
+ (https://lindseygamble.beehiiv.com/p/best-buy-goes-to-tiktok-shop)
 View more
  (https://lindseygamble.beehiiv.com/archive)
 Lindsey Gamble's Newsletter
