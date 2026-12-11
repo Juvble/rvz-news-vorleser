@@ -1,7 +1,7 @@
 # Creator Marketing vs. TV Advertising: Are Creators Undervalued?
 
 Quelle: https://lindseygamble.beehiiv.com/p/creators-are-more-than-an-alternative-to-traditional-media
-Gelesen: 10.12. 09:31 (Berlin), 13418 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
+Gelesen: 11.12. 09:15 (Berlin), 13629 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
 
 ---
 
@@ -151,19 +151,6 @@ Login or Subscribe to participate
 
 Keep Reading
 
-Jun 8, 2026
-
-•
-
-6 min read
-
-Google Gives Creators Profiles in Search 🔍
-
-Google launches Search Profiles, Meta tests Series, and LinkedIn breaks down reach for creators.
-
-Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/google-gives-creators-profiles-in-search)
-
 May 19, 2026
 
 •
@@ -177,18 +164,31 @@ Netflix, Prime Video, Disney+, Peacock, and more are adopting TikTok-like video 
 Lindsey Gamble
  (https://lindseygamble.beehiiv.com/p/streaming-is-going-tiktok)
 
-Oct 1, 2026
+Jul 21, 2026
 
 •
 
 5 min read
 
- Best Buy Goes to TikTok Shop 📦
+AI Is an Accelerant for Creativity, Not a Replacement ⚡
 
-Best Buy will become the latest major brand to debut on TikTok Shop. 
+An interview with Adobe’s Meg Donovan on how AI can accelerate creativity, simplify workflows, and help creators focus on what matters most
 
 Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/best-buy-goes-to-tiktok-shop)
+ (https://lindseygamble.beehiiv.com/p/adobe-s-meg-donovan-on-ai-as-an-accelerant-for-creativity)
+
+Nov 16, 2026
+
+•
+
+5 min read
+
+Why Media Giants Are Betting Bigger on Creators and Sports 📺 
+
+Creator content spending is outpacing traditional entertainment. Plus, TikTok takes on Amazon Prime, Facebook offers creator bonuses, and more.  
+
+Lindsey Gamble
+ (https://lindseygamble.beehiiv.com/p/why-media-giants-are-betting-bigger-on-creators-and-sports)
 View more
  (https://lindseygamble.beehiiv.com/archive)
 Lindsey Gamble's Newsletter
