@@ -1,7 +1,7 @@
 # Creator Marketing vs. TV Advertising: Are Creators Undervalued?
 
 Quelle: https://lindseygamble.beehiiv.com/p/creators-are-more-than-an-alternative-to-traditional-media
-Gelesen: 11.12. 09:15 (Berlin), 13629 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
+Gelesen: 12.12. 09:00 (Berlin), 13424 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
 
 ---
 
@@ -151,44 +151,44 @@ Login or Subscribe to participate
 
 Keep Reading
 
-May 19, 2026
-
-•
-
-6 min read
-
-Streaming Is Going TikTok 📲
-
-Netflix, Prime Video, Disney+, Peacock, and more are adopting TikTok-like video feeds in their apps — why and what comes next.
-
-Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/streaming-is-going-tiktok)
-
-Jul 21, 2026
+Oct 1, 2026
 
 •
 
 5 min read
 
-AI Is an Accelerant for Creativity, Not a Replacement ⚡
+ Best Buy Goes to TikTok Shop 📦
 
-An interview with Adobe’s Meg Donovan on how AI can accelerate creativity, simplify workflows, and help creators focus on what matters most
+Best Buy will become the latest major brand to debut on TikTok Shop. 
 
 Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/adobe-s-meg-donovan-on-ai-as-an-accelerant-for-creativity)
+ (https://lindseygamble.beehiiv.com/p/best-buy-goes-to-tiktok-shop)
 
-Nov 16, 2026
+Sep 8, 2026
 
 •
 
-5 min read
+4 min read
 
-Why Media Giants Are Betting Bigger on Creators and Sports 📺 
+Chipotle Taps 100 Creators for ‘Behind the Foil’ 🌯 
 
-Creator content spending is outpacing traditional entertainment. Plus, TikTok takes on Amazon Prime, Facebook offers creator bonuses, and more.  
+Chipotle brings 100 creators into 50 restaurants to capture 345 hours of footage for its new national ad campaign.
 
 Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/why-media-giants-are-betting-bigger-on-creators-and-sports)
+ (https://lindseygamble.beehiiv.com/p/chipotle-taps-100-creators-for-behind-the-foil)
+
+Jun 29, 2026
+
+•
+
+4 min read
+
+My First Cannes Lions: 5 Observations 🇫🇷
+
+Some thoughts from my first time at the Cannes Lions Festival of Creativity
+
+Lindsey Gamble
+ (https://lindseygamble.beehiiv.com/p/my-first-cannes-lions-5-observations)
 View more
  (https://lindseygamble.beehiiv.com/archive)
 Lindsey Gamble's Newsletter
