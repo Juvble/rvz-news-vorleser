@@ -1,7 +1,7 @@
 # Creator Marketing vs. TV Advertising: Are Creators Undervalued?
 
 Quelle: https://lindseygamble.beehiiv.com/p/creators-are-more-than-an-alternative-to-traditional-media
-Gelesen: 12.12. 09:00 (Berlin), 13424 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
+Gelesen: 13.12. 09:23 (Berlin), 13386 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
 
 ---
 
@@ -151,31 +151,18 @@ Login or Subscribe to participate
 
 Keep Reading
 
-Oct 1, 2026
+Oct 12, 2026
 
 •
 
 5 min read
 
- Best Buy Goes to TikTok Shop 📦
+Original Content, Please ✨
 
-Best Buy will become the latest major brand to debut on TikTok Shop. 
-
-Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/best-buy-goes-to-tiktok-shop)
-
-Sep 8, 2026
-
-•
-
-4 min read
-
-Chipotle Taps 100 Creators for ‘Behind the Foil’ 🌯 
-
-Chipotle brings 100 creators into 50 restaurants to capture 345 hours of footage for its new national ad campaign.
+Why every social media platform is prioritizing original content now
 
 Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/chipotle-taps-100-creators-for-behind-the-foil)
+ (https://lindseygamble.beehiiv.com/p/original-content-please)
 
 Jun 29, 2026
 
@@ -189,6 +176,19 @@ Some thoughts from my first time at the Cannes Lions Festival of Creativity
 
 Lindsey Gamble
  (https://lindseygamble.beehiiv.com/p/my-first-cannes-lions-5-observations)
+
+Oct 26, 2026
+
+•
+
+5 min read
+
+SharkNinja's Next Creator Play: Employees & Customers 🤳🏿
+
+Why more brands are tapping into their employees and customers as creators. 
+
+Lindsey Gamble
+ (https://lindseygamble.beehiiv.com/p/sharkninja-s-next-creator-play-employees-customers)
 View more
  (https://lindseygamble.beehiiv.com/archive)
 Lindsey Gamble's Newsletter
