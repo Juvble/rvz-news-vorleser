@@ -1,7 +1,7 @@
 # Creator Marketing vs. TV Advertising: Are Creators Undervalued?
 
 Quelle: https://lindseygamble.beehiiv.com/p/creators-are-more-than-an-alternative-to-traditional-media
-Gelesen: 13.12. 09:23 (Berlin), 13386 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
+Gelesen: 14.12. 09:54 (Berlin), 13471 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
 
 ---
 
@@ -151,44 +151,44 @@ Login or Subscribe to participate
 
 Keep Reading
 
-Oct 12, 2026
+May 19, 2026
 
 •
 
-5 min read
+6 min read
 
-Original Content, Please ✨
+Streaming Is Going TikTok 📲
 
-Why every social media platform is prioritizing original content now
+Netflix, Prime Video, Disney+, Peacock, and more are adopting TikTok-like video feeds in their apps — why and what comes next.
 
 Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/original-content-please)
+ (https://lindseygamble.beehiiv.com/p/streaming-is-going-tiktok)
 
-Jun 29, 2026
+Nov 3, 2026
 
 •
 
 4 min read
 
-My First Cannes Lions: 5 Observations 🇫🇷
+Can Instagram Make Long-Form Video Work This Time? 🎬
 
-Some thoughts from my first time at the Cannes Lions Festival of Creativity
+Instagram makes another attempt at long-form video with Features. 
 
 Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/my-first-cannes-lions-5-observations)
+ (https://lindseygamble.beehiiv.com/p/can-instagram-make-long-form-video-work-this-time)
 
-Oct 26, 2026
+Aug 17, 2026
 
 •
 
 5 min read
 
-SharkNinja's Next Creator Play: Employees & Customers 🤳🏿
+TikTok Creators Are Coming to Disney+ 🎬
 
-Why more brands are tapping into their employees and customers as creators. 
+Creators will be able to access Disney IP and potentially have their TikTok videos featured in Disney+’s Verts feed.
 
 Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/sharkninja-s-next-creator-play-employees-customers)
+ (https://lindseygamble.beehiiv.com/p/tiktok-creators-are-coming-to-disney)
 View more
  (https://lindseygamble.beehiiv.com/archive)
 Lindsey Gamble's Newsletter
