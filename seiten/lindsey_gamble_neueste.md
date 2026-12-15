@@ -1,7 +1,7 @@
 # Creator Marketing vs. TV Advertising: Are Creators Undervalued?
 
 Quelle: https://lindseygamble.beehiiv.com/p/creators-are-more-than-an-alternative-to-traditional-media
-Gelesen: 14.12. 09:54 (Berlin), 13471 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
+Gelesen: 15.12. 09:22 (Berlin), 13533 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
 
 ---
 
@@ -164,31 +164,31 @@ Netflix, Prime Video, Disney+, Peacock, and more are adopting TikTok-like video 
 Lindsey Gamble
  (https://lindseygamble.beehiiv.com/p/streaming-is-going-tiktok)
 
-Nov 3, 2026
+Jun 1, 2026
 
 •
 
 4 min read
 
-Can Instagram Make Long-Form Video Work This Time? 🎬
+Why Cannes Is Becoming a Must-Attend for the Creator Economy🦁
 
-Instagram makes another attempt at long-form video with Features. 
+From face time with brands to networking and learning, a breakdown of what creators can expect from the LIONS Creators program this year.
 
 Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/can-instagram-make-long-form-video-work-this-time)
+ (https://lindseygamble.beehiiv.com/p/why-cannes-is-becoming-a-must-attend-for-the-creator-economy)
 
-Aug 17, 2026
+Jun 16, 2026
 
 •
 
-5 min read
+6 min read
 
-TikTok Creators Are Coming to Disney+ 🎬
+LinkedIn Finally Has a Creator Marketplace 💼
 
-Creators will be able to access Disney IP and potentially have their TikTok videos featured in Disney+’s Verts feed.
+Why the LinkedIn Creator Marketplace will accelerate B2B creator marketing. 
 
 Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/tiktok-creators-are-coming-to-disney)
+ (https://lindseygamble.beehiiv.com/p/linkedin-finally-has-a-creator-marketplace)
 View more
  (https://lindseygamble.beehiiv.com/archive)
 Lindsey Gamble's Newsletter
