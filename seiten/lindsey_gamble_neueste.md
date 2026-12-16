@@ -1,7 +1,7 @@
 # Creator Marketing vs. TV Advertising: Are Creators Undervalued?
 
 Quelle: https://lindseygamble.beehiiv.com/p/creators-are-more-than-an-alternative-to-traditional-media
-Gelesen: 15.12. 09:22 (Berlin), 13533 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
+Gelesen: 16.12. 08:23 (Berlin), 13600 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
 
 ---
 
@@ -151,18 +151,18 @@ Login or Subscribe to participate
 
 Keep Reading
 
-May 19, 2026
+Aug 3, 2026
 
 •
 
-6 min read
+4 min read
 
-Streaming Is Going TikTok 📲
+Could a College Degree Help You Become a Influencer? 🎓
 
-Netflix, Prime Video, Disney+, Peacock, and more are adopting TikTok-like video feeds in their apps — why and what comes next.
+ASU is the latest higher education institution to embrace the creator economy with the launch of a new Content Creation major.
 
 Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/streaming-is-going-tiktok)
+ (https://lindseygamble.beehiiv.com/p/could-a-college-degree-help-you-become-a-influencer)
 
 Jun 1, 2026
 
@@ -177,18 +177,18 @@ From face time with brands to networking and learning, a breakdown of what creat
 Lindsey Gamble
  (https://lindseygamble.beehiiv.com/p/why-cannes-is-becoming-a-must-attend-for-the-creator-economy)
 
-Jun 16, 2026
+Jun 8, 2026
 
 •
 
 6 min read
 
-LinkedIn Finally Has a Creator Marketplace 💼
+Google Gives Creators Profiles in Search 🔍
 
-Why the LinkedIn Creator Marketplace will accelerate B2B creator marketing. 
+Google launches Search Profiles, Meta tests Series, and LinkedIn breaks down reach for creators.
 
 Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/linkedin-finally-has-a-creator-marketplace)
+ (https://lindseygamble.beehiiv.com/p/google-gives-creators-profiles-in-search)
 View more
  (https://lindseygamble.beehiiv.com/archive)
 Lindsey Gamble's Newsletter

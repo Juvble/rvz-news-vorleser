@@ -1,7 +1,7 @@
 # UK Social Media Ban for Under-16s: Start Date and Apps
 
 Quelle: https://geekout.mattnavarra.com/p/uk-social-media-ban-under-16s-start-date-apps
-Gelesen: 15.12. 09:22 (Berlin), 48633 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
+Gelesen: 16.12. 08:23 (Berlin), 48633 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
 
 ---
 
