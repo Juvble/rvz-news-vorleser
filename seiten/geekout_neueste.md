@@ -1,7 +1,7 @@
 # UK Social Media Ban for Under-16s: Start Date and Apps
 
 Quelle: https://geekout.mattnavarra.com/p/uk-social-media-ban-under-16s-start-date-apps
-Gelesen: 16.12. 08:23 (Berlin), 48633 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
+Gelesen: 17.12. 08:22 (Berlin), 48641 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
 
 ---
 
@@ -869,7 +869,7 @@ Join 30,000+ social media pros.
 
 Free, every Friday. Unsubscribe any time. See how we use your information in our privacy policy (https://www.mattnavarra.com/privacy).
 
-© 2026 Matt Navarra Media Ltd  ·  Privacy (https://www.mattnavarra.com/privacy)  ·  Cookies on Geekout (https://www.mattnavarra.com/privacy#cookies)
+© 2026 Matt Navarra Media Ltd  ·  Privacy (https://www.mattnavarra.com/privacy)  ·  Geekout cookie information (https://www.mattnavarra.com/privacy#cookies)
 
 0
 Home

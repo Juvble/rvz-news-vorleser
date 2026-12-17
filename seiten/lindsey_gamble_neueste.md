@@ -1,7 +1,7 @@
 # Creator Marketing vs. TV Advertising: Are Creators Undervalued?
 
 Quelle: https://lindseygamble.beehiiv.com/p/creators-are-more-than-an-alternative-to-traditional-media
-Gelesen: 16.12. 08:23 (Berlin), 13600 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
+Gelesen: 17.12. 08:22 (Berlin), 13607 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
 
 ---
 
@@ -151,32 +151,6 @@ Login or Subscribe to participate
 
 Keep Reading
 
-Aug 3, 2026
-
-•
-
-4 min read
-
-Could a College Degree Help You Become a Influencer? 🎓
-
-ASU is the latest higher education institution to embrace the creator economy with the launch of a new Content Creation major.
-
-Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/could-a-college-degree-help-you-become-a-influencer)
-
-Jun 1, 2026
-
-•
-
-4 min read
-
-Why Cannes Is Becoming a Must-Attend for the Creator Economy🦁
-
-From face time with brands to networking and learning, a breakdown of what creators can expect from the LIONS Creators program this year.
-
-Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/why-cannes-is-becoming-a-must-attend-for-the-creator-economy)
-
 Jun 8, 2026
 
 •
@@ -189,6 +163,32 @@ Google launches Search Profiles, Meta tests Series, and LinkedIn breaks down rea
 
 Lindsey Gamble
  (https://lindseygamble.beehiiv.com/p/google-gives-creators-profiles-in-search)
+
+Nov 16, 2026
+
+•
+
+5 min read
+
+Why Media Giants Are Betting Bigger on Creators and Sports 📺 
+
+Creator content spending is outpacing traditional entertainment. Plus, TikTok takes on Amazon Prime, Facebook offers creator bonuses, and more.  
+
+Lindsey Gamble
+ (https://lindseygamble.beehiiv.com/p/why-media-giants-are-betting-bigger-on-creators-and-sports)
+
+Aug 3, 2026
+
+•
+
+4 min read
+
+Could a College Degree Help You Become a Influencer? 🎓
+
+ASU is the latest higher education institution to embrace the creator economy with the launch of a new Content Creation major.
+
+Lindsey Gamble
+ (https://lindseygamble.beehiiv.com/p/could-a-college-degree-help-you-become-a-influencer)
 View more
  (https://lindseygamble.beehiiv.com/archive)
 Lindsey Gamble's Newsletter
