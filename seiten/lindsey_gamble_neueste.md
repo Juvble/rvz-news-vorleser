@@ -1,7 +1,7 @@
 # Creator Marketing vs. TV Advertising: Are Creators Undervalued?
 
 Quelle: https://lindseygamble.beehiiv.com/p/creators-are-more-than-an-alternative-to-traditional-media
-Gelesen: 17.12. 08:22 (Berlin), 13607 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
+Gelesen: 18.12. 08:26 (Berlin), 13496 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
 
 ---
 
@@ -151,44 +151,44 @@ Login or Subscribe to participate
 
 Keep Reading
 
-Jun 8, 2026
+Nov 24, 2026
 
 •
 
 6 min read
 
-Google Gives Creators Profiles in Search 🔍
+Where $116B in Creator Marketing Spend Is Going 💰
 
-Google launches Search Profiles, Meta tests Series, and LinkedIn breaks down reach for creators.
-
-Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/google-gives-creators-profiles-in-search)
-
-Nov 16, 2026
-
-•
-
-5 min read
-
-Why Media Giants Are Betting Bigger on Creators and Sports 📺 
-
-Creator content spending is outpacing traditional entertainment. Plus, TikTok takes on Amazon Prime, Facebook offers creator bonuses, and more.  
+Why paid media and content production are fueling creator economy growth.
 
 Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/why-media-giants-are-betting-bigger-on-creators-and-sports)
+ (https://lindseygamble.beehiiv.com/p/where-116b-in-creator-marketing-spend-is-going)
 
-Aug 3, 2026
+Sep 8, 2026
 
 •
 
 4 min read
 
-Could a College Degree Help You Become a Influencer? 🎓
+Chipotle Taps 100 Creators for ‘Behind the Foil’ 🌯 
 
-ASU is the latest higher education institution to embrace the creator economy with the launch of a new Content Creation major.
+Chipotle brings 100 creators into 50 restaurants to capture 345 hours of footage for its new national ad campaign.
 
 Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/could-a-college-degree-help-you-become-a-influencer)
+ (https://lindseygamble.beehiiv.com/p/chipotle-taps-100-creators-for-behind-the-foil)
+
+Oct 26, 2026
+
+•
+
+5 min read
+
+SharkNinja's Next Creator Play: Employees & Customers 🤳🏿
+
+Why more brands are tapping into their employees and customers as creators. 
+
+Lindsey Gamble
+ (https://lindseygamble.beehiiv.com/p/sharkninja-s-next-creator-play-employees-customers)
 View more
  (https://lindseygamble.beehiiv.com/archive)
 Lindsey Gamble's Newsletter
