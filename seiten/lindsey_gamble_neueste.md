@@ -1,7 +1,7 @@
 # Creator Marketing vs. TV Advertising: Are Creators Undervalued?
 
 Quelle: https://lindseygamble.beehiiv.com/p/creators-are-more-than-an-alternative-to-traditional-media
-Gelesen: 18.12. 08:26 (Berlin), 13496 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
+Gelesen: 19.12. 08:12 (Berlin), 13608 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
 
 ---
 
@@ -151,44 +151,44 @@ Login or Subscribe to participate
 
 Keep Reading
 
-Nov 24, 2026
-
-•
-
-6 min read
-
-Where $116B in Creator Marketing Spend Is Going 💰
-
-Why paid media and content production are fueling creator economy growth.
-
-Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/where-116b-in-creator-marketing-spend-is-going)
-
-Sep 8, 2026
+Jun 29, 2026
 
 •
 
 4 min read
 
-Chipotle Taps 100 Creators for ‘Behind the Foil’ 🌯 
+My First Cannes Lions: 5 Observations 🇫🇷
 
-Chipotle brings 100 creators into 50 restaurants to capture 345 hours of footage for its new national ad campaign.
+Some thoughts from my first time at the Cannes Lions Festival of Creativity
 
 Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/chipotle-taps-100-creators-for-behind-the-foil)
+ (https://lindseygamble.beehiiv.com/p/my-first-cannes-lions-5-observations)
 
-Oct 26, 2026
+Nov 16, 2026
 
 •
 
 5 min read
 
-SharkNinja's Next Creator Play: Employees & Customers 🤳🏿
+Why Media Giants Are Betting Bigger on Creators and Sports 📺 
 
-Why more brands are tapping into their employees and customers as creators. 
+Creator content spending is outpacing traditional entertainment. Plus, TikTok takes on Amazon Prime, Facebook offers creator bonuses, and more.  
 
 Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/sharkninja-s-next-creator-play-employees-customers)
+ (https://lindseygamble.beehiiv.com/p/why-media-giants-are-betting-bigger-on-creators-and-sports)
+
+Jun 1, 2026
+
+•
+
+4 min read
+
+Why Cannes Is Becoming a Must-Attend for the Creator Economy🦁
+
+From face time with brands to networking and learning, a breakdown of what creators can expect from the LIONS Creators program this year.
+
+Lindsey Gamble
+ (https://lindseygamble.beehiiv.com/p/why-cannes-is-becoming-a-must-attend-for-the-creator-economy)
 View more
  (https://lindseygamble.beehiiv.com/archive)
 Lindsey Gamble's Newsletter

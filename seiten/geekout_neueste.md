@@ -1,7 +1,7 @@
-# UK Social Media Ban for Under-16s: Start Date and Apps
+# TikTok's €1.9bn EU Fine for Addictive Design, Explained
 
-Quelle: https://geekout.mattnavarra.com/p/uk-social-media-ban-under-16s-start-date-apps
-Gelesen: 18.12. 08:26 (Berlin), 48641 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
+Quelle: https://geekout.mattnavarra.com/p/tiktok-eu-fine-addictive-design
+Gelesen: 19.12. 08:12 (Berlin), 45245 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
 
 ---
 
@@ -33,14 +33,14 @@ Home
 (https://geekout.mattnavarra.com/)
 Posts
 (https://geekout.mattnavarra.com/archives)
-The UK sets a date to kick under-16s off social media
-The UK sets a date to kick under-16s off social media
+The EU just fined TikTok €1.9bn for being too addictive
+The EU just fined TikTok €1.9bn for being too addictive
 
-Plus: Australia hands TikTok the first fine under its teen ban
+Plus: Instagram to cap teen scrolling, and Geekout's 2026 in numbers
 
 Matt Navarra (https://geekout.mattnavarra.com/authors/matt-navarra)
 
-Dec 11, 2026
+Dec 18, 2026
 
 SPONSOR GEEKOUT
 
@@ -51,483 +51,455 @@ Read by social teams at Netflix, TikTok, Meta and McDonald's.
 Sponsor Geekout → (https://geekout.mattnavarra.com/advertise)
 Hello, geeks!
 
-So, it’s really happening, kidz. 
+Where TF did all the time go!? We have reached the end of 2026 already!
 
-The UK government has announced it’s banning under-16s from social media from 26 May 2027.
+Welcome to the final Geekout of the year, so before I slam the MacBook shut, switch on the out-of-office and go into full digital hibernation, here’s a quick look back.
 
-My bet? Most apps will redesign the login screen and keep the endless scroll.
+We’ve covered some wild moments in social over the past 12 months….
 
-The get-out clause: change how your app works and you can dodge the ban. I’d love to be in the internal TikTok meetings about that. Ofcom-grade age checks, or gut the feed you spent years making more addictive? Guess which gets the budget.
+2026 was the year Grok went rogue (twice)
 
-Snapchat has the most to lose. UK 13 and 14 year olds spent 97 minutes a day on it in 2025 (YouTube: 31). If they drift to WhatsApp, they may not come back.
+TikTok’s US deal finally got done
 
-In other news, Zuck and Priscilla are expecting baby number four. Congrats! Under the new rules, the little one can join Instagram in the UK in 2043.
+Zuck took the stand to argue Instagram isn’t addictive
 
-And tonight I’m ringside in Cardiff for the Tyson Fury vs AJ fight, and I can’t wait. I’m taking my 13-year-old son and fiancée Sarah with me.
+Meta tried to put Muse in literally everything
 
-Ten years of trash talk (https://www.tiktok.com/@netflix/video/7714165877075217695), settled down the road from my house. The after-party, less appealing: a 4am finish (thanks for that one, Netflix!), the best part of 80,000 boxing fans heading into the city, the inevitable drunken muppets picking fights outside the kebab shop, then the scrum at Cardiff Central train station. 
+Governments around the world decided a teen social media ban was 2026’s must-have accessory.
 
-Sarah is mostly excited about doing some celeb spotting. 🙄
+And we’re ending it with TikTok’s €1.9bn fine for being too good at keeping you scrolling (more on that below).
 
-BTW… Fancy working for Netflix? They’re hiring a Social Creative Manager (https://jobs.mattnavarra.com/job/netflix-social-creative-manager-brand-creative-studio-emea-fdpd3y), one of 499 live social roles on Geekout Jobs (https://jobs.mattnavarra.com/).
 
-And don’t miss TWO AI tricks I use, at the end of this week’s Geekout. Feel free to copy/paste.
 
--__________
+Here are a few stats from beehiiv’s Geekout Newsletter ‘Rewind’:
 
- P.S… 3 cool things 
+49 Geekout issues: including our first Geekout Interviews pilot (https://geekout.mattnavarra.com/p/instagram-edits-matt-simari-interview) with Instagram Edits boss Matt Simari
 
-📊 The BIGGEST social media study of the year is out. 317M posts, 2027 insights → Reveal 2027 Insights (https://metricool.com/social-media-study/?gk_pos=teaser)
+200,200 words published: the top 10% of every newsletter on beehiiv (roughly two and a half Harry Potter books, but with more Zuck)
+
+1.5m impressions and a 62.3% average open rate (thank you all for reading my newsletter every week!)
+
+142 countries: Geekout is read globally, with most readers based in the US, UK, and Germany.
+
+Your favourite edition: Elon’s doing nothing as the Grok scandal deepens (https://geekout.mattnavarra.com/p/who-will-stop-this-evil-slop) (9 Jan), with the most opens and 2,618 clicks. Moltbook and Elon ‘fixing’ pervy Grok were close behind. Turns out you love an Elon mess.
+
+963 of you grabbed my 8 Claude Skills for Social Media Managers (https://geekout.mattnavarra.com/products/8-claude-skills)
+
+And in 2027, I plan to launch a few new things that I hope you will all like:
+
+🎨 A new Geekout design: easier to skim, and more polished
+
+💼 New features for Geekout Jobs (https://jobs.mattnavarra.com/)
+
+🤖 A Geekout AI chatbot trained on every issue since 2020
+
+👥 A Geekout community on beehiiv
+
+Thank you for letting me in your inbox every Friday.
+
+Right… Let’s get down to business and dive in to your final social media debriefing of the year. 
+
+Enjoy!
+
 -
+__________
 
-🎬 One creator shoot, six ads. Brief for hooks and angles, not one finished video → Get the free brief (https://insense.pro/ebooks-guides/brief-sample-for-modular-ugc?gk_pos=teaser)
+3 cool things…
 
--
+📋 Steal the hooks from 30 winning brand ads. A free cheat sheet with the numbers, pacing and shot order → Get the cheat sheet (https://drive.google.com/file/d/1YVDgfTjiMZOT57qnrxh31sohVucIGjPF/view?usp=sharing&gk_pos=teaser)
 
-💸 I got paid $25K to recommend my favourite newsletters → Thanks to beehiiv’s Paid Recommendations feature. You can do it too: start your newsletter with 30% off for 3 months → Use code FALL30 (https://beehiiv.link/fall30)* [ad]
+
+
+🎨 486 slides on what made social media weird in 2026. Matthew Stasoff’s annual deck of viral trends, screenshots and campaigns → Flick through the deck (https://docs.google.com/presentation/d/1EoXbhG2u64v2FETMuLQQP2yhmo4JVLcyx1SfYdSntgE/edit)
+
+
+
+🤖 60+ AI prompts for social media managers. Copy, paste and get reports, inbox triage and content calendars done in minutes → Grab the free prompt library (https://social.agorapulse.com/ebook-ai-prompts-for-social-media?gk_pos=classified)*
 
 *Sponsored. Your clicks help keep Geekout free.
 
-SPONSORED ▶︎ FREE TEMPLATE
-Paying a creator for one video? Get six ads out of it.
+SPONSORED ▶︎ 30 AD HOOKS
+Snickers got 233M+ impressions from 6 seconds of peanuts. Steal the trick
 
 
-Meta and TikTok want fresh ads every week. Briefing more creators just means more emails to chase, more drafts to review and more invoices.
+Most video ads don’t lose people halfway through. They lose them in the opening.
 
-So squeeze more out of each shoot. Insense’s free Google Docs template (https://insense.pro/ebooks-guides/brief-sample-for-modular-ugc?gk_pos=text) briefs creators for pieces, not one finished video:
+Pollo AI’s free cheat sheet (https://drive.google.com/file/d/1YVDgfTjiMZOT57qnrxh31sohVucIGjPF/view?usp=sharing&gk_pos=text) breaks down 30 openings from real brand ads, from Snickers and Starbucks to Taco Bell and Adobe. Each card shows the ad’s impressions, the hook, the pacing and the shot order. Three to steal first:
 
-🎣 Three hooks. Three openings to test. Keep whatever stops the scroll.
+🍫 Texture first. Snickers opens on extreme close-ups of peanuts and caramel. 233.6M impressions.
 
-🔀 Two angles. The problem-solution take and the unboxing, from one shoot.
+☕ Festive speed. Starbucks cuts fast close-ups of whipped cream and toppings to holiday music. 126.3M.
 
-🎞️ Spare footage. Product close-ups and hands-in-shot clips your editor can recut.
+💬 Fans before food. Taco Bell opens on real fan comments before any product shows. 181.6M.
 
-Three hooks × two angles = six ads from one collab. Ten creators a month? That’s 60 ads to test.
+It covers food and drink, fashion, beauty, local business, pets and SaaS. 
 
-📋 Get the Google Doc → (https://insense.pro/ebooks-guides/brief-sample-for-modular-ugc?gk_pos=button)
+Found one you like? Pollo AI (https://pollo.ai/marketing-studio?gk_pos=text) can clone an ad’s structure for your own product from a product photo or link.
 
-Sponsored. Your clicks help keep Geekout free.
+New users get up to 80 free credits, (https://pollo.ai/marketing-studio?gk_pos=text) and code POLLOAI2027 takes 20% off any plan.
 
-
-🔥 TOP STORY: The UK will ban under-16s from social media from 26 May 2027.
-
-Platforms have until the end of April to work out if they’re in scope. 
-
-The government expects YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Twitch, Discord, Pinterest and Threads to be ‘in scope’.
-
-WhatsApp, Roblox, and Spotify are out. Drop features like infinite scroll, and platforms should be off the hook…
-
-Social media to be banned for under-16s from May
-
-The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.
-
-www.bbc.co.uk
-
- (https://www.bbc.co.uk/news/articles/c6ly59eq830po)
-
-YouTube stops paying subscription royalties for fully AI-made music [DEMONETISING (https://thenextweb.com/news/youtube-ai-music-subscription-royalties-voice-detection)]
-
-Meta’s Muse is now in Messenger and Facebook chats, as it passes 10 million users [MUSE-ING (https://www.androidheadlines.com/2026/12/meta-muse-ai-agent-facebook-messenger-chats.html)]
-
-Meta has lost two EU court fights, over using personal data to target ads and over the Commission’s antitrust document demands [LOSING, TWICE (https://www.bloomberg.com/news/articles/2026-12-09/meta-loses-eu-court-fight-over-facebook-instagram-ad-data)]
-
-Australia fines TikTok A$364,000, the first fine under its under-16 social media ban [FINING (https://www.bbc.co.uk/news/articles/c64gn0jqnp09o)]
-
-SPONSORED ▶︎ 2027 SOCIAL STUDY
-317M posts. Every major platform — What’s actually going to work on social in 2027
-
-
-Metricool’s State of Social Media 2027 report (https://metricool.com/social-media-study/?gk_pos=text) just dropped, and it’s 8x bigger than last year’s. 317 million posts across every major platform, and a few 2027 plans won’t survive it 👀
-
-Here’s a sneak peek:
-
-🐣 Small accounts, big energy. Accounts under 2K followers gained interactions on six of nine platforms. Accounts with 100K to 1M lost them on seven.
-
-📸 Carousels are still underused. Brands posted half as many carousels as Reels, even though carousels got 15% more views.
-
-🥊 TikTok vs Reels is getting close. In 2025, a TikTok video pulled over twice a Reel’s views. In 2026, just a quarter more.
-
-🔁 Facebook’s comeback era. Interactions per post grew 34%, the only platform to grow them at every account size.
-
-88 pages of benchmarks, best times to post and six big takeaways. Free.
-
-Reveal 2027 Insights 👀 (https://metricool.com/social-media-study/?gk_pos=button)
+🎬 Get 30 tested hooks → (https://drive.google.com/file/d/1YVDgfTjiMZOT57qnrxh31sohVucIGjPF/view?usp=sharing&gk_pos=button)
 
 Sponsored. Your clicks help keep Geekout free.
 
-What if the UK teen social ban is… actually good?
 
-What does the UK’s social media ban target and how will it work?
+🔥 TOP STORY: The EU has fined TikTok €1.9 billion over its addictive design.
+
+It’s the biggest fine yet under the Digital Services Act.
+
+TikTok has until the end of May to tell the EU how it’ll fix this. Brussels wants infinite scroll phased out, proper screen-time breaks (including at night) and a less hooky algorithm.
+
+TikTok says it will fight the fine in court. If the EU wins, every feed built on endless scroll is next…
+
+TikTok fined $2B by EU over harmful impact of its 'addictive design'
+
+Regulators are demanding changes to features such as infinite scrolling and autoplay, which lead to "excessive and compulsive use of its service," the commission said in its announcement on Thursday.
+
+techcrunch.com
+
+ (https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/)
+
+Instagram and Facebook to cap US teens’ scrolling at 2 hours a day, with new restrictions [TIME’S UP (https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/)]
+
+TikTok questioned in DC over whether China’s ByteDance still has power over the US app [GRILLED (https://www.bloomberg.com/news/articles/2026-12-15/lawmakers-challenge-tiktok-us-on-bytedance-relationship?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzUyNDMzOSwiZXhwIjoxNzk4MTI5MTM5LCJhcnRpY2xlSWQiOiJUUTNRMERUOTZPU0swMCIsImJjb25uZWN0SWQiOiJENjBGNzhFNUYzMzg0QUZDQjgzRThCRTdGQUQyODM1MSJ9.LWwERLLoKb9S0v1fhcE1IerPGqhcjanevS5S3bt-9lc)]
+
+Michigan is suing Meta, alleging it knowingly profits from scam ads [SUED (https://www.michigan.gov/ag/news/press-releases/2026/12/14/ag-nessel-sues-meta-alleging-meta-knowingly-proliferates-and-profits-from-scam-advertisements)]
+
+Meta has been ordered to keep rival AI agents on WhatsApp in the UK [OPENED UP (https://www.reuters.com/technology/uks-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp-2026-12-14/)]
+
+TOP NEWSLETTER ▶︎ CREATORS
+The creator economy moves daily. Catch up in 5 minutes.
+
+
+If creators are part of your job, the news won’t wait for Friday.
+
+Tubefilter’s free daily newsletter (https://tbfltr.co/gkt1a1) covers the business side of creators, six days a week. It’s been tracking it since 2007. You get:
+
+🤝 The deals. Brand partnerships, funding rounds and who’s signing whom.
+
+📊 The numbers. YouTube viewership charts and branded video rankings, so you’re not guessing.
+
+🎬 The people. Creators building media empires and breaking into Hollywood.
+
+Two of this week’s YouTube stories in Geekout came from Tubefilter.
+
+📬 Get Tubefilter free → (https://tbfltr.co/gkt1a1)
+TikTok’s big fine shows how social apps could look very different in a year’s time
+
+TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app
 
 the Guardian
 
- (https://www.theguardian.com/uk-news/2026/dec/07/what-does-the-uks-social-media-ban-target-and-how-will-it-work)
+ (https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission)
 
-School kids across the UK cried out in pain this week as details of the UK’s social media ban for under-16s (https://geekout.mattnavarra.com/p/starmer-social-media-ban-uk-instagram-reorder-grid) were revealed.
+In 2014, Nir Eyal published a highly influential book called ‘Hooked’, about the art of building habit-forming products. It showed, as a positive thing, how social media companies kept users coming back by building features that were addictive.
 
-26 May 2027 is the big day. The ban could cover around 200 services, with big names like Instagram, TikTok, Snapchat, and most significantly YouTube, under threat.
+That was back in the days before the social media backlash began, and building an addictive product was widely seen as a positive business story. Yay, they keep coming back! Go you!
 
-Messaging, gaming, education, and professional networking can qualify for exemptions. That means WhatsApp, Roblox, and Spotify will likely be okay. We won’t know the final list until shortly before the ban kicks in, as major platforms have to refer themselves to regulator Ofcom by a 29 April deadline.
+How things change.
 
-But in a world where Australia’s similar ban (https://geekout.mattnavarra.com/p/aussie-teens-read-geekout-to-see-what-theyre-missing) appears to have had little effect (https://www.platformer.news/australia-teen-social-media-ban-report/) in its first year, it’s worth looking at how this might go.
+TikTok’s epic €1.9 billion EU fine yesterday is just the latest pushback we’ve seen around the world against addictive features. Even the UK’s upcoming ‘teen social media ban’ is really just a ban on addictive features like infinite scroll.
 
-Platforms are going to have to run age checks, and that means there’s a chance of everyone of any age having to go through those annoying face scans or ID checks many of you will have already experienced.
+Another big story this week was Instagram and Facebook’s new limits and curfews (https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/) for teen usage in the US. 2027 is undoubtedly the year we start to see a two-tier social media system emerge, whereby adults can get a full-fat ‘addictive’ social media experience, and teens get a ‘training slopes’ approach with cut back features.
 
-But the UK’s existing Online Safety Act means many users have already had to go through age checks on their accounts in recent months. Even if users have to do it again, it’s a hassle they’re already used to.
+This would be a natural way for things to shake out, in places where tech companies can get ahead of legislation.
 
-And then there’s the fact that tech companies can redesign their apps to avoid the ban. Remove things like endless feeds and ‘persuasive’ features like subscriber counts and they could be fine.
+In TikTok’s case in the EU, it now has until the end of May 2027 to submit an action plan for how it will address, as The Guardian explains, the “harmful impact of its ‘addictive design’ on users, especially minors and vulnerable adults, leading to ‘excessive and compulsive use of the app’”.
 
-Kids and parents alike might think banning YouTube for under-16s is draconian, especially these days when you can set up a supervised account with age-appropriate content and parental controls. But I think we can all agree that a version of YouTube with no endlessly playing videos and cut-down social features would be a good thing.
+The EU wants TikTok to phase out infinite scroll, build in screen breaks (including at night) and change its recommendations.
 
-I suspect Google will conclude that keeping young people engaged with a cut-down version of YouTube as they grow up will be positive for the company in the long-term. 
+In 12 months’ time, such features could well be table stakes for a responsible social platform. Let’s face it, they already should be.
 
-So perhaps this ban could turn out to be good for kids, parents, and the government alike.
+BTW, just five years after ‘Hooked’ came out, Nir Eyal published ‘Indistractable: How to Control Your Attention and Choose Your Life’, a book on how to beat the addictive tactics he had previously enthused about.
 
-But even if my optimistic take turns out to be right, look out for some dumb stuff too. The government is talking to VPN providers about making sure teens don’t get access to banned services (https://geekout.mattnavarra.com/p/uk-teen-social-ban-snap-ar-glasses-elon-spacex-ipo). What side effects might that have for adults…? Watch this space 😬
+That guy quickly saw which way the wind was blowing!
 
-Meta 
-  /  
-Facebook 
+Meta  
+ /  Facebook 
 
-Facebook is testing a Repost button [Credit: @Frankypolz]
+Meta’s secret book scanning [Credit: Geekout via beehiiv AI]
 
-Facebook is testing an Instagram-style Repost button (https://mashable.com/tech/facebook-is-testing-out-a-repost-button)
+Meta ran a secret book-scanning operation (https://www.politico.com/news/2026/12/14/project-vellum-inside-metas-effort-train-ai-on-millions-of-books-without-paying-the-authors) to help train its AI models
 
-Meta will hide UK teens’ connection lists (https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/meta-to-roll-out-world-first-anti-grooming-measures-in-response-to--ofcoms-call-to-action) on Facebook and Instagram starting this month, as part of an anti-grooming push requested by Ofcom
+Meta’s Muse has seen its growth stall (https://www.adweek.com/media/meta-is-spending-big-to-market-muse-growth-has-stalled-anyway/). Downloads have fallen for four consecutive weeks in North America
 
-Meta is being investigated in the UK (https://thenextweb.com/news/cma-investigates-meta-whatsapp-rival-ai-agents-muse) over rival AI assistants’ treatment on WhatsApp
+Meta’s Oversight Board is investigating ‘creep glasses’ videos (https://www.engadget.com/2344099/meta-oversight-board-wades-into-creep-glasses-debate-after-creator-films-himself-harassing-others/) in which a man wearing the company’s glasses harassed people in public and drew over a million views
 
-Meta’s Oversight Board wants labels (https://www.oversightboard.com/decision/fb-be5jd8rs/) to be added to AI-generated profiles on Facebook and Threads
+Meta reportedly plans to cap how much AI its staff can use (https://finance.yahoo.com/technology/ai/articles/meta-reportedly-plans-set-monthly-000300407.html)
 
-Meta has launched Muse across the EU (https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/), with Muse Power at €21 a month and Muse Maximum at €100. It shot to No. 1 on the App Store in 26 of the 27 EU countries
+Meta launched Muse in India (https://www.reuters.com/world/india/meta-launches-muse-ai-agent-india-days-after-booting-rival-agents-off-whatsapp-2026-12-16/), days after kicking rival AI agents off WhatsApp
 
-Facebook is showing an Instants archive (https://www.threads.com/@jonahmanzano/post/DgulCk0kmg7) on some profiles, a hint that Instagram’s disappearing photos could be coming to Facebook too (disappearing, but archived. Classic Meta)
+Meta has lost its High Court challenge (https://thenextweb.com/news/meta-ofcom-ruling-online-safety-act-fines-worldwide-revenue) over how Ofcom sets Online Safety Act fees and maximum fines, so Ofcom can keep basing them on worldwide revenue
 
-Facebook profiles now show a ‘For you’ button and a Muse shortcut (https://www.threads.com/@jonahmanzano/post/DguknIQEkxE) side by side, above the cover photo (Muse is moving in everywhere)
+Facebook is adding a new competition analysis (https://www.threads.com/share/FSJRJH_kX) feature for Meta One subscribers
 
 __________
 
 Instagram 
 
-Edits Plus [Credit: Instagram]
+Edits’ end-of-year update [Credit: Instagram]
 
-Instagram is launching a $4.99-a-month Edits Plus subscription (https://edits.instagram.com/blog/edits-cloud-edits-plus/), with 200GB of cloud storage and more AI tools. Everyone else gets 10GB free (the free tier is how they get you)
+Instagram Edits has added doodles, caption styles (https://www.threads.com/@creators/post/DhBp3RgpCz3), more aspect ratios, 200+ fonts and new desktop tools, like timeline markers
 
-Instagram for TV is expanding to seven more countries (https://www.threads.com/@mosseri/post/DgsnnSLo1l_), including Brazil, India and Japan, on Google TV, Apple TV and Fire TV
+Instagram could add a trial carousels (https://www.threads.com/share/JkiAB1Mg_) feature, similar to the one available for reels
 
-Edits can now add decorative frames (https://www.threads.com/@jonahmanzano/post/DgulpmqE6p4) to carousel photos, from film strips to flip phones (Y2K called, it wants its borders back)
+Instagram has been spotted offering a curved camera zoom dial (https://www.threads.com/share/ERH7XvEG3) with quick access to 0.5x, 1x, 2x and 5x zoom on Stories
 
-Instagram has launched ReelTalk, a video series where comedian Jimmy Rees quizzes product chief Tessa Lyons on what shapes your Feed, Stories, Explore and Reels (https://about.fb.com/news/2026/12/introducing-reeltalk-jimmy-rees-asks-what-shapes-your-instagram-algorithms/)
+Instagram Edits is testing expanded media import and subject tracking (https://www.threads.com/share/InSdlDJlS)
 
-Instagram has made an India-focused drama series where the comments steer the plot (https://about.fb.com/news/2026/12/instagram-launches-a-real-time-microdrama-celebrating-the-connections-behind-creative-collaboration/)
-
-Instagram now alerts supervising parents (https://www.theverge.com/tech/1051801/instagram-meta-sextortion-scam-accounts-teens-parent-alerts) when their teen gets a suspected sextortion warning
-
-__________
-
-Threads 
-
-Threads Friends [Credit: @carolynburt]
-
-Threads is rolling out Threads Friends (https://www.threads.com/@threads/post/DgxpJALJX_T), its take on Close Friends: share posts with up to 50 people, and even let others apply to join, with ‘proof of friendship’ (choose wisely)
-
-Threads has a new ‘Also share on…’ menu (https://www.threads.com/@jonahmanzano/post/DgxElkdE41J) that cross-posts your thread as you publish, to a public Instagram Story, a Facebook post for friends, or both (your aunt on Facebook is about to discover your hot takes)
-
-Threads is rolling out folders for saved posts (https://www.threads.com/@hello_neight/post/Dga0Pu9klgK), so you can sort your bookmarks into named collections, Instagram-style
-
-Threads has launched an AMA post format (https://www.socialmediatoday.com/news/threads-simplifies-qa-sessions/876913/). Here’s mine (https://www.threads.com/share/FNd2R6uF5)
-
-Threads is testing automatic translations (https://www.theverge.com/tech/1050409/threads-is-getting-automatic-translation-too). Some US users are seeing posts in Chinese, Japanese, or Korean translated into English
-
-Threads is showing a progress bar (https://www.threads.com/share/_2GWpd3bf) on desktop for proposed communities
+Instagram Stories has a new font called Dazzle (https://www.threads.com/@jonahmanzano/post/DhFvL2OErkf), with a retro, pixelated cursive style
 
 __________
 
 WhatsApp 
+  /  
+Threads 
 
-WhatsApp’s Scam Alert [Credit: Meta]
+WhatsApp’s New Year chat themes [Credit: WABetaInfo]
 
-WhatsApp can now warn you (https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/) about scam messages
+WhatsApp has added New Year chat themes (https://wabetainfo.com/whatsapp-is-rolling-out-new-chat-themes-for-2027-on-android/), and is reportedly working on four Harry Potter house themes (https://9to5mac.com/2026/12/17/whatsapp-is-bringing-official-harry-potter-chat-themes-to-the-iphone-app/) for iPhone
 
-WhatsApp is testing post-quantum encryption (https://wabetainfo.com/whatsapp-is-testing-post-quantum-encryption-on-android/) on Android, to protect chats from quantum computers that don’t exist yet (future-proofing your group chat drama)
+WhatsApp is now publicly testing its ‘Zaps’ (https://wabetainfo.com/whatsapp-is-rolling-out-zaps-for-photos-and-videos-on-android/) instant, disappearing photos and videos
 
-WhatsApp Plus subscribers now get a MAX option (https://www.threads.com/@jonahmanzano/post/DgxJd53kwLJ) to send photos and videos in original quality, a step up from HD, after it was spotted in beta (https://wabetainfo.com/whatsapp-is-testing-original-quality-media-sharing-on-android/) last month
+WhatsApp is working on call screening (https://www.androidpolice.com/whatsapp-call-screening-beta/) that asks callers why they’re calling before you pick up
 
-WhatsApp is testing a diamond badge (https://wabetainfo.com/whatsapp-is-testing-a-new-premium-profile-badge-on-android/) for paying users
+WhatsApp is testing hologram calls (https://www.meta.com/en-gb/help/ai-glasses/3031825250486031/) on Meta’s Ray-Ban glasses (Princess Leia energy, in Early Access for US users)
 
-WhatsApp appears to be working on the ability to schedule Status updates up to 27 days ahead (https://www.androidauthority.com/whatsapp-status-scheduling-3744816/)
+WhatsApp is testing Google Calendar and Outlook call scheduling (https://wabetainfo.com/whatsapp-is-rolling-out-calendar-plug-ins-for-calls-on-ios/) on iPhone
 
-WhatsApp is testing stats (https://wabetainfo.com/whatsapp-is-rolling-out-update-insights-in-channels-on-ios/) for individual Channel posts
+WhatsApp has given its Android chat bar a new look (https://wabetainfo.com/whatsapp-introduces-a-new-design-for-the-chat-bar-on-android/), and it’s now testing it on iPhone (https://wabetainfo.com/whatsapp-is-rolling-out-a-redesigned-chat-bar-on-ios/) too
 
-WhatsApp is testing Connected calendars (https://www.threads.com/@saadhjawwadh/post/DgxTC1fDQc9), to add WhatsApp call links from Google Calendar or Outlook
+Threads is testing grouped recommendations (https://www.threads.com/@threads/post/DhBUGN2pVP6) in the US, pulling the top replies together when someone asks for music, podcast, book, TV, film or local recs
+
+Threads has added folders for saved posts (https://www.socialmediatoday.com/news/threads-adds-folders-for-saved-posts/877320/)
 
 __________
 
 X / Twitter 
 
-X’s bigger Gametime hub [Credit: @oncescuradu]
+X Money opens up to non-Premium users [Credit: X]
 
-X has expanded its Gametime sports hub (https://www.threads.com/@oncescuradu/post/DgpapQsDcWY) to more than a dozen football leagues, plus the MLB, MLS, NBA and NHL (Elon’s found something people still agree on)
+X Money is now available to users without a Premium subscription (https://9to5mac.com/2026/12/16/x-money-all-us-users-apple-pay/) in the US, though New Yorkers don’t get the interest (https://www.businessinsider.com/elon-musk-x-money-open-new-york-2026-12)
 
-SpaceXSI (the latest name for the company 🙄) is being sued by The New York Times Company (https://www.reuters.com/world/new-york-times-sues-musks-spacexsi-copyright-infringement-over-ai-training-2026-12-08/) for allegedly stealing NYT content for training Grok
+X has hidden view counts (https://mashable.com/tech/x-hides-view-counts-from-timeline) from the timeline. You now have to tap through to posts to see them (engagement, but make it a mystery)
+
+X is rolling out the Work Experience feature (https://www.threads.com/share/KOdf3pBd5) to all users
+
+X has added Dynamic Profiles (https://www.threads.com/@theahmedghanem/post/Dg-Oz4mAvsq) for Premium Business accounts, so a brand’s profile can match the visitor’s light or dark mode
 
 __________
 
 TikTok 
 
-Comments in TikTok search [Credit: Social Media Today]
+TikTok creator videos inside Disney+ [Credit: Disney+]
 
-TikTok is testing comments in search results (https://www.socialmediatoday.com/news/tiktok-tests-comment-search-feature/876631/)
+Disney+ started showing selected TikTok creator videos in its mobile app (https://press.disneyplus.com/news/tiktok-on-disney-plus-launches) this week
 
-TikTok Shop is coming to Canada (https://www.threads.com/@lindseygamble_/post/DgxUZQcAJWj) in the first half of 2027, two years after Canada ordered TikTok to shut its local business operations (awkward)
+TikTok is rolling out Close Friends Stories (https://newsroom.tiktok.com/tips-tricks-your-guide-to-a-little-extra-holiday-magic-on-tiktok?lang=en) worldwide
 
-TikTok Shop sellers in the US can now sample products (https://www.globenewswire.com/news-release/2026/12/08/3417299/19098/en/bazaarvoice-named-a-sampling-partner-for-tiktok-shop-expanding-review-syndication-across-the-u-s.html) to get reviews before launch
+TikTok accounts in Kenya have been advertising political intimidation (https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services) ahead of the country’s election
 
-TikTok will show the first 10 minutes of every 2027 Women’s World Cup match (https://newsroom.tiktok.com/tiktok-and-fifa-team-up-for-fifa-womens-world-cup-brazil-2027?lang=en)
+TikTok Shop now supports flat-fee creator collaborations (https://www.threads.com/share/FNMfJYOsE) in the US
+
+TikTok appears to be planning to launch an ad-free subscription  (https://www.threads.com/share/EPWq7lAQi)in the EU early next year (Meta tried this. Ask the EU how that went)
+
+TikTok has added four limited-edition Christmas wallpapers (https://www.threads.com/share/FPnJsrUNG) to DMs along with more holiday season treats (https://www.threads.com/share/F7F4mk00K)
+
+TikTok’s music video podcast In The Mix (https://newsroom.tiktok.com/tiktok-announces-season-three-of-tiktok-in-the-mix-presented-by-t-mobile-featuring-shenseea-loud-luxury-dasha-and-eric-nam?lang=en) is back for season three, starting today with Shenseea on TikTok LIVE in the US
 
 __________
 
 YouTube 
 
-YouTube’s new books hub [Credit: Engadget]
+Edit in Canva, straight from YouTube Shorts [Credit: Canva]
 
-YouTube has launched a books hub (https://www.engadget.com/2342448/youtube-made-a-dedicated-hub-for-free-audiobooks-and-book-content/) in the US, with free audiobooks sitting next to BookTube reviews, book clubs and read-alongs
+YouTube Shorts now shows an ‘Edit in Canva’ button (https://www.canva.com/newsroom/news/youtube-shorts-canva-integration/) on Shorts made with Canva templates, so anyone can remix them
 
-YouTube is testing chat-style editing (https://support.google.com/youtube/thread/18138167?hl=en&msgid=480808261) with a small group of creators, so you can tell Shorts what to cut instead of dragging a timeline
+YouTube is bringing in-app video sharing and messaging (https://www.threads.com/@lindseygamble_/post/DhDPGI3Aa-I) to more countries, including Canada, Malaysia and Australia
 
-YouTube now shows different thumbnails and titles to different viewers (https://www.theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails), after announcing the feature in September. Channels can upload up to three per video
+YouTube now lets creators have a video (https://www.tubefilter.com/2026/12/15/youtube-dynamic-video-channel-banners/) as their channel banner
 
-YouTube now lets US viewers buy from some ads (https://www.theverge.com/streaming/1053633/now-youtube-ads-on-your-phone-and-tv-will-speed-up-impulse-buying) on their phone or TV with Google Pay, after announcing it in May
+YouTube is testing Levels (https://ppc.land/youtube-tests-5-minute-live-stream-levels-that-unlock-permanent-emojis/) for livestreams, where viewers earn XP together through chat and watch time to unlock channel emojis
 
-YouTube is testing a feed of trending Shorts templates (https://www.threads.com/@lindseygamble_/post/DgxbPBuAQBQ) in the Create app in India: drop in your clips and it syncs them to the music, suggests text and applies colour treatments (CapCut, but make it YouTube)
+YouTube collaborations you’ve joined will appear (https://www.youtube.com/shorts/heQ9vXagUUw?themeRefresh=1) in your Videos, Shorts and Live tabs from next month. You can opt out in Studio
 
-YouTube is testing live reactions to regular long-form videos (https://www.socialmediatoday.com/news/youtube-tests-watch-with-expansion/876517/)
+YouTube is bringing image posts (https://blog.youtube/news-and-events/best-youtube-on-tv-2026/) to TVs (because we all want to see gen-alpha memes in 4K?!)
 
-YouTube is reportedly exploring letting third-party companies sell ads on the platform (https://www.investing.com/news/stock-market-news/youtube-discusses-opening-ad-sales-to-outside-firms-the-information-reports-5067572)
+YouTube now lets viewers continue watching videos (https://www.threads.com/share/IxVN__AUa) in a mini-player after they click external links in some places
 
-YouTube wants creators to get the same tax breaks (https://blog.youtube/inside-youtube/modernizing-creator-economy-policy/) as film studios
+YouTube has added a camera with teleprompter (https://www.threads.com/share/GN9Dbw1TW), green screen, and self-timers to its YouTube Create app
 
-YouTube is testing a feed based on what you search for (https://www.threads.com/@oncescuradu/post/Dgujhh_ja3R)
-
-YouTube Hype is expanding to desktop (https://support.google.com/youtube/thread/480202332/expanding-hype-at-no-cost-to-desktop-and-60-new-countries?hl=en-gb) and 60 more countries
+YouTube Premium now lets you queue videos on your TV (https://www.youtube.com/watch?v=bSZdEfaTcQ4), and is getting up to eight Custom Feeds and Ask Music (https://windowsreport.com/youtube-premium-gets-six-new-features-across-devices-including-custom-app-icons-tv-queues-and-ask-music/) globally
 
 __________
 
-LinkedIn 
-  /  
-Discord 
-  /  
-Twitch 
+LinkedIn    /  Snapchat    /  Bluesky  
 
-LinkedIn’s new comment sorts [Credit: @lindseygamble_]
+LinkedIn’s new Influences section [Credit: LinkedIn]
 
-LinkedIn is rolling out two new ways to sort comments (https://www.threads.com/@lindseygamble_/post/DgxrZP3EZW5) worldwide: Popular, and In-Network for people you know or follow (finally, a filter for the comment pods)
+LinkedIn now lets you add the people who shaped your career in a new Influences section (https://www.socialmediatoday.com/news/linkedin-is-letting-members-list-their-influences/886270/), plus list four books and four Spotify podcasts (they get notified, so choose wisely)
 
-LinkedIn is adding a preview (https://www.linkedin.com/posts/hsrinivasan1_over-the-next-couple-of-weeks-there-are-share-7534420050691239936-ThtF/) to show what posts will look like before they go live
+LinkedIn is rolling out two new Premium Company Page tiers (https://news.linkedin.com/2026/your-leaders-are-part-of-your-brand-now-you-can-measure-their-impact-with-the-expansion-of-premium-company-page) globally: Plus and Pro
 
-LinkedIn is testing feeds you can pick by topic (https://thedailyinfluence.co/posts/linkedin-rolls-out-explore-topics-in-us-canada-in-latest-feed-overhaul-)
+LinkedIn has added company retargeting (https://www.linkedin.com/business/marketing/blog/linkedin-ads/new-adfeatures-turn-signals-to-results) and better event reporting to Campaign Manager
 
-LinkedIn now lets you swap a live event’s recording for an edited version (https://www.socialmediatoday.com/news/linkedin-adds-more-event-management-tools/877037/) without losing its engagement stats, and add custom registration forms
+Snapchat’s app icon has a yellow sunburst effect (https://www.threads.com/share/EMX-h8wQ1) after its latest App Store update
 
-Reddit is extending age prediction safeguards (https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions) worldwide to users it believes are 13–17
+Snapchat wants to use your camera roll (https://www.socialmediatoday.com/news/snapchat-wants-to-scan-devices-for-user-information/886272/) to personalise ads and content, for US adults who opt in (good luck targeting my 3,000 screenshots of memes)
 
-Bluesky now lets you save posts as images (https://www.theverge.com/tech/1053991/bluesky-now-lets-you-save-posts-as-images), with its logo at the top of the card
+Bluesky finally lets you edit posts (https://bsky.app/profile/bsky.app/post/3n4pwhcnzok2b) (what took them so long to add this?)
 
-Discord has introduced Multi-Quests, bundling several rewarded ads into one campaign (https://discord.com/press-releases/discord-introduces-multi-quests-a-new-advertising-format) with a progress tracker
+Google is rolling out Search Profile Insights (https://searchengineland.com/google-rolling-out-insights-in-search-profiles-globally-504402) globally
 
-Discord is giving Nitro subscribers early access to its rebuilt, faster app (https://www.theverge.com/games/1054299/discords-faster-app-is-rolling-out-to-nitro-subscribers), which ditches Electron and uses less memory
+Spotify could soon let you share song trivia (https://www.threads.com/share/Hd4dpDy-o) on WhatsApp and Snapchat
 
-Twitch is rolling out a beta that lets you go live straight from Chrome or Edge (https://beebom.com/twitch-browser-based-streaming-feature-launched/), no OBS download needed
+beehiiv now lets you upload a video podcast once (https://product.beehiiv.com/p/video-podcasts) and publish it to YouTube and Spotify
 
-Twitch has opened brand sponsorships to monetised DJs (https://www.digitalmusicnews.com/2026/12/08/twitch-2026-recap-dj-sponsorships/), with flat-fee and pay-per-view deals directly through Twitch
+Meta this week launched Muse Video 2 and Muse Image 2 models.
 
-Twitch has launched Legendary Emotes (https://blog.twitch.tv/en/2026/12/09/legendary-emotes-support-streamers-collect-iconic-rewards/): limited-edition versions of familiar Twitch chat emotes, starting in the US and Germany
+They can make a multi-scene video from one prompt and turn a photo into a video for Instagram Stories.
 
-__________
+Meta is also letting other apps use the voice behind Muse (https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/), with 200+ preset voices developers can tweak.
 
-Lots more reasons to try Muse!
+Tell Your Story With New Muse Image and Video Features
 
-Meta’s agent can now connect to Adobe, HubSpot, Xero, Hootsuite, Zendesk, and more, as the company pitches the cuddly little dude as an assistant for small businesses.
+Meta Newsroom • heathera
 
-Muse now integrates with Adobe, HubSpot, and more business platforms
-
-TechCrunch • Aisha Malik
-
- (https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/)
+ (https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/)
 
 __________
 
 Also spotted this week…
 
-Meta’s Muse is now available via Apple CarPlay (https://www.macrumors.com/2026/12/07/meta-muse-carplay/)
+Instagram Edits is getting AI-powered creative tools (https://www.threads.com/share/EJKk7fnNu) in 2027, like easier lighting and cleanup, and the ability to remove objects from videos
 
-Meta has updated its Muse Ember model with better benchmarks and cheaper tokens (https://research.meta.ai/blog/muse-ember-1-1)
+YouTube is upgrading Dream Track so creators can make custom soundtracks (https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/). The rollout has started with Shorts
 
-Meta’s Nicola Mendelsohn says Muse shoppers spend about $200 a basket (https://www.adweek.com/media/metas-nicola-mendelsohn-on-ads-pricing-muse-growth-and-agentic-commerce/), but there’s no date for ads in Muse yet (give it time)
+YouTube’s Ask Studio can now find old videos worth a new thumbnail (https://www.youtube.com/watch?v=TLqvQ-dc6I8)
 
-Foursquare’s Swarm can now connect your check-ins to Muse (https://www.threads.com/@foursquare/post/Dgu8alAkyhE), so your AI agent knows your taste (finally, a use for all those mayorships)
+YouTube now lets you create a custom Shorts effect by typing your idea (https://www.threads.com/@youtubeinsider/post/DhD9ytKiL4w) and tweaking it in a chat
 
-WhatsApp is working on an AI tool to help you spot screenshots (https://www.androidauthority.com/whatsapp-ai-free-up-storage-screenshots-apk-teardown-3743975/) on your device that you might want to delete
+Meta’s AI glasses are getting Muse, but you’ll have to choose (https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse) whether it or the built-in assistant is active
 
-xAI’s Grok Bot can now connect to Apple Health (https://9to5mac.com/2026/12/04/grok-bot-adding-apple-health-integration-in-latest-update/) on iPhone
+Meta’s Muse AI agent now has a proper Windows app (https://www.theverge.com/games/1056824/meta-muse-windows-app), and can be set as the default assistant on Android (https://www.threads.com/@oncescuradu/post/Dg7_exIjVuM)
 
-Canva’s new Cora can turn one brief into a whole campaign (https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch), replacing the platform’s previous assistant with an AI agent that works across the design suite
+TikTok has an AI assistant for people who boost posts (https://www.socialmediatoday.com/news/tiktok-adds-ai-powered-promotions-agent/885990/). ‘Promi’ has been spotted inside Promote, TikTok’s tool for boosting posts
 
-Canva’s Craft can now build designs from up to 12 reference images (https://www.canva.com/newsroom/news/canva-craft-image-references/)
+Snapchat’s My AI can now make quizzes and flashcards (https://www.socialmediatoday.com/news/snapchat-adds-ai-generated-study-tool/886126/)
 
-YouTube is testing conversational editing (https://www.threads.com/@lindseygamble_/post/Dgv7SJaiP8p) in YouTube Create and Shorts: ask it to sort clips, add titles and pick music
+ByteDance wants creators to pay by the second to use film characters in AI videos (https://www.businessinsider.com/bytedance-trying-make-ai-fication-movie-stars-legit-jet-li-2026-12)
 
-TikTok has a new TikTok Academy course on using AI (https://ads.tiktok.com/business/en-US/blog/tiktok-academy-ai-solutions) to make and run ads, from creative to campaign management
+OpenAI is working on new social features for ChatGPT profiles. [TestingCatalog (https://www.testingcatalog.com/openai-works-on-new-social-features-for-chatgpt-profiles/)]
 
-It’s Wrapped Season. Every app wants to tell you how your year went, and this week Instagram joined in with a shareable profile receipt (https://www.threads.com/share/IpkaP_Yow): your total posts, followers, following and years on the app.
+Following TikTok’s whopping €1.91 billion EU fine, regulators want changes to endless scroll, proper breaks and night-time limits for minors.
 
-Finally, receipts (literally) for all those years of posting into the void.
+I told BBC News why age checks can’t fix (https://www.bbc.co.uk/news/articles/cqe8770kw60go) an app designed to keep you scrolling.
 
-Instagram’s profile receipt [Credit: @mattnavarra]
 
-__________
+KFC España’s social team has gone full chaos goblin. 😂
 
-Also in Wrapped Season:
+It posted a glitched-out “buy pord in KFC” meme, then kept the bit going all week, including “Martes de cine y PORD” (Tuesday is cinema and PORD).
 
-Twitch has launched its 2026 Recap (https://blog.twitch.tv/en/2026/12/08/your-2026-twitch-recap-is-here/)
+One X user asked if Spanish KFC’s social media manager had simply stopped caring. 33,000 likes later, nobody seems to mind…
 
-Facebook now shows Page admins a 2026 recap (https://www.threads.com/share/FZJ-UD9Ol) in the Creator Dashboard
-
-TikTok has revealed the songs, artists and videos (https://www.tubefilter.com/2026/12/04/tiktok-just-revealed-the-songs-artists-and-videos-that-defined-its-platform-in-2026/) that defined its year, with Ariana Grande’s ‘Hate That I Made You Love Me’ top globally
-
-Discord has launched Checkpoint, a Wrapped-style roundup that turns your year in chat into a character (https://discord.com/blog/checkpoint-2026-discover-your-stats-cook-up-a-unique-character)
-
-Google has published Year in Search 2026 (https://www.socialmediatoday.com/news/google-shares-its-2026-year-in-search-overview/876882/): the World Cup topped trending searches in the UK and US, and Americans went ‘jester maxxing’ (no, us neither)
-
-ICYMI:
-
-YouTube launched its 2026 Recap (https://www.tubefilter.com/2026/12/01/youtube-annual-recap-2026/), with 13 shareable cards about your viewing habits
-
-Spotify Wrapped has new extras for creators (https://www.threads.com/@liahaberman/post/DgczMPYGwTc), including a fan quiz and fan loyalty insights
-
-Apple Podcasts launched Replay (https://www.apple.com/newsroom/2026/11/apple-podcasts-reveals-the-top-shows-of-2026-and-introduces-replay/), its first year-end recap, with shareable cards for listeners and shows
-
-Publishers need to stop optimising for showing up high in algorithmic feeds, and think more about how to get cited by individual people’s AI agents (https://www.journalism.co.uk/the-feed-is-dying-the-ai-agent-is-the-new-front-page/).
-
-Those agents will increasingly bring the news directly to us.
-
-That’s what I told Journalism.co.uk as part of their Media Predictions 2027…
-
-Activists opened a fake Meta ‘Pervert Glasses’ shop in London.
-
-The group ‘Everyone Hates Elon’ set up “Honest Ray-Ban” (https://www.threads.com/share/GUt1hclWI) to protest against people being filmed without consent on Meta’s smart glasses.
-
-They even put out an amnesty bin. 😂
-
-everyonehateselon_
-
-294K followers
-
-View more on Instagram
-
- (https://www.instagram.com/reel/Dghi0W6IW-y/)
-
-Samsung’s back roasting the iPhone on socials.
-
-This time the focus is the iPhone Duo’s well-known cracked screen problems. 
-
-Samsung Indonesia posted two new ads (https://www.androidauthority.com/samsung-mock-iphone-duo-broken-screen-3744485/): a Galaxy Z Fold 8 survives a mechanical bull, and a suspiciously familiar foldable does not.
-
-It’s the same playbook Samsung used on the iPhone X notch back in 2017.
+As usual, the art of these things is making them outrageous enough that a big group of people love them and share, while keeping the overall brand safe from real trouble.
 
 __________
 
-
-[Credit: @lakshyalark]
-
- (https://x.com/lakshyalark/status/2130514430052225318)
+Also LOL this week:
 
 __________
 
+“Avengers… Doomsday. You like that?” “Not really.” 😂
 
-Apple’s response so far? Silence.
+Gwyneth Paltrow’s deadpan reaction to Robert Downey Jr. revealing the new Avengers title is TikTok’s top trend this week, according to trend tracker Virlo.
 
-The news that Donald Trump spent $300 million from a settlement with TikTok on his personal pet projects in Washington DC, including his controversial arch, certainly got people talking this week…
+People are lip-syncing it to show one person being far more excited about something than the other. Joe Jonas and Troye Sivan have joined in (https://www.comicsands.com/rdj-paltrow-doomsday-title).
+
+The Doomsday press tour really is the gift that keeps on giving…
 
 __________
 
-TikTok has picked 30 brands across Europe and Israel for its first High Growth 30. 
+The Avengers: Doomsday cast piling onto Kai Cenat’s Twitch stream got a lot of attention earlier. this week…
 
-This is worth a look to see how brands are succeeding (https://www.socialmediatoday.com/news/tiktok-showcases-top-performing-brands-of-2026/876912/) on the platform.
+Robert Downey Jr., Chris Evans, Pedro Pascal and co hung out for around 45 minutes (https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers).
+
+Cenat told a room full of Marvel stars to shut up, and Downey ended the broadcast in character as Doctor Doom by mashing Cenat’s keyboard.
+
+
+__________
+
+__________
+
+__________
+
+Also viral this week:
+
+17 moments that made the internet weird in 2026 (https://www.rollingstone.com/culture/culture-lists/biggest-internet-moments-2026-1235672452/), from Punch the macaque to AI fruit videos
+
+Brands are paying five figures to get into the ‘girl grip’.
+
+Creator Halle Robbe turned photos of people juggling everyday objects into Instagram ad space. The format puts products alongside the coffee, keys and lip gloss people already carry.
+
+Ad Age reports brands have paid low five figures for placement in these photos. Nike, Nuuly, SharkNinja and Away have all bought placements.
+
+How the ‘girl grip’ trend became valuable ad space for brands
+
+adage.com/influencers-creators/aa-girl-grip-trend-social-media-ad-space-nuuly-shark-beauty
+
+ (https://adage.com/influencers-creators/aa-girl-grip-trend-social-media-ad-space-nuuly-shark-beauty/)
 
 __________
 
 More brand news and views:
 
-The UK’s ads watchdog has banned nine TikTok influencer ads for AI study tools (https://www.theguardian.com/technology/2026/dec/09/nine-influencer-ads-on-tiktok-promoting-ai-study-tools-banned-over-exam-claims). It found the evidence didn’t back up claims about exam results, and they weren’t clearly disclosed as ads
+Chipotle has pulled nonstick grill covers after a backlash on social media (https://www.nbcnews.com/business/consumer/chipotle-pulls-teflon-grill-covers-backlash-rcna614761)
 
-Magazine publisher Immediate is sending its editors to creator bootcamp (https://pressgazette.co.uk/publishers/immediate-invests-in-creator-bootcamps-for-staff-and-residencies-for-outside-talent/)
+Tom Hardy topped the list of the UK’s fastest-growing Instagram accounts (https://www.netinfluencer.com/the-10-fastest-growing-uk-instagram-accounts-of-november-2026/) in November
 
-Online creators risk losing audience trust by flouting ad rules (https://www.theguardian.com/media/2026/dec/06/online-creators-risk-losing-audience-trust-by-flouting-ad-rules-report-warns), a report has warned
+Creator ads are much less likely to show the brand in the first two seconds (https://digiday.com/marketing/marketers-seeking-distinctive-ads-mull-limits-of-creator-led-production/). A study found an early brand cue in 61% of creator ads, versus 89% of ads overall
 
-Amazon has signed Kai Cenat for a multi-year, multi-platform deal (https://www.aboutamazon.com/news/entertainment/kai-cenat-amazon-prime-video-twitch-wondery), and has taken over his YouTube ad sales
+Walmart wants to tie creator ads to checkout (https://www.walmartconnect.com/resources/articles/2026/walmart-connect-walmart-creator-announcement). A new pilot with P&G runs creator content on Meta and TikTok, then tracks Walmart sales online and in stores
 
-Amazon has launched an Adobe Express add-on that lets creators tag up to 20 products (https://www.threads.com/@lindseygamble_/post/DgsKxseEse-) in a design and send it straight to their Storefront (Canva, your move)
+“Worse than standing idly by as their platforms were turned into preying fields and hunting grounds for scammers domestic and international, Meta went into business with them.”
 
-The team behind Lapse has another App Store hit: Frenzy (https://apps.apple.com/gb/app/frenzy-friends-only/id6753807741)
+– Michigan Attorney General Dana Nessel on suing Meta over scam ads (https://www.michigan.gov/ag/news/press-releases/2026/12/14/ag-nessel-sues-meta-alleging-meta-knowingly-proliferates-and-profits-from-scam-advertisements)
 
-Frenzy reached No. 3 on the US iPhone free-app chart earlier this week.
+The recaps keep on coming! Snapchat’s 2026 Recap (https://newsroom.snap.com/2026-snap-recap) arrived this week.
 
-It’s built for close friends, with quizzes, shared scrapbooks and daily check-ins.
+This year’s personal Recap has added stats and collages alongside a video of top Memories.
 
-Co-founder Ben Silvertown says users send over 150 million messages and posts monthly.
+Some bonus platform-wide stats:
 
-Sensor Tower estimates around 1.2 million downloads since December 2025, so it still has a long way to go to take on the big guys. 
+Users posted more than 1 billion Spotlight videos globally in the first ten months
 
-Can its viral moment turn into long-term success?
+Spotlight uploads rose more than 66%, while total call minutes rose more than 36%
 
-A quirky app that wants to help you connect with your close friends is going viral
+Snapchat users sent over 171 billion voice notes, up nearly 12% from last year
 
-Business Insider
+__________
 
- (https://www.businessinsider.com/meet-frenzy-buzzy-social-app-lapse-mini-games-close-friends-2026-12)
+Also this week:
 
-A study of 11.4 million brand posts found that posts on Sundays got more impressions than the same brand’s posts on other days.
+Look out for TikTok’s recap of your public posts (https://newsroom.tiktok.com/tips-tricks-your-guide-to-a-little-extra-holiday-magic-on-tiktok?lang=en), live worldwide from 22 December to 6 January.
 
-That held on all seven networks Vista Social measured, from 3% more on TikTok to 10% more on YouTube.
+Roblox has published its 2026 Replay (https://about.roblox.com/newsroom/2026/12/the-2026-roblox-replay-what-players-searched-wore-and-watched-and-what-comes-next): players aged 18 and over are its fastest-growing age group, and K-pop was the most-searched genre
 
-Yet brands publish just 14 to 22% of their posts at the weekend.
+Marketing Brew picked the biggest social marketing trends of 2026 (https://www.marketingbrew.com/stories/biggest-social-marketing-trends-2026), from Dr Pepper’s creator jingle to Walmart’s rotisserie-chicken purse
 
-And the busiest posting slot, 9am to 12pm, got fewer impressions than other times on every network.
+Move over, doomscrolling. Introducing doomcranking…
 
-However… it measures impressions, not engagement or sales, and it’s based on Vista Social’s own customers’ posts.
+A new app called Cranksy (https://cranksy.ricobeck.de/) turns the crank on the tiny Playdate handheld gaming console into a timeline scroller for Bluesky and Mastodon.
 
-So maybe try a Sunday slot and see how it goes!
-
-Best Times to Post on Social Media (2027 Report)
-
-The best days and times to post on Facebook, Instagram, LinkedIn, TikTok, YouTube, X and Threads, from 11.4 million brand posts.
-
-Vista Social
-
- (https://vistasocial.com/research/best-times-to-post)
-
-I’m not sure anyone really wanted this, but Yo is back.
-
-The one-word social app from 2014 has returned with a new version. You can still send a ‘yo’, but now you can send photos too.
-
-The new app adds encrypted messages and works on the Apple Watch.
-
-I’m sorry, but the whole point of Yo was just being able to send a ‘Yo’ to someone. Adding more features defeats the point!
-
-It’s available on iPhone now, and Android users can join the beta.
-
-Yo, one of the most pointless apps ever, is back
-
-The Verge • Terrence O'Brien
-
- (https://www.theverge.com/tech/1050940/yo-social-app-back)
+It’s a clever idea, and worth a try if you want to make scrolling the feed slightly harder work, and thus less addictive…
 
 __________
 
 More WTF this week:
 
-Some singles are checking LinkedIn work histories before meeting people from dating apps, to make sure they’re legit people and not AI catfishes (https://www.fastcompany.com/91651585/singles-are-turning-to-linkedin-to-verify-their-dates-are-real)
+The newest social-media side hustle: Attacking big brands in undisclosed ads (https://www.wsj.com/cmo-today/the-newest-social-media-side-hustle-attacking-big-brands-in-undisclosed-ads-29359bfd)
+
+A Meta Quest 3 developer made a clever, fun app that lets you throw colours at your lights (https://www.techradar.com/computing/virtual-reality-augmented-reality/meta-quest-3-developer-makes-ingenious-app-that-lets-you-throw-colors-onto-your-smart-lights-and-itll-make-you-feel-like-a-wizard)
 
 
 POWERED BY GEEKOUT JOBS
@@ -535,252 +507,215 @@ POWERED BY GEEKOUT JOBS
 This week’s picks come from Geekout Jobs (https://jobs.mattnavarra.com/), my hand-picked board of social media jobs worldwide.
 
 
-OpenAI is hiring a Head of Community, EMEA (https://jobs.mattnavarra.com/job/openai-head-of-community-emea-vq0vrb) [Hybrid, London, UK, Berlin, Germany, Paris, France]
+Riot Games is hiring a Local Community Lead – VALORANT Northern Europe (https://jobs.mattnavarra.com/job/riot-games-local-community-lead-valorant-northern-europe-lavvt2) [On-site, London, UK]
 
 __________
 
 More social media jobs:
 
-PlayStation needs a Senior Influencer Planning Manager (https://jobs.mattnavarra.com/job/playstation-senior-influencer-planning-manager-7m98l2) [Hybrid, San Mateo, CA, $155k to $233k]
+Apple is looking for a Buzz Marketing Manager, UK (https://jobs.mattnavarra.com/job/apple-buzz-marketing-manager-uk-1nspctn) [On-site, London, UK]
 
-Netflix is looking for a Social Creative Manager, Brand Creative Studio, EMEA (https://jobs.mattnavarra.com/job/netflix-social-creative-manager-brand-creative-studio-emea-fdpd3y) [On-site, London, UK]
+Snap needs a Creator Partnerships Associate (https://jobs.mattnavarra.com/job/snap-creator-partnerships-associate-kim83i) [Hybrid, Los Angeles, CA, New York, NY, $89k to $133k]
 
-NBCUniversal is recruiting a Director, Social Media Marketing - Focus Features (https://jobs.mattnavarra.com/job/nbcuniversal-director-social-media-marketing-focus-features-ale52) [Hybrid, Universal City, CA, $115k to $150k]
+Hearst is hiring a Social Video Producer, Esquire (https://jobs.mattnavarra.com/job/hearst-social-video-producer-esquire-1t8q00r) [Hybrid, New York, NY, $71.4k to $75k]
 
-Amazon is hiring a Product Marketing Manager, Social Advertising (https://jobs.mattnavarra.com/job/amazon-product-marketing-manager-social-advertising-evhc39) [New York, NY, $120k to $180k]
+WPP is recruiting a Social Strategy Director (https://jobs.mattnavarra.com/job/wpp-social-strategy-director-1jhysys) [Hybrid, Barcelona, Spain, €45k to €95k]
 
-Deliveroo needs a Senior Social Marketing Manager, Middle East (UAE and Kuwait) (https://jobs.mattnavarra.com/job/deliveroo-senior-social-marketing-manager-middle-east-uae-and-kuwait-l8pd49) [Dubai, United Arab Emirates]
+Zillow needs a Marketing Specialist, Paid Social (https://jobs.mattnavarra.com/job/zillow-marketing-specialist-paid-social-1j34rma) [On-site, Bengaluru, India]
 
-🔎 490+ social media jobs, hand-picked and updated four times a day. No junk.
+🔎 510+ social media jobs, hand-picked and updated four times a day. No junk.
 
 Browse Geekout Jobs → (https://jobs.mattnavarra.com/)
 
 or get new roles by email (https://jobs.mattnavarra.com/alerts)
 
-TikTok’s 2027 trend predictions give you an idea of how it thinks the platform will evolve in the coming 12 months…
+What’s the story behind all those ‘comment for the link’ CTAs on Instagram?
 
-Prediction 1: More recurring characters, more cliffhangers, more “when’s part two?”
+It’s all about getting people from Instagram onto your email list.
 
-Prediction 2: Childhood favourites find new fans when creators make them part of today’s routines.
+You know the thing: a keyword in the comments triggers a DM with a link, product or guide.
 
-Prediction 3: Brands that know why a joke is funny have a better shot at joining in.
+One career coach reported $142k in course sales over a weekend using automated replies 😮
 
-More here…
+How COMMENT commandeered your Instagram feed
 
-TikTok Next 2027 Trend Report
+Fast Company • Tanya Chen
 
-TikTok For Business
-
- (https://ads.tiktok.com/business/en/next)
+ (https://www.fastcompany.com/91646353/how-comment-commandeered-your-instagram-feed)
 
 __________
 
 Also this week:
 
-Threads has revealed details of how its algorithm works, and what helps boost your reach (https://about.fb.com/news/2026/12/how-to-make-your-posts-go-further-on-threads/)
+LinkedIn’s top creators have shared 103 tips for success (https://www.fastcompany.com/91656612/linkedin-personal-brand-special-report-103-tips-to-help-you-become-an-elite-professional-networker-and-transform-your-career)
 
-MrBeast’s ‘head of virality’ has shared insights on making the most of YouTube thumbnails and titles (https://blog.youtube/creator-and-artist-stories/chucky-mrbeast-dynamic-thumbnails-video-ab-youtube-algorithm/)
+LinkedIn shared insights into successful B2B content marketing (https://www.socialmediatoday.com/news/linkedin-shares-insights-into-b2b-content-marketing/877292/)
 
-Pinterest Predicts 2027 has 21 trends for next year (https://newsroom.pinterest.com/en-gb/news/pinterest-predicts-2027/), from adult sleepovers to BEANS (yes, beans)
+Snap’s Americas president says experiences will matter more (https://www.socialmediatoday.com/news/snap-inc-executive-says-ad-impressions-will-matter-less-than-experiences-i/885974/) than ad impressions in 2027
 
-YouTube has replaced Insights Finder with YouTube Insights (https://blog.google/products/ads-commerce/youtube-insights-launch/), a planning tool for advertisers that uses Google AI to spot trends, creators and products before they peak
+$13 BILLION+
 
-17 BILLION
-
-– The total number of hours watched on Twitch in 2026 (so far) (https://blog.twitch.tv/en/2026/12/08/your-2026-twitch-recap-is-here/)
+– How much Patreon has paid out to creators in total, according to CEO Jack Conte (https://variety.com/2026/digital/news/patreon-13-billion-paid-creators-jack-conte-1236972751/)
 
 __________
 
 More social stats:
 
-SLOPPING OUT: LinkedIn says views of posts it classes as AI slop have fallen 40% (https://www.threads.com/share/Htq_fxmLj) since April, even as detectors reckon around 40% of its posts are fully AI-written
+CHEAP SEATS: Pinterest says its ad costs were lower than average (https://www.socialmediatoday.com/news/pinterest-highlights-q5-ad-opportunities/877318/) in the weeks after Christmas last year
 
-TIME FOR XMAS: Christmas songs took 45.7% of views (https://ppc.land/christmas-songs-take-45-7-of-uk-youtube-chart-views-up-from-30-1-a-week-ago/) on the UK’s YouTube Top Songs chart, up from 30.1% a week earlier
+PICTURE THIS: TikTok says shoppable photo posts get 2x the engagement (https://www.threads.com/@lindseygamble_/post/Dg3OB4yEWBL) of short videos, with 70%+ of photo sales coming from non-followers
 
-LIGHT TRAFFIC: Meta’s apps sent publishers just 2.87% of their traffic (https://digiday.com/media/wtf-is-meta-zero/) in October, down from 3.53% a year earlier, Chartbeat data shows
+SWIPING AT XMAS: 34% of UK 18–24s (https://www.threads.com/share/IsLnC7XAP) expected to use TikTok for gift ideas vs just 21% using traditional search engines
 
-KICKED OUT: Meta says it removed more than 1.8 million (https://about.fb.com/news/2026/12/meta-continues-sextortion-crackdown-with-enhanced-detection-and-law-enforcement-collaboration/) suspected sextortion accounts from Nigeria and Côte d’Ivoire in three months
+GETTING PERSONAL: LinkedIn posts about marriage, babies and bereavement rose 14% year-on-year (https://www.threads.com/share/NqciJRqtC), according to a new study
 
-NO KIDS ALLOWED: Meta says it removed 1.536 million (https://thenextweb.com/news/australia-social-media-ban-meta-1-5-million-accounts) accounts in the first year of Australia’s teen social ban
+CREATING CHARITY: 44% of US Gen Z donors (https://www.businessinsider.com/creator-streams-are-the-new-charity-telethons-2026-12) gave through creator-led fundraising this year, a new study found
 
-WOMEN OF REDDIT: 22% of US women (https://yougov.com/en-us/articles/55669-more-american-women-are-using-reddit-but-who-are-they-and-how-can-brands-reach-them) surveyed visited Reddit in the past month, up from 13% in 2022
+GAME ON: 45% of US sports fans (https://www.emarketer.com/content/younger-sports-fans-their-highlights-feed-not-broadcast) aged 13–34 get most or all of their non-live sports content from social media, vs just 9% of 55–74s
 
-STILL GROWING: Instagram added 17.2 million (https://www.emarketer.com/content/adults-keep-flocking-instagram-even-massive-scale) US adults in two years, reaching 167.7 million in August, Comscore estimates
+MOST CITED: YouTube appears in 37% of Google AI Overviews (https://www.netinfluencer.com/youtube-cited-more-than-any-other-domain-by-googles-ai-search-study-finds/) that cite sources, but just 0.13% of ChatGPT answers. Nearly 7 in 10 of the cited videos had under 10K views
 
-APP OF THE YEAR: ChatGPT is Apple’s most downloaded free iPhone app (https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/) in the US for 2026, again
+Who’s had a good year on Instagram?
 
-CREATOR DISCOUNT: Advertisers undervalued creators by $50 billion (https://digiday.com/media/creators-are-undervalued-by-50-billion-but-closing-the-gap-with-tv-will-take-time/) in 2026, Comscore estimates, with creator CPMs averaging $7.50 against linear TV’s $30
-
-CORD CUTTERS: YouTube TV now has 10.4 million (https://9to5google.com/2026/12/10/youtube-tv-now-has-over-10-million-subscribers-despite-price-hikes/) US subscribers, nearly twice its nearest internet TV rival, DirecTV, Parks Associates estimates
-
-People are spending longer on X this year, while time on most other apps flatlines or falls (https://sherwood.news/snacks/newsletters/delulus-of-grandeur/)…
-
-Time spent per US daily user in 2026, by platform [Credit: Chartr/Apptopia]
-
-X users in the US now spend almost 30% more time in the app each day than they did in January
-
-TikTok went the other way, down to just over 80% of its January level
-
-Instagram, YouTube and Reddit ended the year roughly where they started, with Snapchat slipping a little
+Here are the fastest-growing (https://www.netinfluencer.com/the-20-fastest-growing-us-instagram-accounts-of-2026/) US Instagram accounts this year.
 
 __________
 
-Also charts this week:
+Also charted this week:
 
-SOCIAL NEWS: News consumption by social platform: charted (https://www.threads.com/share/Br5lT-FV-Q)
+REGRETS, I'VE HAD A FEW: Instagram, TikTok, and Facebook rank high for scrolling regret (https://www.socialmediatoday.com/news/algorithmic-feeds-fuel-regret-among-us-social-media-users/877173/)
 
-INSTAGROWTH: Instagram’s US growth: charted (https://www.threads.com/share/EDJ-l2_Kr)
+CITED: Google’s AI engines are more likely to cite less-viewed YouTube videos (https://searchengineland.com/youtube-videos-cited-google-ai-views-report-504290) than ChatGPT
 
-PINNING GROWTH: Pinterest’s daily users grew 69% (https://www.threads.com/share/Gay3_dERE) in four years, just ahead of Reddit
+YOU’VE GOT TO SHOW UP: Posting more got brands up to 49% more weekly impressions (https://vistasocial.com/insights/social-media-trends)
 
-TikTok’s new US owners have only paid $2.5bn of the reported $10bn fee for the deal so far, with the rest due in instalments over the next three years. 
+CREATING CLICKS: Creator-made YouTube Shorts ads get 20% more clicks per impression (https://www.netinfluencer.com/creator-shorts-earn-20-percent-higher-click-through-rates-than-brand-ads-report-finds/)
 
-Nobody will say what the money is for (shocker).
+Meta has refused to strike deals with Australian publishers, under Australia’s News Bargaining Incentive. It prefers to pay the news levy instead.
 
-Scoop: TikTok investors haven't yet paid $10 billion to the U.S. government
+This should be a surprise to no-one: these ‘make platforms pay for linking to news’ things always end badly for publishers.
 
-Axios • Dan Primack
+Blow to Labor’s news media plan as Meta refuses to strike deals with Australian publishers
 
- (https://www.axios.com/2026/12/10/tiktok-trump-oracle-silver-lake)
+the Guardian
+
+ (https://www.theguardian.com/media/2026/dec/13/meta-refuses-news-media-bargaining-deals-australian-publishers-advertising-levy-labor)
 
 __________
 
 Also spotted this week…
 
-The UK’s Ofcom says it opened 15 Online Safety Act investigations in 2026. [Ofcom (https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/an-update-on-industry-compliance-with-the-online-safety-act-in-2026)]
+Florida’s attorney general has subpoenaed Meta over allegations Muse accessed private messages without permission. [The Verge (https://www.theverge.com/news/1056117/florida-subpoenaed-meta-about-muse)]
 
-California is asking a federal judge to let its social media warning-label law take effect. [MediaPost (https://www.mediapost.com/publications/article/419893/california-defends-warning-labels-for-social-media.html)]
+MrBeast’s WatchTime Studios is giving emerging creators production, strategy and promotional support. [The Hollywood Reporter (https://www.hollywoodreporter.com/business/digital/mrbeast-beast-new-venture-watchtime-studios-creators-1236775930/)]
 
-TikTok removed some posts after Senegalese police said they encouraged dangerous sea crossings. [Investing.com (https://www.investing.com/news/world-news/exclusivetiktok-removes-some-migrant-boat-content-in-response-to-senegal-complaint-5066833)]
+Substack is exploring bundles of paid newsletters, including ones publishers could build with other creators. [Net Influencer (https://www.netinfluencer.com/substack-subscription-bundles-hamish-mckenzie/)]
 
-MrBeast’s clipping marketplace has moved its payments to Whop. [Net Influencer (https://www.netinfluencer.com/mrbeasts-vyro-moves-clipper-deposits-kyc-and-payouts-onto-whops-payments-api/)]
+France’s competition watchdog has fined Meta €275m for abusing its position in online advertising. [Reuters $$$ (https://www.reuters.com/legal/litigation/french-competition-watchdog-fines-meta-275-million-abusing-position-online-ad-2026-12-15/)]
 
-Meta is training staff at more than 150 US organisations that work with older adults to spot scams. [Social Media Today (https://www.socialmediatoday.com/news/meta-launches-new-initiatives-to-combat-scam-activity/876890/)]
+The European Commission says France can move ahead with its proposed under-15 social media ban bill while EU-wide rules are still being negotiated. [Politico (https://www.politico.eu/article/brussels-says-france-can-press-ahead-with-under-15-social-media-bill/)]
 
-Google and Samsung’s $395 Gemini glasses are on sale in the US and South Korea, taking on Ray-Ban Meta. [Bloomberg (https://www.bloomberg.com/news/features/2026-12-10/google-smart-glasses-review-worthy-ray-ban-meta-rival-but-still-controversial)]
+Instagram appears to be planning to launch its standalone app for Instagram DMs in the European Economic Area and India. [@oncescuradu (https://www.threads.com/share/Dy_4xgpgd)]
 
-Meta says it will stop asking officials to sign NDAs for its data-centre projects. [NYT (https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html)]
+YouTube has been sued over how much creators get from Super Chats bought on iPhone. [Tubefilter (https://www.tubefilter.com/2026/12/13/youtube-lawsuit-super-chat-apple-fees/)]
 
-TikTok has turned Don Toliver’s album launch into an in-app fan challenge. [TikTok (https://newsroom.tiktok.com/don-toliver-and-tiktok-celebrate-the-release-of-new-album-nitrous-with-exclusive-in-app-fan-experience?lang=en)]
+Two US senators want to know if TikTok knew $300m from its child privacy settlement (https://ppc.land/tiktoks-300m-child-privacy-payment-faces-senators-probe-over-trump-arch/) went towards Trump’s arch. [PPC Land (https://ppc.land/tiktoks-300m-child-privacy-payment-faces-senators-probe-over-trump-arch/)]
+
+A family has filed the first known wrongful-death lawsuit (https://www.wsj.com/tech/ai/grok-lawsuit-sports-betting-suicide-aa135c9d) involving Grok, alleging the chatbot encouraged a man’s sports betting before his death. [WSJ $$$ (https://www.wsj.com/tech/ai/grok-lawsuit-sports-betting-suicide-aa135c9d)]
+
+Meta Quest is getting 20+ Peacock films in 3D, including Jurassic Park and Shrek. [Engadget (https://www.engadget.com/2348801/meta-quest-headsets-3d-movies-peacock/)]
+
+Big week for Zuck: baby Leo has arrived (https://www.theverge.com/news/1058743/mark-zuckerberg-and-priscilla-chan-have-welcomed-their-fourth-child) (congrats!), and he’s overtaken Larry Page (https://thenextweb.com/news/mark-zuckerberg-third-richest-larry-page-forbes) as the world’s third-richest person, at $243bn. [The Verge (https://www.theverge.com/news/1058743/mark-zuckerberg-and-priscilla-chan-have-welcomed-their-fourth-child) / TNW (https://thenextweb.com/news/mark-zuckerberg-third-richest-larry-page-forbes)]
+
+Reddit says its Google data deal is entering a final 120-day period, and Google will keep paying until then. [Reddit (https://redditinc.com/news/data-licensing-update)]
+
+A bipartisan US bill, the REVEAL Act, would make social platforms give users a tool to check whether images, video and audio were made or edited with AI. It’s only a bill for now. [House.gov (https://troycarter.house.gov/media/press-releases/representatives-carter-dingell-moylan-introduce-reveal-act-mandate-disclosure)]
 
 New features and tests:
 
-Facebook appears to have reduced the creator payout minimum to $10, down from $25. [@jonahmanzano (https://www.threads.com/@jonahmanzano/post/DguoAo9k4AX)]
+WhatsApp’s shared chat themes now work in group chats too, and are rolling out on iOS. [The Verge (https://www.theverge.com/tech/1058984/whatsapp-group-messages-now-have-shared-chat-themes)]
 
-Meta AI is now in Facebook Search for users in the EU. [@oncescuradu (https://www.threads.com/@oncescuradu/post/DgiQmSiDUYM)]
+WhatsApp is testing a redesigned Status viewers list, with horizontal preview cards and the Facebook and Instagram cross-post buttons moved. [@saadhjawwadh (https://www.threads.com/@saadhjawwadh/post/DhDc8FSGNKk)]
 
-YouTube’s AI custom feeds are now rolling out to Premium users in the EU on iOS. [@oncescuradu (https://www.threads.com/@oncescuradu/post/Dgvsb1xJZtO)]
+Instagram now shows a Glasses shortcut on the ‘Add to Story’ screen. [@jonahmanzano (https://www.threads.com/share/FCtUB62jA)]
 
-YouTube is switching to a narrower font, YouTube Marquee, for video titles and channel pages. [9to5Google (https://9to5google.com/2026/12/10/youtube-just-made-a-substantial-font-change-on-desktop-and-mobile/)]
+Instagram Notes has five new themes, including a disco ball, a 1% battery and a sleepy bubble. [@jonahmanzano (https://www.threads.com/@jonahmanzano/post/DhFkE8Qktqy)]
 
-YouTube is starting to show up on Android Auto, after support was announced earlier this year. [9to5Google (https://9to5google.com/2026/12/04/youtube-finally-begins-rolling-out-for-android-auto/)]
+Threads now lets you open notifications in a side panel on desktop. [@oncescuradu (https://www.threads.com/@oncescuradu/post/Dg_HU1Ypbp2)]
 
-YouTube is trying another Home feed look on Android, with coloured tabs and more. [Android Authority (https://www.androidauthority.com/youtube-mobile-december-redesign-test-3743819/)]
+YouTube’s Likeness Detection can now add your speaking voice, to help catch AI voice impersonations. [@jonahmanzano (https://www.threads.com/@jonahmanzano/post/Dg-F0hYknBT)]
 
-YouTube now supports 3D video uploads straight from your iPhone. [9to5Google (https://9to5google.com/2026/12/09/youtube-3d-video-iphone-apple-vision-pro/)]
+TikTok has enabled a ‘Search this image’ feature for users in the EU. [@oncescuradu (https://www.threads.com/@oncescuradu/post/DhArFGyjTeW)]
 
-YouTube has expanded Likeness Detection signup to mobile. [YouTube (https://www.youtube.com/shorts/YQLiELVJISQ)]
+TikTok appears to be simplifying LIVE customisation, bringing templates, headlines, boards, backgrounds and dual camera options together. [@jonahmanzano (https://www.threads.com/@jonahmanzano/post/DhAtdVVknc4)]
 
-YouTube Premium members can now swap in one of seven new app icons, including a retro TV and the classic logo. [9to5Google (https://9to5google.com/2026/12/10/youtube-premium-app-icons-rolling-out/)]
+TikTok is adding a new ‘AI Engagement Information’ data collection category for EU users from 14 January. [@oncescuradu (https://www.threads.com/@oncescuradu/post/DhAjJSHJfWZ)]
 
-Meta is showing a ‘Very responsive’ label on some Instagram ads. [@oncescuradu (https://www.threads.com/@oncescuradu/post/DgpreKwDfO6)]
+Who’s behind those AI-slop, fake celebrity news accounts on social media? And why do they do it?
 
-Instagram has added a Glasses shortcut to the Add to story screen, for quicker access to Spin view, Slow motion and Multi-cam. [@jonahmanzano (https://www.threads.com/@jonahmanzano/post/DghrT8dE0hu)]
+Wired found two Nigerian students on the celebrity slop grift…
 
-Instagram is now promoting Series, its serialised shows, in the ‘For you’ feed. [@oncescuradu (https://www.threads.com/@oncescuradu/post/DgySM-0jHDi)]
+These AI Slop Grifters Are Posting Fake Celeb Gossip—and People Are Falling for It
 
-Threads has added an accent colour setting for its main app buttons. [@oncescuradu (https://www.threads.com/@oncescuradu/post/DgiNOJkDR-H)]
+WIRED • Ej Dickson
 
-Muse for Small Business is now available in Australia, with Xero, HubSpot and Hootsuite among its connectors. [Meta (https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/)]
-
-WhatsApp group descriptions are getting links, lists and proper formatting. [WABetaInfo (https://wabetainfo.com/whatsapp-is-rolling-out-rich-group-descriptions-on-android/)]
-
-TikTok has Marvel-themed DM bubbles, including X-Men, Doom and Wakanda, under ‘Select bubble style’. [@jonahmanzano (https://www.threads.com/@jonahmanzano/post/DgzieraE2Ff)]
-
-TikTok is widely rolling out background photos for profiles. [@oncescuradu (https://www.threads.com/@oncescuradu/post/DgvK8GvFjbk)]
-
-Twitch has launched a piñata that viewers can smash in chat to unlock a limited-time emote. [Twitch (https://blog.twitch.tv/en/2026/12/07/pinatas-are-live-time-to-take-a-swing/)]
-
-What are social media people actually paid in 2026? 
-
-Rachel Karten’s Link in Bio salary survey, built from more than 1,300 responses, breaks it down by role, company size and experience. 
-
-Entry-level pay has dipped, and the gender pay gap has shrunk, but it’s still there. 
-
-Worth a read before your next pay review.
-
-Here's how much money Social Media Managers are making
-
-See the results from the 2026 Social Media Salary Survey.
-
-www.linkinbio.news
-
- (https://www.linkinbio.news/p/2026-social-media-salary-survey-data)
+ (https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/)
 
 __________
 
 Also worth a read:
 
-Publishers will build creator armies to keep subscribers renewing (https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/), predicts Ryan Kellett
+The Meta executive who has to make Zuckerberg’s huge AI bets add up (https://www.wsj.com/tech/susan-li-meta-8737f02e)
 
-Don’t go near MrBeast if you value your freedom! 
+Creator marketing’s 2026 report card: The hits, the misses, and how brands should play 2027 (https://www.emarketer.com/content/creator-marketing-s-2026-report-card--hits--misses--how-brands-should-play-2027)
 
-The man has kept contestants locked in challenges for a total of 23 years!
+6 social media trends for 2027, backed by data and experts in the field (https://sproutsocial.com/insights/social-media-trends/)
 
-According to a New Zealand podcaster who analysed MrBeast challenges on YouTube, they added up to 8,450 participant-days spent in confinement, isolation or shorter holds.
+Brits are done with dating. Well, the word, anyway.
 
-That adds up to more than 23 years across all the contestants. 🤯
+UK Google searches for “dating” hit an all-time low this year. But “IRL dating” hit a record high (https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/year-in-search-2026-uk-irl-dating-trends/) in August, and searches for “run club” hit an all-time high too.
 
-A Creator Tracked How Often MrBeast Holds People in Captivity—It’s a Lot
+Searches for “singles” hit a 20-year high, up 50% on last year, led by ski trips and sailing holidays for singles. “Singles run club london” was a breakout search.
 
-WIRED • Miles Klee
+Move over Tinder, it turns out the best dating app in 2026 is a pair of trainers…
 
- (https://www.wired.com/story/a-creator-tracked-how-often-mrbeast-holds-people-in-captivity-its-a-lot/)
+How the UK searched for love IRL in 2026
 
-That’s a wrap for this week, folks.
+Google
 
-As promised, here are two AI prompts to try before you write your next post. Steal them 👇
+ (https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/year-in-search-2026-uk-irl-dating-trends/)
 
-__________
+That’s a wrap on 2026, folks.
 
-1. Find what’s worth doing again 📊
+A massive thank you for reading Geekout this year. Whether you open it every Friday, skim it on the train or just scroll straight to the memes, you’re the reason I keep doing this.
 
-What it does: AI digs through your analytics, finds comparable hits and misses, and gives you one idea to test. You still make the post.
+Before I go: last week I had such a good night at the much-hyped Tyson Fury vs AJ fight in Cardiff, despite the main event turning into a hug-fest.
 
-Why it’s useful: Your biggest post might have ridden a news cycle. A pattern that shows up twice is a better place to start.
+I shared some highlights of the night from our seats on my Instagram (https://www.instagram.com/s/aGlnaGxpZ2h0OjE4MTE2ODg5NzQwMjIyNDE3?bqrl=MTBjZmdqOXFyNTc3Zg%3D%3D).
 
-Set up first: Use an AI with browser access to your signed-in analytics, or a supported analytics connection. No access? Upload an export with post links or captions. Start with one account and one goal.
+Quick bit of housekeeping:
 
-📋 COPY THIS PROMPT
+Geekout is taking a short break for Christmas and will be back in your inbox on Friday 8 January 2027.
 
-Review the last 90 days of analytics for [account] on [platform]. My goal is [reach, replies, saves or clicks]. Pick the best available metric and say why. Find six strong posts and six ordinary ones yourself. Compare similar topics, formats and time since posting. Keep paid and organic separate. Where possible, compare actions per 1,000 views or impressions. Open the posts and check what people saw first. Show me two patterns, link to the examples and tell me what else could explain the result. Suggest one thing for me to test. Flag missing data. Don’t write or publish a post.
+Have a brilliant Christmas, and see you all back here in 2027.
 
-2. Let your comments pick the brief 💬
 
-What it does: AI finds the questions people keep asking across different posts and turns one into a brief for you.
+Gif by SkyTV on Giphy
 
-Why it’s useful: The loudest comment can send you down a rabbit hole. A question that keeps coming up tells you what your audience still wants answered.
-
-Set up first: Give your AI browser access to your own comments, or paste a sample from several posts. Leave out private messages and personal details.
-
-📋 COPY THIS PROMPT
-
-Read comments on my recent posts about [topic]. Find questions different people asked across different posts, even if they phrased them differently. Ignore spam and don’t count a pile-on as demand. Show three short, anonymised examples and link me to the posts. Pick one question worth answering and give me a brief: what people want to know, what to check and what to show them. Don’t draft the post or reply to anyone.
-
-Heading off for Fight Night 🥊
-
-Wish me luck getting home from Cardiff Central. 
-
-Look out for Sarah if you are watching Netflix tonight. 
-
-I’d imagine she will look something like this… 🫣
+Goodbye, geeks! 👋
 
 
 
-Goodbye, geeks!
+P.S. This newsletter is edited by Martin SFP Bryant (https://www.linkedin.com/in/martinjbryant/)
 
-
-P.S. This newsletter is edited by Martin SFP Bryant  (https://www.linkedin.com/in/martinjbryant/)
+Enjoyed reading Geekout? ☕
+I spend about 3 days on every issue, digging, testing and writing it myself. No investors, no paywall. If it's helped you this week, a coffee genuinely makes my day and keeps Geekout free.
+£3 (https://geekout.mattnavarra.com/contributions?amount=3)
+£5 (https://geekout.mattnavarra.com/contributions?amount=5)
+£10 (https://geekout.mattnavarra.com/contributions?amount=10)
+£25 (https://geekout.mattnavarra.com/contributions?amount=25)
+Other amount (https://geekout.mattnavarra.com/contributions)
+Join 21 readers who have tipped
 
 Reply
 Newest first
@@ -790,6 +725,14 @@ Login or Subscribe to participate
 KEEP READING
 
 More from Geekout
+
+DEC 11, 2026
+
+The UK sets a date to kick under-16s off social media
+
+Plus: Australia hands TikTok the first fine under its teen ban
+
+ (https://geekout.mattnavarra.com/p/uk-social-media-ban-under-16s-start-date-apps)
 
 DEC 4, 2026
 
@@ -806,14 +749,6 @@ Meta’s AI is ready to shop. UK regulators have questions.
 Plus: How a deleted Downing Street TikTok made it to Prime Minister’s Questions.
 
  (https://geekout.mattnavarra.com/p/meta-s-muse-shopping-spree-is-giving-watchdogs-the-jitters)
-
-NOV 20, 2026
-
-Everyone Went to Vice City. Instagram Went Back to 2017
-
-Plus Meta builds a prediction market with no money, Muse's charm costs $300 and Toblerone wins GTA VI
-
- (https://geekout.mattnavarra.com/p/instagram-direct-meta-takes-muse-charm-price-gta-vi)
 
 Browse by topic: Meta (https://geekout.mattnavarra.com/t/meta)  ·  Instagram (https://geekout.mattnavarra.com/t/instagram)  ·  TikTok (https://geekout.mattnavarra.com/t/tiktok)  ·  X (https://geekout.mattnavarra.com/t/x)  ·  LinkedIn (https://geekout.mattnavarra.com/t/linkedin)  ·  YouTube (https://geekout.mattnavarra.com/t/youtube)  ·  Threads (https://geekout.mattnavarra.com/t/threads)  ·  AI (https://geekout.mattnavarra.com/t/ai)  ·  Creator economy (https://geekout.mattnavarra.com/t/creator-economy)
 
