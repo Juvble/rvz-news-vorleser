@@ -1,7 +1,7 @@
 # Creator Marketing vs. TV Advertising: Are Creators Undervalued?
 
 Quelle: https://lindseygamble.beehiiv.com/p/creators-are-more-than-an-alternative-to-traditional-media
-Gelesen: 20.12. 14:37 (Berlin), 13506 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
+Gelesen: 20.12. 14:41 (Berlin), 13518 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
 
 ---
 
@@ -151,44 +151,44 @@ Login or Subscribe to participate
 
 Keep Reading
 
-Aug 3, 2026
+Aug 17, 2026
 
 •
 
-4 min read
+5 min read
 
-Could a College Degree Help You Become a Influencer? 🎓
+TikTok Creators Are Coming to Disney+ 🎬
 
-ASU is the latest higher education institution to embrace the creator economy with the launch of a new Content Creation major.
+Creators will be able to access Disney IP and potentially have their TikTok videos featured in Disney+’s Verts feed.
 
 Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/could-a-college-degree-help-you-become-a-influencer)
+ (https://lindseygamble.beehiiv.com/p/tiktok-creators-are-coming-to-disney)
 
-Jun 16, 2026
+Oct 1, 2026
 
 •
 
-6 min read
+5 min read
 
-LinkedIn Finally Has a Creator Marketplace 💼
+ Best Buy Goes to TikTok Shop 📦
 
-Why the LinkedIn Creator Marketplace will accelerate B2B creator marketing. 
+Best Buy will become the latest major brand to debut on TikTok Shop. 
 
 Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/linkedin-finally-has-a-creator-marketplace)
+ (https://lindseygamble.beehiiv.com/p/best-buy-goes-to-tiktok-shop)
 
-May 19, 2026
+Nov 16, 2026
 
 •
 
-6 min read
+5 min read
 
-Streaming Is Going TikTok 📲
+Why Media Giants Are Betting Bigger on Creators and Sports 📺 
 
-Netflix, Prime Video, Disney+, Peacock, and more are adopting TikTok-like video feeds in their apps — why and what comes next.
+Creator content spending is outpacing traditional entertainment. Plus, TikTok takes on Amazon Prime, Facebook offers creator bonuses, and more.  
 
 Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/streaming-is-going-tiktok)
+ (https://lindseygamble.beehiiv.com/p/why-media-giants-are-betting-bigger-on-creators-and-sports)
 View more
  (https://lindseygamble.beehiiv.com/archive)
 Lindsey Gamble's Newsletter

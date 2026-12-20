@@ -1,4 +1,4 @@
-# RVZ Vorleser – 20.12.2026, 14:37 Uhr (Berlin)
+# RVZ Vorleser – 20.12.2026, 14:41 Uhr (Berlin)
 
 Alle Quellen wurden vollständig gelesen (kein 40.000-Zeichen-Limit, Seiten mit echtem Browser).
 „neu“ = erstmals gesehen und jünger als 48 Std. · „48h“ = stand schon im letzten Lauf, ist aber noch jünger als 48 Std. (Sicherheits-Überlappung) · „nachtrag“ = erstmals gesehen, älter als 48 Std. · „seite“ = neuer Link auf der Webseite (Datum steht im Artikel)
@@ -8,79 +8,88 @@ Bei breiten Quellen (filter) stehen nur Einträge zu den abgedeckten Plattformen
 
 | Quelle | Liste | Status | Verlauf (7 Läufe) | Neuester Eintrag | Neu | Hinweis |
 |---|---|---|---|---|---|---|
-| Social Media Today (Hauptfeed) | A | ❄️ | ✅ ✅ ✅ ✅ ✅ ❄️ ❄️ | 18.12. 00:22 | 0 | seit über 48 Std. nichts Neues (letztes: 18.12. 00:22) |
-| Social Media Today (Instagram-Feed) | A | 💤 | ✅ 💤 ✅ ✅ 💤 💤 💤 | 17.12. 03:21 | 0 |  |
-| Social Media Today (TikTok-Feed) | A | 💤 | ✅ ✅ 💤 ✅ ✅ 💤 💤 | 18.12. 00:13 | 0 |  |
-| Social Media Today (Startseite) | A | ❄️ | ✅ ✅ ✅ ✅ 💤 💤 ❄️ | – | 0 | seit über 48 Std. nichts Neues (letztes: 18.12. 08:26) |
+| Social Media Today (Hauptfeed) | A | ❄️ | ✅ ✅ ✅ ✅ ❄️ ❄️ ❄️ | 18.12. 00:22 | 0 | seit über 48 Std. nichts Neues (letztes: 18.12. 00:22) |
+| Social Media Today (Instagram-Feed) | A | 💤 | 💤 ✅ ✅ 💤 💤 💤 💤 | 17.12. 03:21 | 0 |  |
+| Social Media Today (TikTok-Feed) | A | 💤 | ✅ 💤 ✅ ✅ 💤 💤 💤 | 18.12. 00:13 | 0 |  |
+| Social Media Today (Startseite) | A | ❄️ | ✅ ✅ ✅ 💤 💤 ❄️ ❄️ | – | 0 | seit über 48 Std. nichts Neues (letztes: 18.12. 08:26) |
 | Instagram Blog | A | 💤 | 💤 💤 💤 💤 💤 💤 💤 | – | 0 |  |
-| TikTok Newsroom (US) | A | 💤 | ✅ 💤 💤 ✅ 💤 💤 💤 | – | 0 |  |
+| TikTok Newsroom (US) | A | 💤 | 💤 💤 ✅ 💤 💤 💤 💤 | – | 0 |  |
 | TikTok Newsroom (Bing-News-Feed) | A | ✅ | ✅ ✅ ✅ ✅ ✅ ✅ ✅ | 16.12. 17:00 | 4 |  |
-| The Verge | A | ✅ | ✅ ✅ ✅ ✅ ✅ ✅ ✅ | 20.12. 14:00 | 0 (2 andere Themen) |  |
-| t3n | A | ✅ | ✅ ✅ ✅ ✅ ✅ ✅ ✅ | 20.12. 13:20 | 1 (6 andere Themen) |  |
-| Meta Newsroom | B | ✅ | 💤 ✅ ✅ ✅ ✅ ✅ ✅ | 18.12. 21:00 | 1 (davon 1 schon im letzten Lauf) |  |
+| The Verge | A | 💤 | ✅ ✅ ✅ ✅ ✅ ✅ 💤 | 20.12. 14:00 | 0 |  |
+| t3n | A | ✅ | ✅ ✅ ✅ ✅ ✅ ✅ ✅ | 20.12. 13:20 | 1 (davon 1 schon im letzten Lauf) |  |
+| Meta Newsroom | B | ✅ | ✅ ✅ ✅ ✅ ✅ ✅ ✅ | 18.12. 21:00 | 1 (davon 1 schon im letzten Lauf) |  |
 | Meta for Business News | B | 💤 | 💤 💤 💤 💤 💤 💤 💤 | – | 0 |  |
 | WhatsApp Blog | B | 💤 | 💤 💤 💤 💤 💤 💤 💤 | – | 0 |  |
-| WABetaInfo | B | 💤 | ✅ ✅ ✅ ✅ ✅ ✅ 💤 | – | 0 | Feed: Feed leer oder kein Feed (Inhalt ist evtl. eine normale Webseite); Feed ausgefallen, Seite als Ersatz gelesen |
+| WABetaInfo | B | ✅ | ✅ ✅ ✅ ✅ ✅ 💤 ✅ | 20.12. 01:00 | 2 (davon 2 schon im letzten Lauf) |  |
 | TikTok for Business Blog | B | 💤 | 💤 💤 💤 💤 💤 💤 💤 | – | 0 |  |
-| YouTube Official Blog | B | 💤 | ❄️ ✅ ✅ ✅ ✅ 💤 💤 | 17.12. 20:00 | 0 |  |
-| YouTube Creator Insider (Kanal-Feed) | B | ✅ | ✅ 🚫 ✅ ✅ ✅ 🚫 ✅ | 18.12. 19:42 | 3 (davon 3 schon im letzten Lauf) |  |
+| YouTube Official Blog | B | 💤 | ✅ ✅ ✅ ✅ 💤 💤 💤 | 17.12. 20:00 | 0 |  |
+| YouTube Creator Insider (Kanal-Feed) | B | ✅ | 🚫 ✅ ✅ ✅ 🚫 ✅ ✅ | 18.12. 19:42 | 3 (davon 3 schon im letzten Lauf) |  |
 | Tubefilter | B | ✅ | ✅ ✅ ✅ ✅ ✅ ✅ ✅ | 19.12. 02:09 | 5 (davon 5 schon im letzten Lauf) |  |
-| TechCrunch (Social) | B | 💤 | ✅ 💤 💤 ✅ ✅ 💤 💤 | 17.12. 16:14 | 0 |  |
+| TechCrunch (Social) | B | 💤 | 💤 💤 ✅ ✅ 💤 💤 💤 | 17.12. 16:14 | 0 |  |
 | Search Engine Roundtable | B | ✅ | ✅ ✅ ✅ ✅ ✅ ✅ ✅ | 18.12. 17:45 | 4 (davon 4 schon im letzten Lauf) |  |
-| onlinemarketing.de (Social Media) | B | ❄️ | ✅ ✅ ✅ ✅ ✅ ✅ ❄️ | 18.12. 10:25 | 0 | seit über 48 Std. nichts Neues (letztes: 18.12. 10:25) |
-| Dr. Web | B | ✅ | ✅ ✅ ✅ ✅ ✅ ✅ ✅ | 20.12. 13:32 | 2 (16 andere Themen, davon 2 schon im letzten Lauf) |  |
-| AllSocial | B | 💤 | 💤 💤 💤 ✅ ✅ 💤 💤 | 17.12. 11:44 | 0 |  |
-| OMR | B | 💤 | ✅ ✅ ✅ 💤 ✅ 💤 💤 | – | 0 |  |
-| Social Media Watchblog | B | 💤 | 💤 🚫 ✅ ✅ ✅ 💤 💤 | 17.12. 13:17 | 0 |  |
-| WERSM | B | 🚫 | 💤 💤 ✅ ✅ ✅ ✅ 🚫 | – | 0 | Feed: Feed leer oder kein Feed (Inhalt ist evtl. eine normale Webseite) |
-| Geekout by Matt Navarra | B | 💤 | 💤 💤 💤 💤 ✅ 💤 💤 | – | 0 |  |
+| onlinemarketing.de (Social Media) | B | ❄️ | ✅ ✅ ✅ ✅ ✅ ❄️ ❄️ | 18.12. 10:25 | 0 | seit über 48 Std. nichts Neues (letztes: 18.12. 10:25) |
+| Dr. Web | B | ✅ | ✅ ✅ ✅ ✅ ✅ ✅ ✅ | 20.12. 13:32 | 2 (davon 2 schon im letzten Lauf) |  |
+| AllSocial | B | 💤 | 💤 💤 ✅ ✅ 💤 💤 💤 | 17.12. 11:44 | 0 |  |
+| OMR | B | 💤 | ✅ ✅ 💤 ✅ 💤 💤 💤 | – | 0 |  |
+| Social Media Watchblog | B | 💤 | 🚫 ✅ ✅ ✅ 💤 💤 💤 | 17.12. 13:17 | 0 |  |
+| WERSM | B | ✅ | 💤 ✅ ✅ ✅ ✅ 🚫 ✅ | 20.12. 00:33 | 3 (davon 3 schon im letzten Lauf) |  |
+| Geekout by Matt Navarra | B | 💤 | 💤 💤 💤 ✅ 💤 💤 💤 | – | 0 |  |
 | Lindsey Gamble Newsletter | B | 💤 | 💤 💤 💤 💤 💤 💤 💤 | – | 0 |  |
-| Spotify Newsroom | C | ✅ | 💤 ✅ ✅ ✅ ✅ ✅ ✅ | 18.12. 17:27 | 1 (davon 1 schon im letzten Lauf) |  |
+| Spotify Newsroom | C | ✅ | ✅ ✅ ✅ ✅ ✅ ✅ ✅ | 18.12. 17:27 | 1 (davon 1 schon im letzten Lauf) |  |
 | Apple Music for Artists | C | 💤 | 💤 💤 💤 💤 💤 💤 💤 | – | 0 |  |
-| Hypebot | C | 💤 | ✅ ✅ ✅ ✅ ✅ 💤 💤 | – | 0 |  |
+| Hypebot | C | 💤 | ✅ ✅ ✅ ✅ 💤 💤 💤 | – | 0 |  |
 | Music Business Worldwide | C | ✅ | ✅ ✅ ✅ ✅ ✅ ✅ ✅ | 18.12. 19:53 | 2 (davon 2 schon im letzten Lauf) |  |
-| RouteNote Blog | C | 💤 | ✅ ✅ ✅ ✅ ✅ ✅ 💤 | 18.12. 14:24 | 0 |  |
-| Sterling Sky Blog | C | 💤 | ✅ ✅ ✅ 💤 💤 💤 💤 | – | 0 | Feed: Feed leer oder kein Feed (Inhalt ist evtl. eine normale Webseite); Feed ausgefallen, Seite als Ersatz gelesen |
-| Near Media | C | 💤 | 💤 💤 💤 ✅ 💤 💤 💤 | – | 0 |  |
-| Search Engine Journal (Local Search) | C | 💤 | ✅ ✅ 💤 💤 💤 💤 💤 | 14.12. 15:30 | 0 |  |
-| Search Engine Journal (Hauptfeed) | C | ✅ | ✅ ✅ ✅ ✅ ✅ ✅ ✅ | 20.12. 14:04 | 0 (1 andere Themen) |  |
+| RouteNote Blog | C | 💤 | ✅ ✅ ✅ ✅ ✅ 💤 💤 | 18.12. 14:24 | 0 |  |
+| Sterling Sky Blog | C | 💤 | ✅ ✅ 💤 💤 💤 💤 💤 | 15.12. 06:00 | 0 |  |
+| Near Media | C | 💤 | 💤 💤 ✅ 💤 💤 💤 💤 | – | 0 |  |
+| Search Engine Journal (Local Search) | C | 💤 | ✅ 💤 💤 💤 💤 💤 💤 | 14.12. 15:30 | 0 |  |
+| Search Engine Journal (Hauptfeed) | C | 💤 | ✅ ✅ ✅ ✅ ✅ ✅ 💤 | 20.12. 14:04 | 0 |  |
 | Net Influencer | C | ✅ | ✅ ✅ ✅ ✅ ✅ ✅ ✅ | 18.12. 15:15 | 3 (davon 3 schon im letzten Lauf) | Seite: HTTP 403 |
 | 9to5Mac | C | ✅ | ✅ ✅ ✅ ✅ ✅ ✅ ✅ | 19.12. 23:11 | 2 (davon 2 schon im letzten Lauf) |  |
 | PPC Land | C | ✅ | ✅ ✅ ✅ ✅ ✅ ✅ ✅ | 19.12. 11:45 | 23 (davon 23 schon im letzten Lauf) |  |
-| Android Authority | C | ✅ | ✅ ✅ ✅ ✅ ✅ ✅ ✅ | 20.12. 13:00 | 0 (2 andere Themen) |  |
+| Android Authority | C | 💤 | ✅ ✅ ✅ ✅ ✅ ✅ 💤 | 20.12. 13:00 | 0 |  |
 | MacRumors | C | ✅ | ✅ ✅ ✅ ✅ ✅ ✅ ✅ | 19.12. 16:39 | 1 (davon 1 schon im letzten Lauf) |  |
 
 ## 2. Sofort-Warnungen (2 Läufe hintereinander ❄️ oder 🚫)
 
 - ⚠️ Social Media Today (Hauptfeed): ❄️ ❄️ – seit über 48 Std. nichts Neues (letztes: 18.12. 00:22)
+- ⚠️ Social Media Today (Startseite): ❄️ ❄️ – seit über 48 Std. nichts Neues (letztes: 18.12. 08:26)
+- ⚠️ onlinemarketing.de (Social Media): ❄️ ❄️ – seit über 48 Std. nichts Neues (letztes: 18.12. 10:25)
 
 ## 3. Komplett gespeicherte Texte
 
 - Geekout by Matt Navarra: [TikTok's €1.9bn EU Fine for Addictive Design, Explained](https://geekout.mattnavarra.com/p/tiktok-eu-fine-addictive-design) – 28743 Zeichen, gleiche Ausgabe wie letzter Lauf → Datei `seiten/geekout_neueste.md`
-- Lindsey Gamble Newsletter: [Creator Marketing vs. TV Advertising: Are Creators Undervalued?](https://lindseygamble.beehiiv.com/p/creators-are-more-than-an-alternative-to-traditional-media) – 10283 Zeichen, gleiche Ausgabe wie letzter Lauf → Datei `seiten/lindsey_gamble_neueste.md`
+- Lindsey Gamble Newsletter: [Creator Marketing vs. TV Advertising: Are Creators Undervalued?](https://lindseygamble.beehiiv.com/p/creators-are-more-than-an-alternative-to-traditional-media) – 10291 Zeichen, gleiche Ausgabe wie letzter Lauf → Datei `seiten/lindsey_gamble_neueste.md`
 
 ## 4. Neue Einträge je Quelle
 
 ### TikTok Newsroom (Bing-News-Feed)
 
-- [nachtrag] 16.12. 17:00 · **TikTok's response to the European Commission's Decision about our DSA Obligations** – http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27da59af4f4a258df848646fe1d772&url=https%3a%2f%2fnewsroom.tiktok.com%2ftiktoks-response-to-the-european-commissions-decision-about-our-dsa-obligations%3flang%3den-150&c=17736243307954581563&mkt=en-us
+- [nachtrag] 16.12. 17:00 · **TikTok's response to the European Commission's Decision about our DSA Obligations** – http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27db2de61f44f0a2bf86a2f64b4d5d&url=https%3a%2f%2fnewsroom.tiktok.com%2ftiktoks-response-to-the-european-commissions-decision-about-our-dsa-obligations%3flang%3den-150&c=17736243307954581563&mkt=en-us
   TikTok is the world's leading destination for short-form mobile videos. Our mission is to capture and present the world's creativity, knowledge, and moments that matter in everyday life. TikTok ...
-- [nachtrag] 16.12. 17:00 · **Tips & Tricks: Your Guide to a Little Extra Holiday Magic on TikTok** – http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27da59af4f4a258df848646fe1d772&url=https%3a%2f%2fnewsroom.tiktok.com%2ftips-tricks-your-guide-to-a-little-extra-holiday-magic-on-tiktok%3flang%3den&c=3961058759264351540&mkt=en-us
+- [nachtrag] 16.12. 17:00 · **Tips & Tricks: Your Guide to a Little Extra Holiday Magic on TikTok** – http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27db2de61f44f0a2bf86a2f64b4d5d&url=https%3a%2f%2fnewsroom.tiktok.com%2ftips-tricks-your-guide-to-a-little-extra-holiday-magic-on-tiktok%3flang%3den&c=3961058759264351540&mkt=en-us
   TikTok is the world's leading destination for short-form mobile videos. Our mission is to capture and present the world's creativity, knowledge, and moments that matter in everyday life. TikTok ...
-- [nachtrag] 16.12. 17:00 · **TikTok Announces Season Three of “TikTok In The Mix,” Presented by T-Mobile, Featuring Shenseea, Loud Luxury, Dasha and Eric Nam** – http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27da59af4f4a258df848646fe1d772&url=https%3a%2f%2fnewsroom.tiktok.com%2ftiktok-announces-season-three-of-tiktok-in-the-mix-presented-by-t-mobile-featuring-shenseea-loud-luxury-dasha-and-eric-nam%3flang%3den&c=12759196829324877255&mkt=en-us
+- [nachtrag] 16.12. 17:00 · **TikTok Announces Season Three of “TikTok In The Mix,” Presented by T-Mobile, Featuring Shenseea, Loud Luxury, Dasha and Eric Nam** – http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27db2de61f44f0a2bf86a2f64b4d5d&url=https%3a%2f%2fnewsroom.tiktok.com%2ftiktok-announces-season-three-of-tiktok-in-the-mix-presented-by-t-mobile-featuring-shenseea-loud-luxury-dasha-and-eric-nam%3flang%3den&c=12759196829324877255&mkt=en-us
   TikTok is the world's leading destination for short-form mobile videos. Our mission is to capture and present the world's creativity, knowledge, and moments that matter in everyday life. TikTok ...
-- [nachtrag] 13.12. 17:00 · **TikTok on Disney+ Launches With Creator Content Inspired by Marvel Studios' Avengers: Doomsday** – http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27da59af4f4a258df848646fe1d772&url=https%3a%2f%2fnewsroom.tiktok.com%2ftiktok-on-disney-launches-with-creator-content-inspired-by-marvel-studios-avengers-doomsday%3flang%3den&c=10476781267119820683&mkt=en-us
+- [nachtrag] 13.12. 17:00 · **TikTok on Disney+ Launches With Creator Content Inspired by Marvel Studios' Avengers: Doomsday** – http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27db2de61f44f0a2bf86a2f64b4d5d&url=https%3a%2f%2fnewsroom.tiktok.com%2ftiktok-on-disney-launches-with-creator-content-inspired-by-marvel-studios-avengers-doomsday%3flang%3den&c=10476781267119820683&mkt=en-us
   TikTok is the world's leading destination for short-form mobile videos. Our mission is to capture and present the world's creativity, knowledge, and moments that matter in everyday life. TikTok ...
 
 ### t3n
 
-- [neu] 20.12. 10:20 · **Über 70 Prozent Marktanteil für AWS, Azure und Google: Wie abhängig Europa beim Cloud-Geschäft tatsächlich ist** – https://t3n.de/news/digitale-souveraenitaet-europa-1778422/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed
+- [48h] 20.12. 10:20 · **Über 70 Prozent Marktanteil für AWS, Azure und Google: Wie abhängig Europa beim Cloud-Geschäft tatsächlich ist** – https://t3n.de/news/digitale-souveraenitaet-europa-1778422/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed
   Von Datenleaks bis zu nicht autorisierten Zahlungen: Die Risiken, die von KI-Agenten wie Muse oder Instinct ausgehen, sind enorm. Dieses Unternehmen zeigt, wie eine DSGVO-konforme Alternative aussehen könnte. weiterlesen auf t3n.de
 
 ### Meta Newsroom
 
 - [48h] 18.12. 21:00 · **Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future** – https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/
   This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more. Today, the power of personal superintelligence is …
+
+### WABetaInfo
+
+- [48h] 20.12. 01:00 · **WhatsApp introduces instant photos and videos on Android** – https://wabetainfo.com/whatsapp-introduces-instant-photos-and-videos-on-android/
+  WhatsApp is rolling out a feature that allows users in a few countries to share instant photos and videos. After choosing the chat where they want to send them, users can select a filter and send the Zap, the name WhatsApp uses for this feature. A Zap …
+- [48h] 19.12. 01:00 · **WhatsApp is rolling out a redesigned emoji keyboard on Android** – https://wabetainfo.com/whatsapp-is-rolling-out-a-redesigned-emoji-keyboard-on-android/
+  WhatsApp is bringing a more organized look to the emoji, GIF, and sticker keyboard. With the new design, WhatsApp is replacing the search button with a search bar, and users can now find the keyboard switcher at the bottom of the screen. The update makes the …
 
 ### YouTube Creator Insider (Kanal-Feed)
 
@@ -123,6 +132,15 @@ Bei breiten Quellen (filter) stehen nur Einträge zu den abgedeckten Plattformen
 - [48h] 19.12. 14:50 · **Meta will Werbung auf Instagram an Gespräche mit Muse anpassen** – https://www.drweb.de/meta-muse-gespraeche-werbung-instagram/
   Meta will Werbung auf Facebook und Instagram künftig auch an dem ausrichten, was Nutzer mit dem KI-Agenten Muse besprechen. Dafür bekommt Muse eine Anbindung namens „Interests“, die frühestens ab dem 31. März 2027 für personalisierte Anzeigen genutzt werden …
   → komplett gespeichert: `seiten/artikel/2026-12-20_drweb_4f12826e9f.md`
+
+### WERSM
+
+- [48h] 20.12. 00:33 · **Meta’s Muse Video 2 and Image 2 Put Creative Control in the Prompt** – https://wersm.com/meta-muse-video-image-2-creative-tools/
+  Meta’s Muse Video 2 and Image 2 add multi-scene clips, keyframe editing and new creative features across Instagram, Edits, WhatsApp and Messenger.
+- [48h] 20.12. 00:07 · **Spotify Makes Local Files Easier to Import and Share** – https://wersm.com/spotify-local-files-import-share-audio/
+  Spotify is simplifying Local Files imports and letting adults in select markets share eligible personal audio privately with up to 10 people.
+- [48h] 20.12. 00:03 · **TikTok and T-Mobile Bring In The Mix Back for Season Three** – https://wersm.com/tiktok-in-the-mix-season-three-t-mobile/
+  TikTok and T-Mobile have brought In The Mix back for season three, using artist interviews and fan-focused segments to build branded entertainment around music discovery.
 
 ### Spotify Newsroom
 
