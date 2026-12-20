@@ -445,7 +445,10 @@ def bearbeite(q: dict, zustand: dict, browser: Browser | None) -> dict:
     if q.get("feed") and not feed_ok and seite_ok and erg["status"] != "🆕":
         erg["hinweise"].append("Feed ausgefallen, Seite als Ersatz gelesen")
 
-    z["verlauf"] = (z["verlauf"] + [[JETZT.astimezone(BERLIN).strftime("%d.%m."), erg["status"]]])[-STATUS_VERLAUF:]
+    # Pro Tag nur EIN Eintrag im Verlauf (Testläufe am selben Tag ersetzen den Tageswert statt ihn zu verdoppeln)
+    heute = JETZT.astimezone(BERLIN).strftime("%d.%m.")
+    verlauf = [v for v in z["verlauf"] if v[0] != heute]
+    z["verlauf"] = (verlauf + [[heute, erg["status"]]])[-STATUS_VERLAUF:]
     erg["verlauf"] = z["verlauf"]
     # Gedächtnis klein halten: Links älter als 60 Tage vergessen
     grenze_vergessen = JETZT - timedelta(days=60)
