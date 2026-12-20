@@ -1,7 +1,7 @@
 # TikTok's €1.9bn EU Fine for Addictive Design, Explained
 
 Quelle: https://geekout.mattnavarra.com/p/tiktok-eu-fine-addictive-design
-Gelesen: 19.12. 08:12 (Berlin), 45245 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
+Gelesen: 20.12. 08:16 (Berlin), 45245 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
 
 ---
 

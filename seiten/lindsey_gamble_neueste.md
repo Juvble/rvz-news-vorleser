@@ -1,7 +1,7 @@
 # Creator Marketing vs. TV Advertising: Are Creators Undervalued?
 
 Quelle: https://lindseygamble.beehiiv.com/p/creators-are-more-than-an-alternative-to-traditional-media
-Gelesen: 19.12. 08:12 (Berlin), 13608 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
+Gelesen: 20.12. 08:16 (Berlin), 13527 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
 
 ---
 
@@ -151,32 +151,6 @@ Login or Subscribe to participate
 
 Keep Reading
 
-Jun 29, 2026
-
-•
-
-4 min read
-
-My First Cannes Lions: 5 Observations 🇫🇷
-
-Some thoughts from my first time at the Cannes Lions Festival of Creativity
-
-Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/my-first-cannes-lions-5-observations)
-
-Nov 16, 2026
-
-•
-
-5 min read
-
-Why Media Giants Are Betting Bigger on Creators and Sports 📺 
-
-Creator content spending is outpacing traditional entertainment. Plus, TikTok takes on Amazon Prime, Facebook offers creator bonuses, and more.  
-
-Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/why-media-giants-are-betting-bigger-on-creators-and-sports)
-
 Jun 1, 2026
 
 •
@@ -189,6 +163,32 @@ From face time with brands to networking and learning, a breakdown of what creat
 
 Lindsey Gamble
  (https://lindseygamble.beehiiv.com/p/why-cannes-is-becoming-a-must-attend-for-the-creator-economy)
+
+Nov 24, 2026
+
+•
+
+6 min read
+
+Where $116B in Creator Marketing Spend Is Going 💰
+
+Why paid media and content production are fueling creator economy growth.
+
+Lindsey Gamble
+ (https://lindseygamble.beehiiv.com/p/where-116b-in-creator-marketing-spend-is-going)
+
+Nov 3, 2026
+
+•
+
+4 min read
+
+Can Instagram Make Long-Form Video Work This Time? 🎬
+
+Instagram makes another attempt at long-form video with Features. 
+
+Lindsey Gamble
+ (https://lindseygamble.beehiiv.com/p/can-instagram-make-long-form-video-work-this-time)
 View more
  (https://lindseygamble.beehiiv.com/archive)
 Lindsey Gamble's Newsletter
