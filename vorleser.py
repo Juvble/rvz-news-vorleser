@@ -96,10 +96,22 @@ def aus_iso(s: str | None) -> datetime | None:
 # ------------------------------------------------------------------ Feeds
 
 def lies_feed(url: str) -> dict:
-    try:
-        r = requests.get(url, headers={"User-Agent": UA}, timeout=40)
-    except Exception as e:  # noqa: BLE001
-        return {"fehler": f"nicht erreichbar ({type(e).__name__})"}
+    # Bei vorübergehenden Fehlern (Server überlastet, Zeitüberschreitung) nach kurzer Pause erneut versuchen
+    r, letzter_fehler = None, ""
+    for versuch in range(3):
+        if versuch:
+            time.sleep(20 * versuch)
+        try:
+            r = requests.get(url, headers={"User-Agent": UA}, timeout=40)
+        except Exception as e:  # noqa: BLE001
+            r, letzter_fehler = None, f"nicht erreichbar ({type(e).__name__})"
+            continue
+        if r.status_code in (429, 500, 502, 503, 504, 520, 521, 522, 523, 524):
+            letzter_fehler = f"HTTP {r.status_code}"
+            continue
+        break
+    if r is None or r.status_code in (429, 500, 502, 503, 504, 520, 521, 522, 523, 524):
+        return {"fehler": f"{letzter_fehler} (3 Versuche)"}
     if r.status_code >= 400:
         return {"fehler": f"HTTP {r.status_code}"}
     f = feedparser.parse(r.content)
@@ -146,6 +158,15 @@ class Browser:
             self._pw.stop()
 
     def lies(self, url: str) -> dict:
+        erg = self._lies_einmal(url)
+        if "fehler" in erg and ("nicht ladbar" in erg["fehler"] or erg["fehler"].startswith("HTTP 5")):
+            time.sleep(20)
+            erg = self._lies_einmal(url)
+            if "fehler" in erg:
+                erg["fehler"] += " (2 Versuche)"
+        return erg
+
+    def _lies_einmal(self, url: str) -> dict:
         seite = self._ctx.new_page()
         try:
             antwort = seite.goto(url, wait_until="domcontentloaded", timeout=60000)
