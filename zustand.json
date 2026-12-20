@@ -66,10 +66,6 @@
   "letztes_neues": "2026-12-17T23:22:04+00:00",
   "verlauf": [
    [
-    "14.12.",
-    "✅"
-   ],
-   [
     "15.12.",
     "✅"
    ],
@@ -88,6 +84,10 @@
    [
     "19.12.",
     "✅"
+   ],
+   [
+    "20.12.",
+    "❄️"
    ],
    [
     "20.12.",
@@ -127,10 +127,6 @@
   "letztes_neues": "2026-12-17T02:21:08+00:00",
   "verlauf": [
    [
-    "14.12.",
-    "✅"
-   ],
-   [
     "15.12.",
     "✅"
    ],
@@ -148,6 +144,10 @@
    ],
    [
     "19.12.",
+    "💤"
+   ],
+   [
+    "20.12.",
     "💤"
    ],
    [
@@ -192,10 +192,6 @@
   "letztes_neues": "2026-12-17T23:13:24+00:00",
   "verlauf": [
    [
-    "14.12.",
-    "✅"
-   ],
-   [
     "15.12.",
     "✅"
    ],
@@ -214,6 +210,10 @@
    [
     "19.12.",
     "✅"
+   ],
+   [
+    "20.12.",
+    "💤"
    ],
    [
     "20.12.",
@@ -313,10 +313,6 @@
   "letztes_neues": "2026-12-18T07:26:51.303574+00:00",
   "verlauf": [
    [
-    "14.12.",
-    "✅"
-   ],
-   [
     "15.12.",
     "✅"
    ],
@@ -339,6 +335,10 @@
    [
     "20.12.",
     "💤"
+   ],
+   [
+    "20.12.",
+    "❄️"
    ]
   ],
   "seite_basis": true
@@ -363,10 +363,6 @@
   "letztes_neues": "2026-12-12T08:00:13.701186+00:00",
   "verlauf": [
    [
-    "14.12.",
-    "💤"
-   ],
-   [
     "15.12.",
     "💤"
    ],
@@ -384,6 +380,10 @@
    ],
    [
     "19.12.",
+    "💤"
+   ],
+   [
+    "20.12.",
     "💤"
    ],
    [
@@ -416,10 +416,6 @@
   "letztes_neues": "2026-12-18T07:26:51.303574+00:00",
   "verlauf": [
    [
-    "14.12.",
-    "💤"
-   ],
-   [
     "15.12.",
     "✅"
    ],
@@ -437,6 +433,10 @@
    ],
    [
     "19.12.",
+    "💤"
+   ],
+   [
+    "20.12.",
     "💤"
    ],
    [
@@ -709,14 +709,21 @@
    "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2780fcfb444a28869fa20ee9c240dc&url=https%3a%2f%2fnewsroom.tiktok.com%2ftiktok-and-fifa-team-up-for-fifa-womens-world-cup-brazil-2027%3flang%3den&c=15352194370179024096&mkt=en-us": "2026-12-20T07:16:43.144961+00:00",
    "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2780fcfb444a28869fa20ee9c240dc&url=https%3a%2f%2fnewsroom.tiktok.com%2fnew-ai-powered-tools-to-make-it-easier-to-create-and-share-on-tiktok%3flang%3den&c=12211711809286119870&mkt=en-us": "2026-12-20T07:16:43.144961+00:00",
    "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2780fcfb444a28869fa20ee9c240dc&url=https%3a%2f%2fnewsroom.tiktok.com%2fcreating-an-accessible-and-inclusive-tiktok%3flang%3den-150&c=1402018663055692498&mkt=en-us": "2026-12-20T07:16:43.144961+00:00",
-   "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2780fcfb444a28869fa20ee9c240dc&url=https%3a%2f%2fnewsroom.tiktok.com%2fhave-fun-be-smart-stay-safe%3flang%3den&c=1231223989840251650&mkt=en-us": "2026-12-20T07:16:43.144961+00:00"
+   "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2780fcfb444a28869fa20ee9c240dc&url=https%3a%2f%2fnewsroom.tiktok.com%2fhave-fun-be-smart-stay-safe%3flang%3den&c=1231223989840251650&mkt=en-us": "2026-12-20T07:16:43.144961+00:00",
+   "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27da59af4f4a258df848646fe1d772&url=https%3a%2f%2fnewsroom.tiktok.com%2ftiktoks-response-to-the-european-commissions-decision-about-our-dsa-obligations%3flang%3den-150&c=17736243307954581563&mkt=en-us": "2026-12-20T13:37:59.703518+00:00",
+   "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27da59af4f4a258df848646fe1d772&url=https%3a%2f%2fnewsroom.tiktok.com%2ftips-tricks-your-guide-to-a-little-extra-holiday-magic-on-tiktok%3flang%3den&c=3961058759264351540&mkt=en-us": "2026-12-20T13:37:59.703518+00:00",
+   "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27da59af4f4a258df848646fe1d772&url=https%3a%2f%2fnewsroom.tiktok.com%2ftiktok-announces-season-three-of-tiktok-in-the-mix-presented-by-t-mobile-featuring-shenseea-loud-luxury-dasha-and-eric-nam%3flang%3den&c=12759196829324877255&mkt=en-us": "2026-12-20T13:37:59.703518+00:00",
+   "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27da59af4f4a258df848646fe1d772&url=https%3a%2f%2fnewsroom.tiktok.com%2ftiktok-on-disney-launches-with-creator-content-inspired-by-marvel-studios-avengers-doomsday%3flang%3den&c=10476781267119820683&mkt=en-us": "2026-12-20T13:37:59.703518+00:00",
+   "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27da59af4f4a258df848646fe1d772&url=https%3a%2f%2fnewsroom.tiktok.com%2fhigh-growth-30-tiktok-reveals-for-the-first-time-the-30-most-outstanding-brands-of-the-year%3flang%3den-150&c=16343279015591046957&mkt=en-us": "2026-12-20T13:37:59.703518+00:00",
+   "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27da59af4f4a258df848646fe1d772&url=https%3a%2f%2fnewsroom.tiktok.com%2fttn-test%3flang%3den&c=16079482578803415174&mkt=en-us": "2026-12-20T13:37:59.703518+00:00",
+   "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27da59af4f4a258df848646fe1d772&url=https%3a%2f%2fnewsroom.tiktok.com%2ftiktok-and-fifa-team-up-for-fifa-womens-world-cup-brazil-2027%3flang%3den&c=15352194370179024096&mkt=en-us": "2026-12-20T13:37:59.703518+00:00",
+   "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27da59af4f4a258df848646fe1d772&url=https%3a%2f%2fnewsroom.tiktok.com%2fnewfronts-26-tiktok-unveils-new-high-impact-ad-solutions%3flang%3den&c=10319714148730221087&mkt=en-us": "2026-12-20T13:37:59.703518+00:00",
+   "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27da59af4f4a258df848646fe1d772&url=https%3a%2f%2fnewsroom.tiktok.com%2fnew-ai-powered-tools-to-make-it-easier-to-create-and-share-on-tiktok%3flang%3den&c=12211711809286119870&mkt=en-us": "2026-12-20T13:37:59.703518+00:00",
+   "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27da59af4f4a258df848646fe1d772&url=https%3a%2f%2fnewsroom.tiktok.com%2ftiktok-songs-of-the-summer%3flang%3den&c=4119726548238794177&mkt=en-us": "2026-12-20T13:37:59.703518+00:00",
+   "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27da59af4f4a258df848646fe1d772&url=https%3a%2f%2fnewsroom.tiktok.com%2fhow-tiktok-recommends-videos-for-you%3flang%3den&c=6596590791975275973&mkt=en-us": "2026-12-20T13:37:59.703518+00:00"
   },
   "letztes_neues": "2026-12-16T16:00:00+00:00",
   "verlauf": [
-   [
-    "14.12.",
-    "✅"
-   ],
    [
     "15.12.",
     "✅"
@@ -735,6 +742,10 @@
    ],
    [
     "19.12.",
+    "✅"
+   ],
+   [
+    "20.12.",
     "✅"
    ],
    [
@@ -896,14 +907,12 @@
    "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review": "2026-12-20T07:16:43.144961+00:00",
    "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games": "2026-12-20T07:16:43.144961+00:00",
    "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware": "2026-12-20T07:16:43.144961+00:00",
-   "https://www.theverge.com/tech/1059462/best-things-installer-2026": "2026-12-20T07:16:43.144961+00:00"
+   "https://www.theverge.com/tech/1059462/best-things-installer-2026": "2026-12-20T07:16:43.144961+00:00",
+   "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit": "2026-12-20T13:37:59.703518+00:00",
+   "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem": "2026-12-20T13:37:59.703518+00:00"
   },
-  "letztes_neues": "2026-12-19T18:00:00+00:00",
+  "letztes_neues": "2026-12-20T13:00:00+00:00",
   "verlauf": [
-   [
-    "14.12.",
-    "✅"
-   ],
    [
     "15.12.",
     "✅"
@@ -922,6 +931,10 @@
    ],
    [
     "19.12.",
+    "✅"
+   ],
+   [
+    "20.12.",
     "✅"
    ],
    [
@@ -1232,14 +1245,17 @@
    "https://t3n.de/news/alternative-chatgpt-skydive-open-source-1779297/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed": "2026-12-20T07:16:43.144961+00:00",
    "https://t3n.de/news/solar-e-auto-reichweite-test-1778407/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed": "2026-12-20T07:16:43.144961+00:00",
    "https://t3n.de/news/ki-einfuehren-unternehmen-finn-strategie-1777587/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed": "2026-12-20T07:16:43.144961+00:00",
-   "https://t3n.de/news/claude-ki-geheimsprache-gaberil-entschluesselt-1778192/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed": "2026-12-20T07:16:43.144961+00:00"
+   "https://t3n.de/news/claude-ki-geheimsprache-gaberil-entschluesselt-1778192/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed": "2026-12-20T07:16:43.144961+00:00",
+   "https://t3n.de/news/ibm-ki-hr-tickets-reduzieren-1775483/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed": "2026-12-20T13:37:59.703518+00:00",
+   "https://t3n.de/news/fritz-app-fon-smartphone-zum-festnetztelefon-umfunktionieren-1779158/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed": "2026-12-20T13:37:59.703518+00:00",
+   "https://t3n.de/news/imap-sonde-form-sonnensystem-1778346/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed": "2026-12-20T13:37:59.703518+00:00",
+   "https://t3n.de/news/ki-soll-in-den-usa-noch-mehr-aufgaben-bei-der-flugsicherung-uebernehmen-werden-lotsen-bald-ueberfluessig-1779414/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed": "2026-12-20T13:37:59.703518+00:00",
+   "https://t3n.de/news/trotz-chipkrise-guenstig-diese-2-smartphones-sind-einen-blick-wert-1779123/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed": "2026-12-20T13:37:59.703518+00:00",
+   "https://t3n.de/news/digitale-souveraenitaet-europa-1778422/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed": "2026-12-20T13:37:59.703518+00:00",
+   "https://t3n.de/news/6-prozent-aufs-tagesgeld-warum-banken-ploetzlich-so-hohe-zinsen-zahlen-1779314/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed": "2026-12-20T13:37:59.703518+00:00"
   },
-  "letztes_neues": "2026-12-20T05:40:00+00:00",
+  "letztes_neues": "2026-12-20T12:20:00+00:00",
   "verlauf": [
-   [
-    "14.12.",
-    "✅"
-   ],
    [
     "15.12.",
     "✅"
@@ -1258,6 +1274,10 @@
    ],
    [
     "19.12.",
+    "✅"
+   ],
+   [
+    "20.12.",
     "✅"
    ],
    [
@@ -1313,10 +1333,6 @@
   "letztes_neues": "2026-12-18T20:00:47+00:00",
   "verlauf": [
    [
-    "14.12.",
-    "💤"
-   ],
-   [
     "15.12.",
     "💤"
    ],
@@ -1334,6 +1350,10 @@
    ],
    [
     "19.12.",
+    "✅"
+   ],
+   [
+    "20.12.",
     "✅"
    ],
    [
@@ -1364,10 +1384,6 @@
   "letztes_neues": "2026-12-04T17:11:00+00:00",
   "verlauf": [
    [
-    "14.12.",
-    "💤"
-   ],
-   [
     "15.12.",
     "💤"
    ],
@@ -1385,6 +1401,10 @@
    ],
    [
     "19.12.",
+    "💤"
+   ],
+   [
+    "20.12.",
     "💤"
    ],
    [
@@ -1415,10 +1435,6 @@
   "letztes_neues": "2026-12-08T07:44:45.738779+00:00",
   "verlauf": [
    [
-    "14.12.",
-    "💤"
-   ],
-   [
     "15.12.",
     "💤"
    ],
@@ -1436,6 +1452,10 @@
    ],
    [
     "19.12.",
+    "💤"
+   ],
+   [
+    "20.12.",
     "💤"
    ],
    [
@@ -1483,10 +1503,6 @@
   "letztes_neues": "2026-12-20T00:00:06+00:00",
   "verlauf": [
    [
-    "14.12.",
-    "✅"
-   ],
-   [
     "15.12.",
     "✅"
    ],
@@ -1509,6 +1525,10 @@
    [
     "20.12.",
     "✅"
+   ],
+   [
+    "20.12.",
+    "💤"
    ]
   ],
   "seite_basis": true
@@ -1540,10 +1560,6 @@
   "letztes_neues": "2026-12-10T08:31:14.557282+00:00",
   "verlauf": [
    [
-    "14.12.",
-    "💤"
-   ],
-   [
     "15.12.",
     "💤"
    ],
@@ -1561,6 +1577,10 @@
    ],
    [
     "19.12.",
+    "💤"
+   ],
+   [
+    "20.12.",
     "💤"
    ],
    [
@@ -1624,10 +1644,6 @@
   "letztes_neues": "2026-12-19T07:12:18.298947+00:00",
   "verlauf": [
    [
-    "14.12.",
-    "💤"
-   ],
-   [
     "15.12.",
     "❄️"
    ],
@@ -1646,6 +1662,10 @@
    [
     "19.12.",
     "✅"
+   ],
+   [
+    "20.12.",
+    "💤"
    ],
    [
     "20.12.",
@@ -1729,10 +1749,6 @@
   "letztes_neues": "2026-12-19T01:09:14+00:00",
   "verlauf": [
    [
-    "14.12.",
-    "✅"
-   ],
-   [
     "15.12.",
     "✅"
    ],
@@ -1750,6 +1766,10 @@
    ],
    [
     "19.12.",
+    "✅"
+   ],
+   [
+    "20.12.",
     "✅"
    ],
    [
@@ -1793,10 +1813,6 @@
   "letztes_neues": "2026-12-17T15:14:50+00:00",
   "verlauf": [
    [
-    "14.12.",
-    "✅"
-   ],
-   [
     "15.12.",
     "✅"
    ],
@@ -1815,6 +1831,10 @@
    [
     "19.12.",
     "✅"
+   ],
+   [
+    "20.12.",
+    "💤"
    ],
    [
     "20.12.",
@@ -1957,10 +1977,6 @@
   "letztes_neues": "2026-12-18T16:45:00+00:00",
   "verlauf": [
    [
-    "14.12.",
-    "✅"
-   ],
-   [
     "15.12.",
     "✅"
    ],
@@ -1978,6 +1994,10 @@
    ],
    [
     "19.12.",
+    "✅"
+   ],
+   [
+    "20.12.",
     "✅"
    ],
    [
@@ -2073,10 +2093,6 @@
   "letztes_neues": "2026-12-18T09:25:10+00:00",
   "verlauf": [
    [
-    "14.12.",
-    "✅"
-   ],
-   [
     "15.12.",
     "✅"
    ],
@@ -2099,6 +2115,10 @@
    [
     "20.12.",
     "✅"
+   ],
+   [
+    "20.12.",
+    "❄️"
    ]
   ],
   "seite_basis": true
@@ -2823,14 +2843,26 @@
    "https://www.drweb.de/porsche-cetitec-uebernahme-tmc/": "2026-12-20T07:16:43.144961+00:00",
    "https://www.drweb.de/gewerbefreiheit-ende-der-zuenfte/": "2026-12-20T07:16:43.144961+00:00",
    "https://www.drweb.de/advanced-order-export-sicherheitsluecke-kundenname/": "2026-12-20T07:16:43.144961+00:00",
-   "https://www.drweb.de/paranuss/": "2026-12-20T07:16:43.144961+00:00"
+   "https://www.drweb.de/paranuss/": "2026-12-20T07:16:43.144961+00:00",
+   "https://www.drweb.de/openai-kreditgeber-kuerzere-laufzeiten-chips/": "2026-12-20T13:37:59.703518+00:00",
+   "https://www.drweb.de/ki-arztpraxis/": "2026-12-20T13:37:59.703518+00:00",
+   "https://www.drweb.de/typescript-7-1-content-mapper-vue-svelte/": "2026-12-20T13:37:59.703518+00:00",
+   "https://www.drweb.de/mutterschutz-selbststaendige/": "2026-12-20T13:37:59.703518+00:00",
+   "https://www.drweb.de/immobilienkaufmann-ki-check/": "2026-12-20T13:37:59.703518+00:00",
+   "https://www.drweb.de/bauhaus/": "2026-12-20T13:37:59.703518+00:00",
+   "https://www.drweb.de/zahnrad/": "2026-12-20T13:37:59.703518+00:00",
+   "https://www.drweb.de/playmobil/": "2026-12-20T13:37:59.703518+00:00",
+   "https://www.drweb.de/din/": "2026-12-20T13:37:59.703518+00:00",
+   "https://www.drweb.de/rivian/": "2026-12-20T13:37:59.703518+00:00",
+   "https://www.drweb.de/hornbach/": "2026-12-20T13:37:59.703518+00:00",
+   "https://www.drweb.de/design-fabrik-ki-agenten-richter/": "2026-12-20T13:37:59.703518+00:00",
+   "https://www.drweb.de/gitlab-quantensichere-ssh-schluessel/": "2026-12-20T13:37:59.703518+00:00",
+   "https://www.drweb.de/geschichte-des-bueros/": "2026-12-20T13:37:59.703518+00:00",
+   "https://www.drweb.de/google-cloud-llms-txt-markdown/": "2026-12-20T13:37:59.703518+00:00",
+   "https://www.drweb.de/biogas/": "2026-12-20T13:37:59.703518+00:00"
   },
-  "letztes_neues": "2026-12-20T06:16:24+00:00",
+  "letztes_neues": "2026-12-20T12:32:04+00:00",
   "verlauf": [
-   [
-    "14.12.",
-    "✅"
-   ],
    [
     "15.12.",
     "✅"
@@ -2849,6 +2881,10 @@
    ],
    [
     "19.12.",
+    "✅"
+   ],
+   [
+    "20.12.",
     "✅"
    ],
    [
@@ -2879,10 +2915,6 @@
   "letztes_neues": "2026-12-17T10:44:58+00:00",
   "verlauf": [
    [
-    "14.12.",
-    "💤"
-   ],
-   [
     "15.12.",
     "💤"
    ],
@@ -2901,6 +2933,10 @@
    [
     "19.12.",
     "✅"
+   ],
+   [
+    "20.12.",
+    "💤"
    ],
    [
     "20.12.",
@@ -3053,10 +3089,6 @@
   "letztes_neues": "2026-12-19T07:12:18.298947+00:00",
   "verlauf": [
    [
-    "14.12.",
-    "💤"
-   ],
-   [
     "15.12.",
     "✅"
    ],
@@ -3075,6 +3107,10 @@
    [
     "19.12.",
     "✅"
+   ],
+   [
+    "20.12.",
+    "💤"
    ],
    [
     "20.12.",
@@ -3120,10 +3156,6 @@
   "letztes_neues": "2026-12-17T12:17:02+00:00",
   "verlauf": [
    [
-    "14.12.",
-    "💤"
-   ],
-   [
     "15.12.",
     "💤"
    ],
@@ -3142,6 +3174,10 @@
    [
     "19.12.",
     "✅"
+   ],
+   [
+    "20.12.",
+    "💤"
    ],
    [
     "20.12.",
@@ -3279,10 +3315,6 @@
   "letztes_neues": "2026-12-19T23:33:41+00:00",
   "verlauf": [
    [
-    "14.12.",
-    "💤"
-   ],
-   [
     "15.12.",
     "💤"
    ],
@@ -3305,6 +3337,10 @@
    [
     "20.12.",
     "✅"
+   ],
+   [
+    "20.12.",
+    "🚫"
    ]
   ]
  },
@@ -3329,10 +3365,6 @@
   "letztes_neues": "2026-12-19T07:12:18.298947+00:00",
   "verlauf": [
    [
-    "14.12.",
-    "💤"
-   ],
-   [
     "15.12.",
     "💤"
    ],
@@ -3351,6 +3383,10 @@
    [
     "19.12.",
     "✅"
+   ],
+   [
+    "20.12.",
+    "💤"
    ],
    [
     "20.12.",
@@ -3376,10 +3412,6 @@
   "letztes_neues": "2026-12-08T07:44:45.738779+00:00",
   "verlauf": [
    [
-    "14.12.",
-    "💤"
-   ],
-   [
     "15.12.",
     "💤"
    ],
@@ -3397,6 +3429,10 @@
    ],
    [
     "19.12.",
+    "💤"
+   ],
+   [
+    "20.12.",
     "💤"
    ],
    [
@@ -3437,10 +3473,6 @@
   "letztes_neues": "2026-12-18T16:27:09+00:00",
   "verlauf": [
    [
-    "14.12.",
-    "💤"
-   ],
-   [
     "15.12.",
     "💤"
    ],
@@ -3463,6 +3495,10 @@
    [
     "20.12.",
     "✅"
+   ],
+   [
+    "20.12.",
+    "✅"
    ]
   ]
  },
@@ -3479,10 +3515,6 @@
   },
   "letztes_neues": "2026-12-04T17:11:00+00:00",
   "verlauf": [
-   [
-    "14.12.",
-    "💤"
-   ],
    [
     "15.12.",
     "💤"
@@ -3501,6 +3533,10 @@
    ],
    [
     "19.12.",
+    "💤"
+   ],
+   [
+    "20.12.",
     "💤"
    ],
    [
@@ -3628,10 +3664,6 @@
   "letztes_neues": "2026-12-19T07:12:18.298947+00:00",
   "verlauf": [
    [
-    "14.12.",
-    "💤"
-   ],
-   [
     "15.12.",
     "✅"
    ],
@@ -3650,6 +3682,10 @@
    [
     "19.12.",
     "✅"
+   ],
+   [
+    "20.12.",
+    "💤"
    ],
    [
     "20.12.",
@@ -3742,10 +3778,6 @@
   "letztes_neues": "2026-12-18T18:53:59+00:00",
   "verlauf": [
    [
-    "14.12.",
-    "❄️"
-   ],
-   [
     "15.12.",
     "✅"
    ],
@@ -3763,6 +3795,10 @@
    ],
    [
     "19.12.",
+    "✅"
+   ],
+   [
+    "20.12.",
     "✅"
    ],
    [
@@ -3817,10 +3853,6 @@
   "letztes_neues": "2026-12-18T13:24:15+00:00",
   "verlauf": [
    [
-    "14.12.",
-    "💤"
-   ],
-   [
     "15.12.",
     "✅"
    ],
@@ -3843,6 +3875,10 @@
    [
     "20.12.",
     "✅"
+   ],
+   [
+    "20.12.",
+    "💤"
    ]
   ]
  },
@@ -3881,10 +3917,6 @@
   "letztes_neues": "2026-12-14T22:50:12+00:00",
   "verlauf": [
    [
-    "14.12.",
-    "💤"
-   ],
-   [
     "15.12.",
     "✅"
    ],
@@ -3902,6 +3934,10 @@
    ],
    [
     "19.12.",
+    "💤"
+   ],
+   [
+    "20.12.",
     "💤"
    ],
    [
@@ -3926,10 +3962,6 @@
   "letztes_neues": "2026-12-18T07:26:51.303574+00:00",
   "verlauf": [
    [
-    "14.12.",
-    "💤"
-   ],
-   [
     "15.12.",
     "💤"
    ],
@@ -3947,6 +3979,10 @@
    ],
    [
     "19.12.",
+    "💤"
+   ],
+   [
+    "20.12.",
     "💤"
    ],
    [
@@ -3983,10 +4019,6 @@
   "letztes_neues": "2026-12-14T14:30:42+00:00",
   "verlauf": [
    [
-    "14.12.",
-    "💤"
-   ],
-   [
     "15.12.",
     "✅"
    ],
@@ -4004,6 +4036,10 @@
    ],
    [
     "19.12.",
+    "💤"
+   ],
+   [
+    "20.12.",
     "💤"
    ],
    [
@@ -4115,14 +4151,11 @@
    "https://www.searchenginejournal.com/martin-splitt-leaves-google/602159/": "2026-12-19T07:12:18.298947+00:00",
    "https://www.searchenginejournal.com/google-december-2026-core-update-complete/602140/": "2026-12-19T07:12:18.298947+00:00",
    "https://www.searchenginejournal.com/how-many-conversions-sell-a-car-the-ppc-measurement-question-to-ask/601361/": "2026-12-19T07:12:18.298947+00:00",
-   "https://www.searchenginejournal.com/seo-pulse-two-core-updates-rank-check-wall-ga4-ai-report/602061/": "2026-12-20T07:16:43.144961+00:00"
+   "https://www.searchenginejournal.com/seo-pulse-two-core-updates-rank-check-wall-ga4-ai-report/602061/": "2026-12-20T07:16:43.144961+00:00",
+   "https://www.searchenginejournal.com/google-cloud-markdown-llms-txt-ai-crawlers/602331/": "2026-12-20T13:37:59.703518+00:00"
   },
-  "letztes_neues": "2026-12-19T13:00:00+00:00",
+  "letztes_neues": "2026-12-20T13:04:43+00:00",
   "verlauf": [
-   [
-    "14.12.",
-    "💤"
-   ],
    [
     "15.12.",
     "✅"
@@ -4141,6 +4174,10 @@
    ],
    [
     "19.12.",
+    "✅"
+   ],
+   [
+    "20.12.",
     "✅"
    ],
    [
@@ -4333,10 +4370,6 @@
   "letztes_neues": "2026-12-18T14:15:57+00:00",
   "verlauf": [
    [
-    "14.12.",
-    "✅"
-   ],
-   [
     "15.12.",
     "✅"
    ],
@@ -4354,6 +4387,10 @@
    ],
    [
     "19.12.",
+    "✅"
+   ],
+   [
+    "20.12.",
     "✅"
    ],
    [
@@ -4826,10 +4863,6 @@
   "letztes_neues": "2026-12-19T22:11:01+00:00",
   "verlauf": [
    [
-    "14.12.",
-    "✅"
-   ],
-   [
     "15.12.",
     "✅"
    ],
@@ -4847,6 +4880,10 @@
    ],
    [
     "19.12.",
+    "✅"
+   ],
+   [
+    "20.12.",
     "✅"
    ],
    [
@@ -5881,10 +5918,6 @@
   "letztes_neues": "2026-12-19T10:45:01+00:00",
   "verlauf": [
    [
-    "14.12.",
-    "✅"
-   ],
-   [
     "15.12.",
     "✅"
    ],
@@ -5902,6 +5935,10 @@
    ],
    [
     "19.12.",
+    "✅"
+   ],
+   [
+    "20.12.",
     "✅"
    ],
    [
@@ -6519,14 +6556,12 @@
    "https://www.androidauthority.com/android-18-screen-recording-remember-settings-3748019/": "2026-12-19T07:12:18.298947+00:00",
    "https://www.androidauthority.com/openai-skydive-android-port-3748007/": "2026-12-19T07:12:18.298947+00:00",
    "https://www.androidauthority.com/new-phone-hardware-checklist-3747401/": "2026-12-20T07:16:43.144961+00:00",
-   "https://www.androidauthority.com/best-android-calendar-app-not-on-play-store-3745874/": "2026-12-20T07:16:43.144961+00:00"
+   "https://www.androidauthority.com/best-android-calendar-app-not-on-play-store-3745874/": "2026-12-20T07:16:43.144961+00:00",
+   "https://www.androidauthority.com/google-search-ai-photo-editing-3748154/": "2026-12-20T13:37:59.703518+00:00",
+   "https://www.androidauthority.com/how-to-use-auracast-features-compatible-android-devices-3743534/": "2026-12-20T13:37:59.703518+00:00"
   },
-  "letztes_neues": "2026-12-19T11:00:01+00:00",
+  "letztes_neues": "2026-12-20T12:00:19+00:00",
   "verlauf": [
-   [
-    "14.12.",
-    "✅"
-   ],
    [
     "15.12.",
     "✅"
@@ -6545,6 +6580,10 @@
    ],
    [
     "19.12.",
+    "✅"
+   ],
+   [
+    "20.12.",
     "✅"
    ],
    [
@@ -6756,10 +6795,6 @@
   "letztes_neues": "2026-12-19T15:39:08+00:00",
   "verlauf": [
    [
-    "14.12.",
-    "✅"
-   ],
-   [
     "15.12.",
     "✅"
    ],
@@ -6777,6 +6812,10 @@
    ],
    [
     "19.12.",
+    "✅"
+   ],
+   [
+    "20.12.",
     "✅"
    ],
    [
@@ -6824,10 +6863,6 @@
   "letztes_neues": "2026-12-18T18:42:20+00:00",
   "verlauf": [
    [
-    "14.12.",
-    "✅"
-   ],
-   [
     "15.12.",
     "✅"
    ],
@@ -6850,6 +6885,10 @@
    [
     "20.12.",
     "🚫"
+   ],
+   [
+    "20.12.",
+    "✅"
    ]
   ],
   "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGg-UqjRgzhYDPJMr-9HXCg"

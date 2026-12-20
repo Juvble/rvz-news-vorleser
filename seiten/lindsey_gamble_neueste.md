@@ -1,7 +1,7 @@
 # Creator Marketing vs. TV Advertising: Are Creators Undervalued?
 
 Quelle: https://lindseygamble.beehiiv.com/p/creators-are-more-than-an-alternative-to-traditional-media
-Gelesen: 20.12. 08:16 (Berlin), 13527 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
+Gelesen: 20.12. 14:37 (Berlin), 13506 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
 
 ---
 
@@ -151,44 +151,44 @@ Login or Subscribe to participate
 
 Keep Reading
 
-Jun 1, 2026
+Aug 3, 2026
 
 •
 
 4 min read
 
-Why Cannes Is Becoming a Must-Attend for the Creator Economy🦁
+Could a College Degree Help You Become a Influencer? 🎓
 
-From face time with brands to networking and learning, a breakdown of what creators can expect from the LIONS Creators program this year.
+ASU is the latest higher education institution to embrace the creator economy with the launch of a new Content Creation major.
 
 Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/why-cannes-is-becoming-a-must-attend-for-the-creator-economy)
+ (https://lindseygamble.beehiiv.com/p/could-a-college-degree-help-you-become-a-influencer)
 
-Nov 24, 2026
+Jun 16, 2026
 
 •
 
 6 min read
 
-Where $116B in Creator Marketing Spend Is Going 💰
+LinkedIn Finally Has a Creator Marketplace 💼
 
-Why paid media and content production are fueling creator economy growth.
+Why the LinkedIn Creator Marketplace will accelerate B2B creator marketing. 
 
 Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/where-116b-in-creator-marketing-spend-is-going)
+ (https://lindseygamble.beehiiv.com/p/linkedin-finally-has-a-creator-marketplace)
 
-Nov 3, 2026
+May 19, 2026
 
 •
 
-4 min read
+6 min read
 
-Can Instagram Make Long-Form Video Work This Time? 🎬
+Streaming Is Going TikTok 📲
 
-Instagram makes another attempt at long-form video with Features. 
+Netflix, Prime Video, Disney+, Peacock, and more are adopting TikTok-like video feeds in their apps — why and what comes next.
 
 Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/can-instagram-make-long-form-video-work-this-time)
+ (https://lindseygamble.beehiiv.com/p/streaming-is-going-tiktok)
 View more
  (https://lindseygamble.beehiiv.com/archive)
 Lindsey Gamble's Newsletter
