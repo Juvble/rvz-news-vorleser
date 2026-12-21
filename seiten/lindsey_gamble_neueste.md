@@ -1,7 +1,7 @@
 # Creator Marketing vs. TV Advertising: Are Creators Undervalued?
 
 Quelle: https://lindseygamble.beehiiv.com/p/creators-are-more-than-an-alternative-to-traditional-media
-Gelesen: 20.12. 14:41 (Berlin), 13518 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
+Gelesen: 21.12. 07:13 (Berlin), 13530 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
 
 ---
 
@@ -151,44 +151,44 @@ Login or Subscribe to participate
 
 Keep Reading
 
-Aug 17, 2026
+Jul 21, 2026
 
 •
 
 5 min read
 
-TikTok Creators Are Coming to Disney+ 🎬
+AI Is an Accelerant for Creativity, Not a Replacement ⚡
 
-Creators will be able to access Disney IP and potentially have their TikTok videos featured in Disney+’s Verts feed.
+An interview with Adobe’s Meg Donovan on how AI can accelerate creativity, simplify workflows, and help creators focus on what matters most
 
 Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/tiktok-creators-are-coming-to-disney)
+ (https://lindseygamble.beehiiv.com/p/adobe-s-meg-donovan-on-ai-as-an-accelerant-for-creativity)
 
-Oct 1, 2026
+Nov 3, 2026
 
 •
 
-5 min read
+4 min read
 
- Best Buy Goes to TikTok Shop 📦
+Can Instagram Make Long-Form Video Work This Time? 🎬
 
-Best Buy will become the latest major brand to debut on TikTok Shop. 
+Instagram makes another attempt at long-form video with Features. 
 
 Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/best-buy-goes-to-tiktok-shop)
+ (https://lindseygamble.beehiiv.com/p/can-instagram-make-long-form-video-work-this-time)
 
-Nov 16, 2026
+Jun 8, 2026
 
 •
 
-5 min read
+6 min read
 
-Why Media Giants Are Betting Bigger on Creators and Sports 📺 
+Google Gives Creators Profiles in Search 🔍
 
-Creator content spending is outpacing traditional entertainment. Plus, TikTok takes on Amazon Prime, Facebook offers creator bonuses, and more.  
+Google launches Search Profiles, Meta tests Series, and LinkedIn breaks down reach for creators.
 
 Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/why-media-giants-are-betting-bigger-on-creators-and-sports)
+ (https://lindseygamble.beehiiv.com/p/google-gives-creators-profiles-in-search)
 View more
  (https://lindseygamble.beehiiv.com/archive)
 Lindsey Gamble's Newsletter
