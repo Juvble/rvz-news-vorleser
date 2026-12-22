@@ -1,7 +1,7 @@
 # Creator Marketing vs. TV Advertising: Are Creators Undervalued?
 
 Quelle: https://lindseygamble.beehiiv.com/p/creators-are-more-than-an-alternative-to-traditional-media
-Gelesen: 21.12. 07:13 (Berlin), 13530 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
+Gelesen: 22.12. 07:00 (Berlin), 13559 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
 
 ---
 
@@ -151,32 +151,6 @@ Login or Subscribe to participate
 
 Keep Reading
 
-Jul 21, 2026
-
-•
-
-5 min read
-
-AI Is an Accelerant for Creativity, Not a Replacement ⚡
-
-An interview with Adobe’s Meg Donovan on how AI can accelerate creativity, simplify workflows, and help creators focus on what matters most
-
-Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/adobe-s-meg-donovan-on-ai-as-an-accelerant-for-creativity)
-
-Nov 3, 2026
-
-•
-
-4 min read
-
-Can Instagram Make Long-Form Video Work This Time? 🎬
-
-Instagram makes another attempt at long-form video with Features. 
-
-Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/can-instagram-make-long-form-video-work-this-time)
-
 Jun 8, 2026
 
 •
@@ -189,6 +163,32 @@ Google launches Search Profiles, Meta tests Series, and LinkedIn breaks down rea
 
 Lindsey Gamble
  (https://lindseygamble.beehiiv.com/p/google-gives-creators-profiles-in-search)
+
+Oct 26, 2026
+
+•
+
+5 min read
+
+SharkNinja's Next Creator Play: Employees & Customers 🤳🏿
+
+Why more brands are tapping into their employees and customers as creators. 
+
+Lindsey Gamble
+ (https://lindseygamble.beehiiv.com/p/sharkninja-s-next-creator-play-employees-customers)
+
+Nov 16, 2026
+
+•
+
+5 min read
+
+Why Media Giants Are Betting Bigger on Creators and Sports 📺 
+
+Creator content spending is outpacing traditional entertainment. Plus, TikTok takes on Amazon Prime, Facebook offers creator bonuses, and more.  
+
+Lindsey Gamble
+ (https://lindseygamble.beehiiv.com/p/why-media-giants-are-betting-bigger-on-creators-and-sports)
 View more
  (https://lindseygamble.beehiiv.com/archive)
 Lindsey Gamble's Newsletter
