@@ -1,7 +1,7 @@
-# Creator Marketing vs. TV Advertising: Are Creators Undervalued?
+# Inside Epidemic Sound’s Network of 50,000 Creators 🎵
 
-Quelle: https://lindseygamble.beehiiv.com/p/creators-are-more-than-an-alternative-to-traditional-media
-Gelesen: 22.12. 07:00 (Berlin), 13559 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
+Quelle: https://lindseygamble.beehiiv.com/p/inside-epidemic-sound-s-network-of-50-000-creators
+Gelesen: 23.12. 07:00 (Berlin), 16449 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
 
 ---
 
@@ -26,119 +26,140 @@ Home
 (https://lindseygamble.beehiiv.com/)
 Posts
 (https://lindseygamble.beehiiv.com/archive)
-Creators Are More Than an Alternative to Traditional Media 📺
-Creators Are More Than an Alternative to Traditional Media 📺
+Inside Epidemic Sound’s Network of 50,000 Creators 🎵
+Inside Epidemic Sound’s Network of 50,000 Creators 🎵
 
-Creator audiences may be undervalued compared to traditional TV audiences, according to new research from Comscore.
+Gracie Schram, Global Head of Creator Partnerships and Strategy, on creator-led entertainment, building relationships with creators, and how the company structures its creator network.
 
 Lindsey Gamble (https://lindseygamble.beehiiv.com/authors/lindsey-gamble)
 
-Dec 7, 2026
+Dec 22, 2026
+
+This will be my last newsletter of the year. Thank you to everyone who takes time out of their day to read it, especially those who have been following along since I launched it five years ago this month.
+
+This year was a bit of an evolution for me. After sending out 65 editions in 2025, this marks just my 22nd edition of 2026. It’s been a year of adjusting to corporate life at IZEA after working independently full-time, while balancing the most important thing: being a dad.
+
+I’m especially grateful for your continued support and look forward to getting back to a more consistent publishing cadence in 2027. I’ll be kicking off the year with my annual recap of the biggest creator economy trends of 2026, along with my predictions for the year ahead, including one that Lia Haberman and I recently chatted about. (https://lnkd.in/p/gnA7G7Yy)
+
+In the meantime, you can revisit my 2026 predictions, (https://lindseygamble.beehiiv.com/p/2026-creator-economy-predictions) including some of the big ones I got right: brands working with creators on their AEO strategies, clippers emerging as a recognized creator type, and the rise of influencer marketing on Substack.
+
+Enjoy the holidays, and I’ll see you in 2027!
 
 TODAY’S EDITION
 
-New Comscore research suggests creator audiences are undervalued compared to linear TV 
+An interview with Gracie Schram, Epidemic Sound’s Global Head of Creator Partnerships and Strategy
 
-Instagram will stop recommending unlabeled, realistic AI-generated content
+Instagram explores Trial Carousels
 
-Meta wants to get you offline with its upcoming local events app, IRL
+TikTok brings its own versions of Instagram’s Close Friends and Highlights to Stories
 
-TikTok Shop creators drove more than $1 billion in U.S. holiday sales
+LinkedIn gives members a new way to showcase who and what influences them
 
-LinkedIn starts testing dedicated feeds around professional interests
+Walmart bridges creator marketing and retail media with Walmart Creator for Advertisers
 
 DEEP DIVE 
-Creators Are More Than an Alternative to Traditional Media
+Epidemic Sound’s Gracie Schram on Creator-Led Entertainment, Building Creator Relationships & Opportunities for 2027
 
-Unilever is spending less on TV advertising and more on creators, according (https://www.theguardian.com/media/2026/nov/24/channel-4-unilever-tv-influencer-marketing) to The Guardian.
+Gracie Schram 
 
-The consumer goods giant has cut its UK TV advertising spending by more than 50% compared to the same period last year. Channel 4 has been hit the hardest, with Unilever cutting its spending with the broadcaster by 92%, followed by Sky (44%) and ITV (42%).
+For several years now, YouTube creator Jessica Kaylee (https://www.youtube.com/@thejessicakaylee) has used Epidemic Sound to soundtrack her content, including a Christmas short film she released last year.
 
-Meanwhile, Unilever has grown (https://lindseygamble.beehiiv.com/p/unilever-ceo-20x-more-influencers) its global creator network from 75,000 in 2024 to more than 500,000 today, with creator-led content delivering 1.5x the ROI of brand-led content.
+This summer at Cannes Lions, Kaylee pitched Gracie Schram (https://www.linkedin.com/in/gracieschram/), Global Head of Creator Partnerships and Strategy at Epidemic Sound, on her next project: a feature-length Christmas film.
 
-What we're seeing with Unilever is part of a bigger trend: brands aren't necessarily finding new money to spend on creators. They're pulling it from other areas of marketing.
+Fast forward to today, and Epidemic Sound is the official soundtrack partner of FROSTED (https://www.youtube.com/watch?v=g0PgIrK36M0), Kaylee’s new holiday film. 
 
-It's a key reason why Madison & Wall projects (https://lindseygamble.beehiiv.com/p/where-116b-in-creator-marketing-spend-is-going) creator-related spending to grow roughly twice as fast as the overall advertising industry through 2030.
+I recently caught up with Schram to learn more about the partnership, Epidemic Sound’s broader creator strategy, and where she sees opportunities for growth in 2027.
 
-Are Creator Audiences Undervalued?
+Moving Beyond the 90-Second Integration
 
-New research from Comscore gives us some insight into why more brands might follow Unilever's lead.
+FROSTED
 
-The measurement company estimates  (https://www.comscore.com/Insights/Press-Releases/2026/12/Comscore-Analysis-Shows-Creator-Media-Value-Underestimated-by-50-Billion)that the $11.6 billion spent on advertising in creator content this year would have cost $61.6 billion to generate equivalent retained advertising exposure on linear TV. That's a $50 billion difference.
+Epidemic Sound’s partnership with Kaylee extends beyond the film’s soundtrack to behind-the-scenes content, where she showcases how Epidemic Sound fits into her creative workflow.
 
-CPMs average around $7.50 across creator and social media content versus $30 on linear TV. 
+While the behind-the-scenes content (https://www.instagram.com/reels/Dg-Wf0jxjB5/) lends itself to a traditional brand integration that can be measured through clicks and conversions, Schram notes that evaluating the broader partnership requires a different approach.
 
-Sponsored creator content also retains 77% of the audience for creators' organic content, compared with 58% retention for linear TV ads.
+“I think we have to think differently about success than we would with a 90-second integration,” she says.
 
-Then there's the opportunity to reach younger audiences. Adults ages 18 to 34 account for three times the share of viewing on social creator content as they do on TV, making creators an attractive option for advertisers looking to reach a demographic that's harder to reach through traditional TV.
+Epidemic Sound is tracking mentions of the brand in connection with the film. Schram also points to the PR value, the reach of the film itself, and opportunities to show up at in-person events, such as the film’s premiere.
 
-Of course, these metrics don't necessarily translate into better business outcomes. But the numbers suggest that brands may be undervaluing creator audiences relative to TV audiences.
+Building Relationships Before the Brief
 
-It Doesn’t Have to Be Creators or TV
+Getting involved in these types of projects early starts with building relationships with creators (https://lindseygamble.beehiiv.com/p/8-strategies-to-build-stronger-relationships-with-creators).
 
-So, should brands be moving away from TV advertising entirely and putting those dollars into creators?
+Throughout the year, Schram has spent time with creators like Jon Youshaei and Ryan Trahan at intimate dinners around the world. Her relationship with Youshaei helped Epidemic Sound proactively partner on his 45 Days with MrBeast (https://www.youtube.com/watch?v=K6EzHtWgtCs) docuseries on YouTube. The partnership also extended beyond YouTube, with Youshaei speaking about Epidemic Sound during his SXSW keynote and the two co-hosting a dinner.
 
-I don't think so, despite what some of the LinkedIn posts and thought pieces that have surfaced since The Guardian's reporting might suggest.
+These relationships aren’t limited to established creators either. Schram discovered filmmaker Life of Riza (https://www.youtube.com/lifeofriza) when she had somewhere between 5,000 and 10,000 YouTube subscribers and has developed a friendship with her as her audience has grown.
 
-To me, it's still an AND thing, not an OR thing.
+A songwriter who continues to release music, Schram credits her own experience as a creator with helping her build better partnerships.
 
-TV advertising is great for reaching a large audience with a consistent message. Creators can take that message and make it relevant to specific communities in ways that tap into the trust and credibility they've built with their audiences.
+“Exercising your creative muscle as a marketer, I think is a really big differentiator and it just helps in your job,” she says.
 
-There's a lot of value in doing both as part of a larger marketing push. And that doesn't just mean running creator campaigns alongside TV campaigns. It also means making creators part of TV advertising itself.
+Inside Epidemic Sound’s 50,000-Creator Network
 
-Brands could use creator content to test creative before adapting what works for TV (like Manscaped did by turning (https://lindseygamble.beehiiv.com/p/how-manscaped-tapped-two-film-students-for-its-viral-ad-spot) a viral social media video into a connected TV ad), feature creators in TV commercials, or even have creators produce the ads themselves.
+Epidemic Sound works with around 50,000 creators across three tiers. At the foundation is its affiliate referral network, followed by around 2,000 ambassadors who receive an ambassador subscription and an affiliate link with a 50/50 revenue share. At the top are around 300 creators the company works with on sponsored partnerships.
 
-As someone who works at a creator marketing agency, I'm excited to see more advertising dollars moving toward creators.
+Epidemic Sound tailors its partnerships based on the creator’s audience, the projects they’re working on, and how their goals align with the company’s own.
 
-But I also think we sell creator marketing short when we position it solely as an alternative to traditional media. 
+For example, with Colin and Samir, (https://www.youtube.com/@ColinandSamir) whose audience includes a lot of aspiring creators, traditional integrations make sense for driving conversions. With Ryan Trahan (https://www.youtube.com/@ryan)’s more entertainment-focused audience, Epidemic Sound shows up through its music, such as having episodes of his Penny series end with an Epidemic Sound track.
 
-Creator marketing has matured to a point where brands should be asking how much they should be investing in creators, not just how much they can pull from other marketing channels.
+The company also partners with some of the biggest YouTube Shorts creators to soundtrack their content. This year, content from 250 of those creators generated an estimated 18 billion views, according to Schram.
 
-IN PARTNERSHIP WITH TIGER FINDER  (https://tigerfinder.com/free-influencer-search-tool)
-Find Relevant TikTok Creators Using Just Your Website
+Finding New Opportunities in Gaming and Beauty
 
-Who would Tiger Finder recommend for your brand?
+Two areas Schram plans to lean into more proactively in 2027 are gaming and beauty.
 
-Its free Search by Website (https://tigerfinder.com/free-influencer-search-tool) analyzes your brand and products to instantly find TikTok creators whose content matches your target audience’s interests. You can try it with your brand’s website or a specific product page.
+In gaming, she has seen how creators who use Epidemic Sound’s music to soundtrack cinematic moments from video games can drive their audiences to listen to those tracks on Spotify. Epidemic Sound recently made i (https://corporate.epidemicsound.com/press-and-media/press-releases/2026/epidemic-sound-partners-with-roblox-to-bring-royalty-free-music-to-games-and-on-platform-creator-content/)ts music available in Roblox, further expanding its presence in the gaming space.
 
-Some of the matches might surprise you. You could discover someone outside your usual search categories and get a fresh idea for your next campaign along the way.
+In beauty, where enterprise customers like Sephora and e.l.f. Beauty already use Epidemic Sound’s music across brand content, Schram sees an opportunity to connect creators with existing and prospective enterprise customers through in-person events, panels, and roundtables.
 
-Paste your website address and see who’s a perfect match for your brand.
+Distribution Beyond Social Media
 
-Search By Website for Free Here (https://tigerfinder.com/free-influencer-search-tool)
+When I asked Schram for a prediction for 2027, she pointed to the growing competition (https://lindseygamble.beehiiv.com/p/why-netflix-wants-your-favorite-podcasts) between social media platforms and streaming services for creators and their content.
+
+“Every creator I talk to is like, I have offers from Netflix, Amazon, Hulu, YouTube wants me to only post natively. Instagram is pulling. So I think there's a lot of vying for attention and vying for creators’ distribution that I think will inevitably start to land in 2027 in terms of who are those winners,” she says.
+
+That shift is already driving new business for Epidemic Sound. This year, the company has struck a number of OTT deals with creators syndicating their back catalogs to Netflix, Hulu, Tubi, and even airlines, with many of those creators becoming enterprise customers.
+
+While expanded distribution can introduce additional content and usage rights considerations for brands, Epidemic Sound’s music licensing model positions it well to capitalize on this shift.
+
+“It’s actually not a blocker at all. It’s rather an opportunity because we can jump in and go there with them to that increased distribution,” Schram says.
+
 NEWS ROUNDUP
 
-Meta 
+LinkedIn Influences 
 
-Meta wants to get (https://irl.meta.com/) people offline with another standalone app, IRL. Currently in testing, it pulls in listings from Instagram, Facebook, and other sources to help users discover local events and make plans with friends. Meta is looking to capitalize (https://lnkd.in/p/gdidBcMT) on the growing desire for in-person connections. 
+Instagram could launch (https://www.lindseygamble.com/blog/instagram-may-launch-a-trial-carousels-feature) Trial Carousels. In a recent AMA, Instagram head Adam Mosseri said he would follow up with the team after previously sharing a request for the feature. It could give creators a way to experiment with opening slides, slide order, and more.
 
-Instagram is updating  (https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content?_sp=af0b17e0-e752-46bc-ab55-adefafa40561.1796641025746)its AI disclosure policies, making unlabeled, realistic AI-generated content ineligible for recommendations. Creators will be able to identify AI signals before publishing, while a new "Captured with a camera" label will help distinguish authentic footage. The updates highlight the balancing act between encouraging AI use and addressing users' concerns about it.
+Threads launched (https://www.threads.com/@lindseygamble_/post/DhDBaI6j1PI) a recommendations feature for books, movies, TV shows, music, podcasts, and local spots. Posts containing phrases like "movie recs" automatically organize recommendations from replies into interactive lists. The feature builds on an existing behavior, making it easier to crowdsource recommendations.
 
-Google is combining  (https://blog.google/products-and-platforms/products/search/discovery-updates-insights/)Preferred Sources in Search and Follows in Discover into a single feature called Favorites. Users' preferences will carry across Top Stories, AI features in Search, and Discover. With users twice as likely to click through to preferred sites, the update could help creators and publishers drive more traffic.
+TikTok and Disney launched (https://press.disneyplus.com/news/tiktok-on-disney-plus-launches) TikTok on Disney+, bringing curated, fan-created videos to TikTok and Disney+'s vertical video feed, Verts, starting with Avengers: Doomsday. Disney is moving beyond studio-produced content to tap into fan-created content audiences already seek out (https://lindseygamble.beehiiv.com/p/tiktok-creators-are-coming-to-disney) on social platforms.
 
-Twitch plans (https://blog.twitch.tv/en/2026/11/13/twitchcon-san-diego-2026/) to bring classic TV shows to creator co-streams in early 2027, allowing streamers to watch and react to episodes live with their communities. Part of Twitch's broader push into connected TV, the initiative gives creators new ways to engage their audiences while helping studios breathe new life into older shows and reach younger viewers.
+TikTok added (https://newsroom.tiktok.com/tips-tricks-your-guide-to-a-little-extra-holiday-magic-on-tiktok) two familiar Instagram features to Stories: Close Friends and Highlights. Users can share Stories with select people and save them to their profiles beyond 24 hours. The additions build on TikTok's multiyear push to help friends connect.
 
-LinkedIn is testing  (https://lnkd.in/p/gQZ9kiFu)dedicated feeds around professional interests. Through a new Explore Topics feature, users can discover content and conversations on topics ranging from social media changes to AI's impact on the workforce. Beyond giving users more control over their feeds, it could help creators reach new, relevant audiences.
+Canva and YouTube teamed up (https://www.canva.com/newsroom/news/youtube-shorts-canva-integration) to streamline Shorts creation through over 20,000 templates, an “Edit in Canva” button on eligible Shorts, and one-click publishing. The integration could grow YouTube's supply of Shorts while making Canva more attractive to video creators.
 
-Acast has agreed to acquire  (https://investors.acast.com/press-releases/acast-to-acquire-podcast-pioneer-libsyn-creating-the-largest-pure-play-podcasting-company-in-the-us)podcast hosting and advertising platform Libsyn for $103 million. The deal would make Acast the largest pure-play podcasting company in the U.S., connecting more than 200,000 podcasts with over 5,000 advertisers globally and expanding monetization opportunities across audio and video.
+LinkedIn rolled out (https://news.linkedin.com/2026/introducing-influences-add-the-people-books-and-podcasts-that-have-influenced-you-to-your-profile) Influences, a profile section where members can showcase people, books, and podcasts that have inspired them, with the latter two powered by Spotify. It gives members another way to express themselves beyond their professional experience and connect over shared interests.
 
-Snapchat expanded (https://forbusiness.snapchat.com/blog/snap-smart-assistant-now-available-globally?_sp=af0b17e0-e752-46bc-ab55-adefafa40561.1796640592168) its AI-powered Snap Smart Assistant to all advertisers globally. Built into Ads Manager, it helps with campaign setup, troubleshooting, and recommendations. Human support chats dropped by nearly half in early testing, bringing Snapchat a step closer to its vision of a fully agentic advertising assistant.
+LinkedIn is testing (https://www.threads.com/share/gapMXqtAf) post previews. Accessible through the post composer’s three-dot menu, the feature shows how images, mentions, and text formatting will appear in the feed. Considering how much formatting can impact post performance, particularly the hook and where text cuts off, it’s a welcome addition.
 
-X rolled out (https://x.com/XBusiness/status/2125618337828798535) new video creation tools, including the ability to turn horizontal videos into vertical clips, generate captions, and add custom thumbnails. Creators can also share carousels of up to 20 photos and videos. With video being its fastest-growing segment, X continues to give creators more reasons to publish natively.
+Google is rolling out (https://blog.google/products-and-platforms/products/search/discovery-updates-insights) Insights for Search Profiles globally, giving creators performance data across Search and Discover, including clicks, impressions, top-performing posts, follower growth, and discovery topics. The insights could help creators refine their content strategies and reach audiences beyond social media.
 
-Epidemic Sound and Roblox are partnering (https://corporate.epidemicsound.com/press-and-media/press-releases/2026/epidemic-sound-partners-with-roblox-to-bring-royalty-free-music-to-games-and-on-platform-creator-content/) to bring royalty-free music to games and gameplay clips. Driven by demand from Roblox creators already using Epidemic Sound for YouTube and TikTok content, the partnership opens up another channel for music discovery.
+Walmart is piloting (https://www.walmartconnect.com/resources/articles/2026/walmart-connect-walmart-creator-announcement) Walmart Creator (https://lindseygamble.beehiiv.com/p/walmart-leans-into-social-commerce-with-its-new-creator-platform) for Advertisers, matching brands with creators and amplifying their content on Meta and TikTok using shopper data, with measurement tied to Walmart sales. It reflects the growing convergence of creator marketing and retail media through paid amplification (https://lindseygamble.beehiiv.com/p/where-116b-in-creator-marketing-spend-is-going).
 
-The Estée Lauder Companies now seeds (https://lnkd.in/p/gvJxP2zR) products to tens of thousands of influencers globally for new launches, adopting an approach from DECIEM, the parent company of The Ordinary, which it fully acquired in 2024. It's another example of how creator-led emerging brands are reshaping legacy companies' marketing playbooks.
+Amazon announced (https://www.aboutamazon.com/news/devices/fire-tv-creators-podcasts) that Fire TV now features over 500 creators and podcasts and 75,000 videos. Recent additions include Nick DiGiovanni, The Royalty Family, and Alan Becker. Creator content continues to help streaming platforms diversify their programming and tap into established fan bases.
 
-BY THE NUMBERS 
+BY THE NUMBERS
+ 
 
-Meta 
+Snapchat 
 
-94% (https://www.facebook.com/business/2026-meta-holiday-insights-center/customer-insights) of social shoppers look to creators for holiday shopping guidance, with 57% saying creator content is likely to influence their purchases. Shoppers find product reviews (44%) and help finding deals and discounts (44%) most helpful, followed by exclusive promo codes (35%) and product demos (34%). (Meta & Ipsos)
+1 billion (https://newsroom.snap.com/2026-snap-recap) videos were posted to Snapchat Spotlight in the first ten months of 2026, with global video posts growing more than 66% year over year. Snapchatters also spent 36% more time on calls, while video calls increased 31%. (Snapchat)
 
-$1 billion+ (https://newsroom.tiktok.com/tiktok-shop-sales-growth-black-friday-cyber-monday-event?lang=en) in U.S. sales were driven by creators during TikTok Shop's November 11–30 holiday event. More than 2.5 million creators participated and earned commissions, while livestream sales grew more than 255% year over year. (TikTok)
+More than $13 billion (https://www.patreon.com/jackconte/posts/im-bit-off-178135678) has been sent to creators by fans on Patreon since 2013. The first billion took about six years, while the most recent billion took just months. Patreon’s discovery network now drives about 1.5 million new memberships for creators monthly. (Patreon)
 
-67% (https://www.iab.com/news/iab-launches-trusted-creator-brand-deal-initiative/) of industry leaders identified measurement as the top challenge in the creator economy, while 66% want a common definition of a "view.” (IAB)
+$475 million (https://www.instagram.com/reels/Dg8CeIqTX6w) was invested by brands in LTK creators in 2026. The company also reported more than 485 LTK Creator Millionaires and over 45 million recommendations shared by creators as part of LTK Unwrapped, its new personalized year-in-review experience for creators and brands. (LTK)
+
+476 million (https://about.roblox.com/newsroom/2026/12/the-2026-roblox-replay-what-players-searched-wore-and-watched-and-what-come-next) avatar look updates were made daily by Roblox players in 2026, up 45% year over year. Among surveyed U.S. Gen Z players, 64% say digital fashion has grown in importance, while 72% say their avatar has worn a branded item online. (Roblox)
 
 THANK YOU FOR READING
 
@@ -150,6 +171,19 @@ Newest first
 Login or Subscribe to participate
 
 Keep Reading
+
+Jun 16, 2026
+
+•
+
+6 min read
+
+LinkedIn Finally Has a Creator Marketplace 💼
+
+Why the LinkedIn Creator Marketplace will accelerate B2B creator marketing. 
+
+Lindsey Gamble
+ (https://lindseygamble.beehiiv.com/p/linkedin-finally-has-a-creator-marketplace)
 
 Jun 8, 2026
 
@@ -164,31 +198,18 @@ Google launches Search Profiles, Meta tests Series, and LinkedIn breaks down rea
 Lindsey Gamble
  (https://lindseygamble.beehiiv.com/p/google-gives-creators-profiles-in-search)
 
-Oct 26, 2026
+Dec 7, 2026
 
 •
 
 5 min read
 
-SharkNinja's Next Creator Play: Employees & Customers 🤳🏿
+Creators Are More Than an Alternative to Traditional Media 📺
 
-Why more brands are tapping into their employees and customers as creators. 
-
-Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/sharkninja-s-next-creator-play-employees-customers)
-
-Nov 16, 2026
-
-•
-
-5 min read
-
-Why Media Giants Are Betting Bigger on Creators and Sports 📺 
-
-Creator content spending is outpacing traditional entertainment. Plus, TikTok takes on Amazon Prime, Facebook offers creator bonuses, and more.  
+Creator audiences may be undervalued compared to traditional TV audiences, according to new research from Comscore.
 
 Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/why-media-giants-are-betting-bigger-on-creators-and-sports)
+ (https://lindseygamble.beehiiv.com/p/creators-are-more-than-an-alternative-to-traditional-media)
 View more
  (https://lindseygamble.beehiiv.com/archive)
 Lindsey Gamble's Newsletter
@@ -212,7 +233,7 @@ I consent to receive newsletters via email. Terms of use (https://www.beehiiv.co
 
 Already a subscriber? Sign in (https://lindseygamble.beehiiv.com/login).
 
-3
+2
 0
 Search
 Home
