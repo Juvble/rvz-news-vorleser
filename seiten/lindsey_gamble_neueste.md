@@ -1,7 +1,7 @@
 # Inside Epidemic Sound’s Network of 50,000 Creators 🎵
 
 Quelle: https://lindseygamble.beehiiv.com/p/inside-epidemic-sound-s-network-of-50-000-creators
-Gelesen: 23.12. 07:00 (Berlin), 16449 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
+Gelesen: 24.12. 07:02 (Berlin), 16389 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
 
 ---
 
@@ -185,19 +185,6 @@ Why the LinkedIn Creator Marketplace will accelerate B2B creator marketing.
 Lindsey Gamble
  (https://lindseygamble.beehiiv.com/p/linkedin-finally-has-a-creator-marketplace)
 
-Jun 8, 2026
-
-•
-
-6 min read
-
-Google Gives Creators Profiles in Search 🔍
-
-Google launches Search Profiles, Meta tests Series, and LinkedIn breaks down reach for creators.
-
-Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/google-gives-creators-profiles-in-search)
-
 Dec 7, 2026
 
 •
@@ -210,6 +197,19 @@ Creator audiences may be undervalued compared to traditional TV audiences, accor
 
 Lindsey Gamble
  (https://lindseygamble.beehiiv.com/p/creators-are-more-than-an-alternative-to-traditional-media)
+
+Oct 12, 2026
+
+•
+
+5 min read
+
+Original Content, Please ✨
+
+Why every social media platform is prioritizing original content now
+
+Lindsey Gamble
+ (https://lindseygamble.beehiiv.com/p/original-content-please)
 View more
  (https://lindseygamble.beehiiv.com/archive)
 Lindsey Gamble's Newsletter
