@@ -1,7 +1,7 @@
 # Inside Epidemic Sound’s Network of 50,000 Creators 🎵
 
 Quelle: https://lindseygamble.beehiiv.com/p/inside-epidemic-sound-s-network-of-50-000-creators
-Gelesen: 24.12. 07:02 (Berlin), 16389 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
+Gelesen: 25.12. 07:06 (Berlin), 16469 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
 
 ---
 
@@ -172,44 +172,44 @@ Login or Subscribe to participate
 
 Keep Reading
 
-Jun 16, 2026
+Nov 3, 2026
+
+•
+
+4 min read
+
+Can Instagram Make Long-Form Video Work This Time? 🎬
+
+Instagram makes another attempt at long-form video with Features. 
+
+Lindsey Gamble
+ (https://lindseygamble.beehiiv.com/p/can-instagram-make-long-form-video-work-this-time)
+
+Nov 24, 2026
 
 •
 
 6 min read
 
-LinkedIn Finally Has a Creator Marketplace 💼
+Where $116B in Creator Marketing Spend Is Going 💰
 
-Why the LinkedIn Creator Marketplace will accelerate B2B creator marketing. 
+Why paid media and content production are fueling creator economy growth.
 
 Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/linkedin-finally-has-a-creator-marketplace)
+ (https://lindseygamble.beehiiv.com/p/where-116b-in-creator-marketing-spend-is-going)
 
-Dec 7, 2026
+Jun 1, 2026
 
 •
 
-5 min read
+4 min read
 
-Creators Are More Than an Alternative to Traditional Media 📺
+Why Cannes Is Becoming a Must-Attend for the Creator Economy🦁
 
-Creator audiences may be undervalued compared to traditional TV audiences, according to new research from Comscore.
-
-Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/creators-are-more-than-an-alternative-to-traditional-media)
-
-Oct 12, 2026
-
-•
-
-5 min read
-
-Original Content, Please ✨
-
-Why every social media platform is prioritizing original content now
+From face time with brands to networking and learning, a breakdown of what creators can expect from the LIONS Creators program this year.
 
 Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/original-content-please)
+ (https://lindseygamble.beehiiv.com/p/why-cannes-is-becoming-a-must-attend-for-the-creator-economy)
 View more
  (https://lindseygamble.beehiiv.com/archive)
 Lindsey Gamble's Newsletter
