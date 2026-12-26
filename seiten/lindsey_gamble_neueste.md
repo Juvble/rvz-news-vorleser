@@ -1,7 +1,7 @@
 # Inside Epidemic Sound’s Network of 50,000 Creators 🎵
 
 Quelle: https://lindseygamble.beehiiv.com/p/inside-epidemic-sound-s-network-of-50-000-creators
-Gelesen: 25.12. 07:06 (Berlin), 16469 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
+Gelesen: 26.12. 06:54 (Berlin), 16505 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
 
 ---
 
@@ -172,6 +172,32 @@ Login or Subscribe to participate
 
 Keep Reading
 
+Sep 8, 2026
+
+•
+
+4 min read
+
+Chipotle Taps 100 Creators for ‘Behind the Foil’ 🌯 
+
+Chipotle brings 100 creators into 50 restaurants to capture 345 hours of footage for its new national ad campaign.
+
+Lindsey Gamble
+ (https://lindseygamble.beehiiv.com/p/chipotle-taps-100-creators-for-behind-the-foil)
+
+Jul 21, 2026
+
+•
+
+5 min read
+
+AI Is an Accelerant for Creativity, Not a Replacement ⚡
+
+An interview with Adobe’s Meg Donovan on how AI can accelerate creativity, simplify workflows, and help creators focus on what matters most
+
+Lindsey Gamble
+ (https://lindseygamble.beehiiv.com/p/adobe-s-meg-donovan-on-ai-as-an-accelerant-for-creativity)
+
 Nov 3, 2026
 
 •
@@ -184,32 +210,6 @@ Instagram makes another attempt at long-form video with Features.
 
 Lindsey Gamble
  (https://lindseygamble.beehiiv.com/p/can-instagram-make-long-form-video-work-this-time)
-
-Nov 24, 2026
-
-•
-
-6 min read
-
-Where $116B in Creator Marketing Spend Is Going 💰
-
-Why paid media and content production are fueling creator economy growth.
-
-Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/where-116b-in-creator-marketing-spend-is-going)
-
-Jun 1, 2026
-
-•
-
-4 min read
-
-Why Cannes Is Becoming a Must-Attend for the Creator Economy🦁
-
-From face time with brands to networking and learning, a breakdown of what creators can expect from the LIONS Creators program this year.
-
-Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/why-cannes-is-becoming-a-must-attend-for-the-creator-economy)
 View more
  (https://lindseygamble.beehiiv.com/archive)
 Lindsey Gamble's Newsletter
