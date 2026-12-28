@@ -1,5 +1,5 @@
 {
- "lauf": "2026-12-27T05:56:58.141616+00:00",
+ "lauf": "2026-12-28T06:15:11.637366+00:00",
  "quellen": [
   {
    "id": "smt_news",
@@ -15,10 +15,6 @@
    "anzahl_im_feed": 10,
    "schon_gemeldet": 0,
    "verlauf": [
-    [
-     "21.12.",
-     "✅"
-    ],
     [
      "22.12.",
      "✅"
@@ -41,6 +37,10 @@
     ],
     [
      "27.12.",
+     "❄️"
+    ],
+    [
+     "28.12.",
      "❄️"
     ]
    ]
@@ -58,10 +58,6 @@
    "schon_gemeldet": 0,
    "verlauf": [
     [
-     "21.12.",
-     "✅"
-    ],
-    [
      "22.12.",
      "✅"
     ],
@@ -83,6 +79,10 @@
     ],
     [
      "27.12.",
+     "💤"
+    ],
+    [
+     "28.12.",
      "💤"
     ]
    ]
@@ -100,10 +100,6 @@
    "schon_gemeldet": 0,
    "verlauf": [
     [
-     "21.12.",
-     "✅"
-    ],
-    [
      "22.12.",
      "✅"
     ],
@@ -125,6 +121,10 @@
     ],
     [
      "27.12.",
+     "💤"
+    ],
+    [
+     "28.12.",
      "💤"
     ]
    ]
@@ -140,14 +140,10 @@
    ],
    "status": "❄️",
    "neuester": null,
-   "links_auf_seite": 35,
-   "zeichen": 7252,
+   "links_auf_seite": 36,
+   "zeichen": 7228,
    "schon_gemeldet": 0,
    "verlauf": [
-    [
-     "21.12.",
-     "✅"
-    ],
     [
      "22.12.",
      "✅"
@@ -170,6 +166,10 @@
     ],
     [
      "27.12.",
+     "❄️"
+    ],
+    [
+     "28.12.",
      "❄️"
     ]
    ]
@@ -188,10 +188,6 @@
    "schon_gemeldet": 0,
    "verlauf": [
     [
-     "21.12.",
-     "💤"
-    ],
-    [
      "22.12.",
      "✅"
     ],
@@ -213,6 +209,10 @@
     ],
     [
      "27.12.",
+     "💤"
+    ],
+    [
+     "28.12.",
      "💤"
     ]
    ]
@@ -231,10 +231,6 @@
    "schon_gemeldet": 0,
    "verlauf": [
     [
-     "21.12.",
-     "💤"
-    ],
-    [
      "22.12.",
      "💤"
     ],
@@ -256,6 +252,10 @@
     ],
     [
      "27.12.",
+     "💤"
+    ],
+    [
+     "28.12.",
      "💤"
     ]
    ]
@@ -273,10 +273,6 @@
    "schon_gemeldet": 0,
    "verlauf": [
     [
-     "21.12.",
-     "✅"
-    ],
-    [
      "22.12.",
      "✅"
     ],
@@ -298,6 +294,10 @@
     ],
     [
      "27.12.",
+     "💤"
+    ],
+    [
+     "28.12.",
      "💤"
     ]
    ]
@@ -307,27 +307,14 @@
    "name": "The Verge",
    "liste": "A",
    "test": false,
-   "neu": [
-    {
-     "titel": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-     "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
-     "datum": "2026-12-25T13:00:00+00:00",
-     "text": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For …",
-     "art": "48h",
-     "datei": "seiten/artikel/2026-12-26_the_verge_eed3036636.md"
-    }
-   ],
+   "neu": [],
    "hinweise": [],
    "status": "✅",
-   "neuester": "2026-12-26T13:00:00+00:00",
+   "neuester": "2026-12-27T14:00:00+00:00",
    "anzahl_im_feed": 10,
    "ausgefiltert": 2,
-   "schon_gemeldet": 1,
+   "schon_gemeldet": 0,
    "verlauf": [
-    [
-     "21.12.",
-     "✅"
-    ],
     [
      "22.12.",
      "✅"
@@ -350,6 +337,10 @@
     ],
     [
      "27.12.",
+     "✅"
+    ],
+    [
+     "28.12.",
      "✅"
     ]
    ]
@@ -361,24 +352,34 @@
    "test": false,
    "neu": [
     {
-     "titel": "Whatsapp-Speicher voll? So einfach schaffst du schnell wieder Platz",
-     "link": "https://t3n.de/news/whatsapp-speicher-voll-einfach-platz-1735667/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-     "datum": "2026-12-25T16:00:00+00:00",
-     "text": "Neigt sich dein Smartphone-Speicher dem Ende zu? Dann könnte es helfen, in Whatsapp aufzuräumen. Denn der Messenger frisst im Zweifel viel Speicherkapazität, wenn du nicht darauf achtest. Wie du den Speicherhunger von Whatsapp bändigst. weiterlesen auf t3n.de",
-     "art": "48h"
+     "titel": "Multitasking: Warum ein Tag für viele Menschen rechnerisch schon 32 Stunden hat",
+     "link": "https://t3n.de/news/multitasking-32-stunden-tag-1780048/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+     "datum": "2026-12-27T19:01:48+00:00",
+     "text": "Netflix schauen, dabei den Instagram-Feed checken und ChatGPT um Rat für eine Formulierung fragen – Multitasking und die parallele Nutzung digitaler Medien haben den Tag von Menschen in den USA rechnerisch auf über 32 Stunden verlängert. weiterlesen auf t3n.de",
+     "art": "neu"
+    },
+    {
+     "titel": "Google Maps: Diese 19 praktischen Funktionen kennen nur die wenigsten",
+     "link": "https://t3n.de/news/google-maps-19-praktische-tricks-tipps-1617472/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+     "datum": "2026-12-27T10:00:00+00:00",
+     "text": "Obwohl Google Maps so beliebt ist, kennen viele User:innen nur die grundlegenden Features. Wir zeigen dir, wie du die Navi-App effizienter nutzen kannst. weiterlesen auf t3n.de",
+     "art": "neu"
+    },
+    {
+     "titel": "Google-Maps-Alternativen: Diese Navigations-Apps tracken dich nicht – und können trotzdem mithalten",
+     "link": "https://t3n.de/news/google-maps-alternativen-ohne-tracking-1732113/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+     "datum": "2026-12-27T08:00:00+00:00",
+     "text": "Google Maps ist bei vielen das Go-to-Mittel für Kartennavigation. Wenn du dich aber von großen Tech-Unternehmen wie Google lösen möchtest, geht das nur mit gute weiterlesen auf t3n.de",
+     "art": "neu"
     }
    ],
    "hinweise": [],
    "status": "✅",
-   "neuester": "2026-12-26T19:53:51+00:00",
+   "neuester": "2026-12-27T20:34:39+00:00",
    "anzahl_im_feed": 20,
-   "ausgefiltert": 8,
-   "schon_gemeldet": 1,
+   "ausgefiltert": 10,
+   "schon_gemeldet": 0,
    "verlauf": [
-    [
-     "21.12.",
-     "✅"
-    ],
     [
      "22.12.",
      "✅"
@@ -401,6 +402,10 @@
     ],
     [
      "27.12.",
+     "✅"
+    ],
+    [
+     "28.12.",
      "✅"
     ]
    ]
@@ -420,10 +425,6 @@
    "schon_gemeldet": 0,
    "verlauf": [
     [
-     "21.12.",
-     "💤"
-    ],
-    [
      "22.12.",
      "✅"
     ],
@@ -445,6 +446,10 @@
     ],
     [
      "27.12.",
+     "💤"
+    ],
+    [
+     "28.12.",
      "💤"
     ]
    ]
@@ -463,10 +468,6 @@
    "schon_gemeldet": 0,
    "verlauf": [
     [
-     "21.12.",
-     "💤"
-    ],
-    [
      "22.12.",
      "💤"
     ],
@@ -488,6 +489,10 @@
     ],
     [
      "27.12.",
+     "💤"
+    ],
+    [
+     "28.12.",
      "💤"
     ]
    ]
@@ -506,10 +511,6 @@
    "schon_gemeldet": 0,
    "verlauf": [
     [
-     "21.12.",
-     "💤"
-    ],
-    [
      "22.12.",
      "💤"
     ],
@@ -531,6 +532,10 @@
     ],
     [
      "27.12.",
+     "💤"
+    ],
+    [
+     "28.12.",
      "💤"
     ]
    ]
@@ -542,39 +547,28 @@
    "test": false,
    "neu": [
     {
+     "titel": "WhatsApp is rolling out a hub for recent chat media on Android",
+     "link": "https://wabetainfo.com/whatsapp-is-rolling-out-a-hub-for-recent-chat-media-on-android/",
+     "datum": "2026-12-28T00:00:05+00:00",
+     "text": "WhatsApp is introducing a new section where users can catch up on the media they recently received in their chats and groups. Since users can receive many photos, videos, and links, WhatsApp wants to help them find the most recent files in the same section. …",
+     "art": "neu"
+    },
+    {
      "titel": "WhatsApp is updating end-to-end encryption for quantum safety",
      "link": "https://wabetainfo.com/whatsapp-is-updating-end-to-end-encryption-for-quantum-safety/",
      "datum": "2026-12-27T00:00:07+00:00",
      "text": "WhatsApp protects messages and calls with end-to-end encryption, and the company is now updating the algorithm for future quantum computers. With post-quantum encryption, WhatsApp can secure communication to resist attacks from quantum computers that may …",
-     "art": "neu"
-    },
-    {
-     "titel": "WhatsApp is testing group status permissions on Android",
-     "link": "https://wabetainfo.com/whatsapp-is-testing-group-status-permissions-on-android/",
-     "datum": "2026-12-26T00:00:04+00:00",
-     "text": "WhatsApp is working on a new feature that lets admins decide who can share status updates in their group chats. At the moment, everyone can share a status update with other members. To prevent too many status updates in large groups, WhatsApp will give …",
-     "art": "48h"
-    },
-    {
-     "titel": "WhatsApp introduces festive updates for the chat interface on iOS",
-     "link": "https://wabetainfo.com/whatsapp-introduces-festive-updates-for-the-chat-interface-on-ios/",
-     "datum": "2026-12-25T12:37:28+00:00",
-     "text": "WhatsApp is rolling out a new full-screen animation when users send the Snowflake emoji. The snow falls from the top of the chat to cover the conversation screen. WhatsApp is also bringing back the Party Popper emoji to the reaction tray. Key Points Details …",
      "art": "48h"
     }
    ],
    "hinweise": [],
    "status": "✅",
-   "neuester": "2026-12-27T00:00:07+00:00",
+   "neuester": "2026-12-28T00:00:05+00:00",
    "anzahl_im_feed": 10,
    "links_auf_seite": 10,
-   "zeichen": 4836,
-   "schon_gemeldet": 2,
+   "zeichen": 4917,
+   "schon_gemeldet": 1,
    "verlauf": [
-    [
-     "21.12.",
-     "✅"
-    ],
     [
      "22.12.",
      "✅"
@@ -597,6 +591,10 @@
     ],
     [
      "27.12.",
+     "✅"
+    ],
+    [
+     "28.12.",
      "✅"
     ]
    ]
@@ -611,13 +609,9 @@
    "status": "💤",
    "neuester": null,
    "links_auf_seite": 20,
-   "zeichen": 5442,
+   "zeichen": 5513,
    "schon_gemeldet": 0,
    "verlauf": [
-    [
-     "21.12.",
-     "💤"
-    ],
     [
      "22.12.",
      "💤"
@@ -640,6 +634,10 @@
     ],
     [
      "27.12.",
+     "💤"
+    ],
+    [
+     "28.12.",
      "💤"
     ]
    ]
@@ -659,10 +657,6 @@
    "schon_gemeldet": 0,
    "verlauf": [
     [
-     "21.12.",
-     "💤"
-    ],
-    [
      "22.12.",
      "💤"
     ],
@@ -684,6 +678,10 @@
     ],
     [
      "27.12.",
+     "💤"
+    ],
+    [
+     "28.12.",
      "💤"
     ]
    ]
@@ -703,10 +701,6 @@
    "schon_gemeldet": 0,
    "verlauf": [
     [
-     "21.12.",
-     "🚫"
-    ],
-    [
      "22.12.",
      "✅"
     ],
@@ -729,6 +723,10 @@
     [
      "27.12.",
      "🚫"
+    ],
+    [
+     "28.12.",
+     "🚫"
     ]
    ]
   },
@@ -747,10 +745,6 @@
    "schon_gemeldet": 0,
    "verlauf": [
     [
-     "21.12.",
-     "❄️"
-    ],
-    [
      "22.12.",
      "✅"
     ],
@@ -772,6 +766,10 @@
     ],
     [
      "27.12.",
+     "❄️"
+    ],
+    [
+     "28.12.",
      "❄️"
     ]
    ]
@@ -787,19 +785,15 @@
      "link": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
      "datum": "2026-12-26T20:56:38+00:00",
      "text": "There’s been a sharp downturn in the financial prospects for most influencers.",
-     "art": "neu"
+     "art": "48h"
     }
    ],
    "hinweise": [],
    "status": "✅",
    "neuester": "2026-12-26T20:56:38+00:00",
    "anzahl_im_feed": 20,
-   "schon_gemeldet": 0,
+   "schon_gemeldet": 1,
    "verlauf": [
-    [
-     "21.12.",
-     "✅"
-    ],
     [
      "22.12.",
      "✅"
@@ -822,6 +816,10 @@
     ],
     [
      "27.12.",
+     "✅"
+    ],
+    [
+     "28.12.",
      "✅"
     ]
    ]
@@ -833,67 +831,21 @@
    "test": false,
    "neu": [
     {
-     "titel": "Daily Search Forum Recap: December 25, 2026",
-     "link": "https://www.seroundtable.com/recap-12-25-2026-42858.html",
-     "datum": "2026-12-25T15:00:00+00:00",
-     "text": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web. Google said the Search Console MCP will be taken down. John Mueller, 19 years in a row...",
-     "art": "48h"
-    },
-    {
-     "titel": "Search News Buzz Video Recap: Google's Broken Contract With The Web, AI Visibility Abuse, New AI Ad Formats & Christmas Spirit Search Features",
-     "link": "https://www.seroundtable.com/video-12-25-2026-42849.html",
-     "datum": "2026-12-25T13:01:00+00:00",
-     "text": "Merry Christmas and Happy Holidays - this week we covered that blog post Google deleted that admitted fewer people click through from AI search and that it broke its contract with the web. Google also had confusing markdown",
-     "art": "48h"
-    },
-    {
-     "titel": "Google's John Mueller Working On Christmas (2026 Edition)",
-     "link": "https://www.seroundtable.com/google-john-mueller-working-on-christmas-42855.html",
-     "datum": "2026-12-25T12:51:00+00:00",
-     "text": "For the past 19 or so years, Google's John Mueller has worked on Christmas to support those who need help with their Google Search ranking and SEO concerns.",
-     "art": "48h"
-    },
-    {
-     "titel": "Google Asking If The Discover Feed Is Too Salesy",
-     "link": "https://www.seroundtable.com/google-discover-feed-selling-survery-41387.html",
-     "datum": "2026-12-25T12:41:00+00:00",
-     "text": "Sometimes the Google Discover feed might show you products or stories about products or services. And Google wants to know, if by doing that, the Discover feed is too salesy and pushing products and services on you too much.",
-     "art": "48h"
-    },
-    {
-     "titel": "Bing Tests Dotted Underlines In Search Snippets",
-     "link": "https://www.seroundtable.com/bing-dotted-underlines-search-snippets-41635.html",
-     "datum": "2026-12-25T12:31:00+00:00",
-     "text": "Microsoft Bing is testing dotted underlined words in the search results snippet. I believe you can click on the dotted underlined word and be taken to a new set of search results.",
-     "art": "48h"
-    },
-    {
-     "titel": "Bing Home Page Continue Exploring Box With Previous Queries",
-     "link": "https://www.seroundtable.com/bing-continue-exploring-42212.html",
-     "datum": "2026-12-25T12:21:00+00:00",
-     "text": "Microsoft is testing a new box on the Bing Search home page that says \"Continue exploring.\" The box appears to show previous searches and queries the searcher has entered, prompting them to return to those searches to continue exploring those topics.",
-     "art": "48h"
-    },
-    {
-     "titel": "Bing Tests Underlined Search Descriptions",
-     "link": "https://www.seroundtable.com/bing-testing-underlined-search-descriptions-41579.html",
-     "datum": "2026-12-25T12:11:00+00:00",
-     "text": "Microsoft Bing is testing underlining the search descriptions when you hover your mouse cursor over the Bing Search result snippets. I don't think we've seen Bing test this with the description, we have with the title in the snippet but not the description.",
-     "art": "48h"
+     "titel": "Reports Of Spike In Google Business Profile Suspensions Over Christmas",
+     "link": "https://www.seroundtable.com/reports-google-business-profile-suspensions-42863.html",
+     "datum": "2026-12-27T18:24:00+00:00",
+     "text": "I am hearing reports of a large spike in the number of businesses receiving suspension notices for their Google Business Profiles. This seems to have started around December 23rd and continued through the Christmas holiday.",
+     "art": "neu"
     }
    ],
    "hinweise": [],
    "status": "✅",
-   "neuester": "2026-12-25T15:00:00+00:00",
+   "neuester": "2026-12-27T18:24:00+00:00",
    "anzahl_im_feed": 15,
    "links_auf_seite": 28,
-   "zeichen": 4084,
-   "schon_gemeldet": 7,
+   "zeichen": 4098,
+   "schon_gemeldet": 0,
    "verlauf": [
-    [
-     "21.12.",
-     "✅"
-    ],
     [
      "22.12.",
      "✅"
@@ -916,6 +868,10 @@
     ],
     [
      "27.12.",
+     "✅"
+    ],
+    [
+     "28.12.",
      "✅"
     ]
    ]
@@ -937,10 +893,6 @@
    "schon_gemeldet": 0,
    "verlauf": [
     [
-     "21.12.",
-     "❄️"
-    ],
-    [
      "22.12.",
      "✅"
     ],
@@ -962,6 +914,10 @@
     ],
     [
      "27.12.",
+     "❄️"
+    ],
+    [
+     "28.12.",
      "❄️"
     ]
    ]
@@ -971,27 +927,14 @@
    "name": "Dr. Web",
    "liste": "B",
    "test": false,
-   "neu": [
-    {
-     "titel": "Facebook, Instagram und Reddit verlieren nach Googles Update Sichtbarkeit",
-     "link": "https://www.drweb.de/core-update-dezember-soziale-netzwerke-verlieren/",
-     "datum": "2026-12-25T13:42:20+00:00",
-     "text": "Facebook, Instagram und Reddit sind auf google.de seit Anfang Dezember deutlich seltener zu sehen, wie eine Auswertung des Analyse-Anbieters SISTRIX zeigt. Verglichen werden die Tage vor und nach dem Core Update, also einer großen Änderung an Googles …",
-     "art": "48h",
-     "datei": "seiten/artikel/2026-12-26_drweb_b4473eccec.md"
-    }
-   ],
+   "neu": [],
    "hinweise": [],
    "status": "✅",
-   "neuester": "2026-12-27T05:44:12+00:00",
+   "neuester": "2026-12-28T05:51:50+00:00",
    "anzahl_im_feed": 50,
-   "ausgefiltert": 27,
-   "schon_gemeldet": 1,
+   "ausgefiltert": 28,
+   "schon_gemeldet": 0,
    "verlauf": [
-    [
-     "21.12.",
-     "✅"
-    ],
     [
      "22.12.",
      "✅"
@@ -1014,6 +957,10 @@
     ],
     [
      "27.12.",
+     "✅"
+    ],
+    [
+     "28.12.",
      "✅"
     ]
    ]
@@ -1031,10 +978,6 @@
    "schon_gemeldet": 0,
    "verlauf": [
     [
-     "21.12.",
-     "💤"
-    ],
-    [
      "22.12.",
      "💤"
     ],
@@ -1056,6 +999,10 @@
     ],
     [
      "27.12.",
+     "💤"
+    ],
+    [
+     "28.12.",
      "💤"
     ]
    ]
@@ -1070,14 +1017,10 @@
    "status": "💤",
    "neuester": null,
    "links_auf_seite": 113,
-   "zeichen": 20836,
+   "zeichen": 20828,
    "ausgefiltert": 0,
    "schon_gemeldet": 0,
    "verlauf": [
-    [
-     "21.12.",
-     "💤"
-    ],
     [
      "22.12.",
      "✅"
@@ -1100,6 +1043,10 @@
     ],
     [
      "27.12.",
+     "💤"
+    ],
+    [
+     "28.12.",
      "💤"
     ]
    ]
@@ -1117,10 +1064,6 @@
    "schon_gemeldet": 0,
    "verlauf": [
     [
-     "21.12.",
-     "💤"
-    ],
-    [
      "22.12.",
      "💤"
     ],
@@ -1143,6 +1086,10 @@
     [
      "27.12.",
      "💤"
+    ],
+    [
+     "28.12.",
+     "💤"
     ]
    ]
   },
@@ -1153,94 +1100,111 @@
    "test": false,
    "neu": [
     {
+     "titel": "YouTube’s Link-Sharing Setting Can Reveal Your Channel by Default",
+     "link": "https://wersm.com/youtube-link-sharing-channel-visibility-privacy/",
+     "datum": "2026-12-27T22:51:37+00:00",
+     "text": "YouTube’s messaging feature can expose a sender’s channel details when recipients open shared links in the app. Here is what the setting does and how to switch it off.",
+     "art": "neu"
+    },
+    {
+     "titel": "Creator Marketing’s 2027 Shift: Creative Value Over Reach",
+     "link": "https://wersm.com/creator-marketing-2027-creative-value-over-reach/",
+     "datum": "2026-12-27T22:50:04+00:00",
+     "text": "Digiday’s interviews point to a creator-marketing year shaped by original ideas, longer storytelling and less fixation on follower counts. Here is what brands should test, and what remains prediction.",
+     "art": "neu"
+    },
+    {
+     "titel": "YouTube Music Adds Full-Screen Art and Library Pins",
+     "link": "https://wersm.com/youtube-music-full-screen-art-library-pins/",
+     "datum": "2026-12-27T22:47:40+00:00",
+     "text": "YouTube Music is rolling out an optional full-screen album-art view and Library pins, giving listeners more control over playback and quicker access to favorites.",
+     "art": "neu"
+    },
+    {
+     "titel": "WhatsApp Begins Rolling Out Post-Quantum Encryption",
+     "link": "https://wersm.com/whatsapp-post-quantum-encryption-rollout/",
+     "datum": "2026-12-27T22:45:18+00:00",
+     "text": "WhatsApp has started rolling out hybrid post-quantum protection for one-to-one end-to-end encrypted messages, with more platforms and surfaces planned for early 2027.",
+     "art": "neu"
+    },
+    {
+     "titel": "Reddit Appears in Most Google AI Overviews for B2B Buyer Searches",
+     "link": "https://wersm.com/reddit-google-ai-overviews-b2b-buyer-searches/",
+     "datum": "2026-12-27T22:43:40+00:00",
+     "text": "A December analysis found Reddit threads cited in nine of 13 Google AI Overviews for B2B software searches, including cases where Reddit did not rank in the top 10 organic results.",
+     "art": "neu"
+    },
+    {
      "titel": "Why Mid-Tier Influencers Are Feeling the Squeeze",
      "link": "https://wersm.com/mid-tier-influencers-creator-deals-income-squeeze/",
      "datum": "2026-12-27T00:30:25+00:00",
      "text": "A fresh report describes shrinking earnings and tougher terms for creators with 100,000 to 500,000 followers, even as influencer budgets grow.",
-     "art": "neu"
+     "art": "48h"
     },
     {
      "titel": "Meta’s New 90-Day Setting Could Expand Ad Conversion Matching",
      "link": "https://wersm.com/meta-90-day-ad-conversion-matching/",
      "datum": "2026-12-27T00:26:23+00:00",
      "text": "Meta advertisers are seeing an Events Manager setting that can match later website events to customer information for up to 90 days, extending the attribution picture while raising questions about data controls.",
-     "art": "neu"
+     "art": "48h"
     },
     {
      "titel": "Meta’s New AI Paper Tells Marketers Speed Is Not the Same as Value",
      "link": "https://wersm.com/meta-ai-marketing-whitepaper-human-expertise/",
      "datum": "2026-12-26T21:12:15+00:00",
      "text": "Meta’s first “From Output to Outcome” white paper argues that AI-generated speed only creates business value when experts guide, evaluate and put the time saved to productive use.",
-     "art": "neu"
+     "art": "48h"
     },
     {
      "titel": "What 2026’s Creator Economy Winners Reveal About 2027",
      "link": "https://wersm.com/creator-economy-winners-losers-2026-2027/",
      "datum": "2026-12-26T18:11:21+00:00",
      "text": "TikTok Shop’s sales surge, creator-led broadcasting and niche expertise defined 2026. For marketers, 2027’s tests will be measurement, originality and stronger partnerships.",
-     "art": "neu"
+     "art": "48h"
     },
     {
      "titel": "TikTok Is Helping Bring Gen Z Back to Movie Theaters",
      "link": "https://wersm.com/tiktok-gen-z-movie-theater-visits/",
      "datum": "2026-12-26T18:05:29+00:00",
      "text": "Cinema United reports Gen Z averaged 6.2 theater visits in 2026, up 35% from 2022. TikTok’s reach is helping turn online film discovery into ticket sales.",
-     "art": "neu"
+     "art": "48h"
     },
     {
      "titel": "Spotify’s New DJ Hardware Support Could Shape Your New Year’s Eve Set",
      "link": "https://wersm.com/spotify-alphatheta-dj-hardware-new-years-eve/",
      "datum": "2026-12-26T18:04:19+00:00",
      "text": "Spotify’s holiday guide points Premium subscribers to compatible AlphaTheta decks, Smart Reorder and Jam for mixing or co-curating a New Year’s Eve soundtrack.",
-     "art": "neu"
+     "art": "48h"
     },
     {
      "titel": "TikTok Shop Is Betting Creators Still Matter in an AI Shopping Era",
      "link": "https://wersm.com/tiktok-shop-creators-ai-shopping-era/",
      "datum": "2026-12-26T18:00:09+00:00",
      "text": "TikTok Shop is pairing AI seller tools with creator-led discovery, livestreams and recommendations. Its strategy puts human connection at the center of social commerce.",
-     "art": "neu"
+     "art": "48h"
     },
     {
      "titel": "Meta’s AI Answers Raise Fresh Questions About Publisher Traffic",
      "link": "https://wersm.com/meta-ai-answers-publisher-traffic-lawsuit/",
      "datum": "2026-12-26T17:58:14+00:00",
      "text": "Unredacted court filings cited by The Verge show Meta employees discussing how AI answers could divert readers from publishers, as Entrepreneur alleges its content helped train Llama 4.",
-     "art": "neu"
+     "art": "48h"
     },
     {
      "titel": "Walmart Connect Tests Creator Ads With Sales Measurement",
      "link": "https://wersm.com/walmart-connect-creator-ads-sales-measurement/",
      "datum": "2026-12-26T17:53:40+00:00",
      "text": "Walmart is testing a service that matches creators to advertisers, amplifies content through paid Meta and TikTok campaigns and measures sales through Walmart Connect.",
-     "art": "neu"
-    },
-    {
-     "titel": "Ocean Spray’s Bog-Side Santa Story Shows the Power of Brand Voice",
-     "link": "https://wersm.com/ocean-spray-threads-santa-brand-voice/",
-     "datum": "2026-12-25T17:14:10+00:00",
-     "text": "Ocean Spray’s Christmas Eve Threads post turned a surreal cranberry-bog Santa story into a timely lesson in distinctive brand voice and social storytelling.",
-     "art": "48h"
-    },
-    {
-     "titel": "Creator Campaign Data Shows Format Matters as Much as Payment",
-     "link": "https://wersm.com/creator-campaign-format-sponsored-gifted-performance/",
-     "datum": "2026-12-25T17:11:51+00:00",
-     "text": "Digiday’s analysis of 1,755 social posts finds sponsored content generally drew more engagement and reach, but gifted product demos were the exception. The findings offer marketers a sharper way to brief creator partnerships.",
      "art": "48h"
     }
    ],
    "hinweise": [],
    "status": "✅",
-   "neuester": "2026-12-27T00:30:25+00:00",
+   "neuester": "2026-12-27T22:52:17+00:00",
    "anzahl_im_feed": 60,
-   "ausgefiltert": 6,
-   "schon_gemeldet": 2,
+   "ausgefiltert": 2,
+   "schon_gemeldet": 9,
    "verlauf": [
-    [
-     "21.12.",
-     "✅"
-    ],
     [
      "22.12.",
      "✅"
@@ -1264,6 +1228,10 @@
     [
      "27.12.",
      "✅"
+    ],
+    [
+     "28.12.",
+     "✅"
     ]
    ]
   },
@@ -1281,16 +1249,12 @@
    "ausgabe": {
     "link": "https://geekout.mattnavarra.com/p/tiktok-eu-fine-addictive-design",
     "titel": "TikTok's €1.9bn EU Fine for Addictive Design, Explained",
-    "zeichen": 28743,
+    "zeichen": 28688,
     "neu": false,
     "datei": "seiten/geekout_neueste.md"
    },
    "schon_gemeldet": 0,
    "verlauf": [
-    [
-     "21.12.",
-     "💤"
-    ],
     [
      "22.12.",
      "💤"
@@ -1313,6 +1277,10 @@
     ],
     [
      "27.12.",
+     "💤"
+    ],
+    [
+     "28.12.",
      "💤"
     ]
    ]
@@ -1331,16 +1299,12 @@
    "ausgabe": {
     "link": "https://lindseygamble.beehiiv.com/p/inside-epidemic-sound-s-network-of-50-000-creators",
     "titel": "Inside Epidemic Sound’s Network of 50,000 Creators 🎵",
-    "zeichen": 12959,
+    "zeichen": 12880,
     "neu": false,
     "datei": "seiten/lindsey_gamble_neueste.md"
    },
    "schon_gemeldet": 0,
    "verlauf": [
-    [
-     "21.12.",
-     "💤"
-    ],
     [
      "22.12.",
      "💤"
@@ -1363,6 +1327,10 @@
     ],
     [
      "27.12.",
+     "💤"
+    ],
+    [
+     "28.12.",
      "💤"
     ]
    ]
@@ -1380,10 +1348,6 @@
    "schon_gemeldet": 0,
    "verlauf": [
     [
-     "21.12.",
-     "💤"
-    ],
-    [
      "22.12.",
      "✅"
     ],
@@ -1405,6 +1369,10 @@
     ],
     [
      "27.12.",
+     "💤"
+    ],
+    [
+     "28.12.",
      "💤"
     ]
    ]
@@ -1423,10 +1391,6 @@
    "schon_gemeldet": 0,
    "verlauf": [
     [
-     "21.12.",
-     "💤"
-    ],
-    [
      "22.12.",
      "💤"
     ],
@@ -1448,6 +1412,10 @@
     ],
     [
      "27.12.",
+     "💤"
+    ],
+    [
+     "28.12.",
      "💤"
     ]
    ]
@@ -1466,10 +1434,6 @@
    "schon_gemeldet": 0,
    "verlauf": [
     [
-     "21.12.",
-     "✅"
-    ],
-    [
      "22.12.",
      "✅"
     ],
@@ -1491,6 +1455,10 @@
     ],
     [
      "27.12.",
+     "💤"
+    ],
+    [
+     "28.12.",
      "💤"
     ]
    ]
@@ -1511,10 +1479,6 @@
    "schon_gemeldet": 0,
    "verlauf": [
     [
-     "21.12.",
-     "❄️"
-    ],
-    [
      "22.12.",
      "❄️"
     ],
@@ -1536,6 +1500,10 @@
     ],
     [
      "27.12.",
+     "❄️"
+    ],
+    [
+     "28.12.",
      "❄️"
     ]
    ]
@@ -1553,10 +1521,6 @@
    "schon_gemeldet": 0,
    "verlauf": [
     [
-     "21.12.",
-     "💤"
-    ],
-    [
      "22.12.",
      "✅"
     ],
@@ -1578,6 +1542,10 @@
     ],
     [
      "27.12.",
+     "💤"
+    ],
+    [
+     "28.12.",
      "💤"
     ]
    ]
@@ -1597,10 +1565,6 @@
    "schon_gemeldet": 0,
    "verlauf": [
     [
-     "21.12.",
-     "💤"
-    ],
-    [
      "22.12.",
      "✅"
     ],
@@ -1622,6 +1586,10 @@
     ],
     [
      "27.12.",
+     "💤"
+    ],
+    [
+     "28.12.",
      "💤"
     ]
    ]
@@ -1640,10 +1608,6 @@
    "schon_gemeldet": 0,
    "verlauf": [
     [
-     "21.12.",
-     "💤"
-    ],
-    [
      "22.12.",
      "💤"
     ],
@@ -1666,6 +1630,10 @@
     [
      "27.12.",
      "💤"
+    ],
+    [
+     "28.12.",
+     "💤"
     ]
    ]
   },
@@ -1682,10 +1650,6 @@
    "neuester": null,
    "schon_gemeldet": 0,
    "verlauf": [
-    [
-     "21.12.",
-     "💤"
-    ],
     [
      "22.12.",
      "🚫"
@@ -1708,6 +1672,10 @@
     ],
     [
      "27.12.",
+     "🚫"
+    ],
+    [
+     "28.12.",
      "🚫"
     ]
    ]
@@ -1727,10 +1695,6 @@
    "schon_gemeldet": 0,
    "verlauf": [
     [
-     "21.12.",
-     "💤"
-    ],
-    [
      "22.12.",
      "🚫"
     ],
@@ -1752,6 +1716,10 @@
     ],
     [
      "27.12.",
+     "🚫"
+    ],
+    [
+     "28.12.",
      "🚫"
     ]
    ]
@@ -1763,64 +1731,22 @@
    "test": false,
    "neu": [
     {
-     "titel": "ShopMy Passes LTK and MAC Falls From First to 11th in YouTube’s ‘Get Ready With Me’ Videos, GRWM Index Finds",
-     "link": "https://www.netinfluencer.com/youtube-grwm-index-q3-2026-shopmy-passes-ltk-mac-falls/",
-     "datum": "2026-12-25T16:29:20+00:00",
-     "text": "ShopMy passed LTK among shopping apps and MAC Cosmetics fell from first place to 11th in share of voice inside YouTube’s “Get Ready With Me” videos in the third quarter of 2026, according to the Q3 2026 YouTube GRWM Index from Net Influencer and creator …",
-     "art": "48h"
+     "titel": "What Is the Most Overhyped Thing in the Creator Economy Heading Into 2027? 47 Professionals Answer",
+     "link": "https://www.netinfluencer.com/what-is-the-most-overhyped-thing-in-the-creator-economy-heading-into-2027-47-professionals-answer/",
+     "datum": "2026-12-27T14:27:13+00:00",
+     "text": "Several ideas dominated Creator Economy conference stages and press coverage in 2026, among them AI-generated creators, clipping, AI shopping visibility, creator-owned media companies, live shopping, and paid-per-view UGC. That attention does not guarantee a …",
+     "art": "neu"
     },
     {
-     "titel": "How TBPN Became a Tech Culture Phenomenon and Turned 200,000 Viewers Into a Sponsorship Business",
-     "link": "https://www.netinfluencer.com/how-tbpn-became-a-tech-culture-phenomenon/",
-     "datum": "2026-12-25T16:04:36+00:00",
-     "text": "John Coogan and Jordi Hays, the founders of the daily live tech show TBPN, told David Senra in a podcast episode published December 23 that the show became a fixture of the tech industry by serving about 200,000 people and staging each broadcast like 1980s …",
-     "art": "48h"
-    },
-    {
-     "titel": "Senior Performance Creative Strategist Clera · Remote",
-     "link": "https://www.netinfluencer.com/jobs/senior-performance-creative-strategist-at-clera-new-york-city-6/",
+     "titel": "Physician Partnerships Manager, Tampa Grow Therapy · Remote",
+     "link": "https://www.netinfluencer.com/jobs/physician-partnerships-manager-tampa-at-grow-therapy/",
      "datum": null,
      "text": "",
      "art": "seite"
     },
     {
-     "titel": "Video Editor - NYC Serhant · New York City, United States",
-     "link": "https://www.netinfluencer.com/jobs/video-editor-nyc-at-serhant/",
-     "datum": null,
-     "text": "",
-     "art": "seite"
-    },
-    {
-     "titel": "Senior Account Manager, Affiliate Marketing Acceleration Partners · Los Angeles, United States",
-     "link": "https://www.netinfluencer.com/jobs/senior-account-manager-affiliate-marketing-at-acceleration-partners/",
-     "datum": null,
-     "text": "",
-     "art": "seite"
-    },
-    {
-     "titel": "Paid Social Manager WPP Media · New York City, United States",
-     "link": "https://www.netinfluencer.com/jobs/paid-social-manager-at-wpp-media-new-york-city/",
-     "datum": null,
-     "text": "",
-     "art": "seite"
-    },
-    {
-     "titel": "Senior Data Product Manager Launch Metrics · Remote",
-     "link": "https://www.netinfluencer.com/jobs/senior-data-product-manager-at-launch-metrics/",
-     "datum": null,
-     "text": "",
-     "art": "seite"
-    },
-    {
-     "titel": "Senior Social Media Strategist Red Bull · Milan, Italy",
-     "link": "https://www.netinfluencer.com/jobs/senior-social-media-strategist-at-red-bull/",
-     "datum": null,
-     "text": "",
-     "art": "seite"
-    },
-    {
-     "titel": "DIGITAL CAMPAIGN MANAGER | ONLINE TELEHEALTH SALES Wowsuite · Halifax, Canada",
-     "link": "https://www.netinfluencer.com/jobs/digital-campaign-manager-online-telehealth-sales-at-wowsuite/",
+     "titel": "Paid Social Manager Klick · Toronto, Canada",
+     "link": "https://www.netinfluencer.com/jobs/paid-social-manager-at-klick-toronto-2/",
      "datum": null,
      "text": "",
      "art": "seite"
@@ -1828,16 +1754,12 @@
    ],
    "hinweise": [],
    "status": "✅",
-   "neuester": "2026-12-25T16:29:20+00:00",
+   "neuester": "2026-12-27T14:27:13+00:00",
    "anzahl_im_feed": 10,
    "links_auf_seite": 48,
-   "zeichen": 8464,
-   "schon_gemeldet": 2,
+   "zeichen": 8431,
+   "schon_gemeldet": 0,
    "verlauf": [
-    [
-     "21.12.",
-     "✅"
-    ],
     [
      "22.12.",
      "✅"
@@ -1860,6 +1782,10 @@
     ],
     [
      "27.12.",
+     "✅"
+    ],
+    [
+     "28.12.",
      "✅"
     ]
    ]
@@ -1869,18 +1795,22 @@
    "name": "9to5Mac",
    "liste": "C",
    "test": false,
-   "neu": [],
+   "neu": [
+    {
+     "titel": "Apple Music Club will air 12 exclusive DJ mixes for free on New Year’s Eve",
+     "link": "https://9to5mac.com/2026/12/27/apple-music-club-free-new-years-eve-dj-mixes/",
+     "datum": "2026-12-28T02:25:44+00:00",
+     "text": "Apple Music Club will air 12 exclusive DJ mixes on New Year’s Eve. You can listen live for free, even if you don’t subscribe to Apple Music. more…",
+     "art": "neu"
+    }
+   ],
    "hinweise": [],
    "status": "✅",
-   "neuester": "2026-12-27T04:47:59+00:00",
+   "neuester": "2026-12-28T02:39:52+00:00",
    "anzahl_im_feed": 100,
-   "ausgefiltert": 7,
+   "ausgefiltert": 4,
    "schon_gemeldet": 0,
    "verlauf": [
-    [
-     "21.12.",
-     "✅"
-    ],
     [
      "22.12.",
      "✅"
@@ -1903,6 +1833,10 @@
     ],
     [
      "27.12.",
+     "✅"
+    ],
+    [
+     "28.12.",
      "✅"
     ]
    ]
@@ -1914,66 +1848,55 @@
    "test": false,
    "neu": [
     {
-     "titel": "YouTube ads aimed at Paris can now reach people who only dream of it",
-     "link": "https://ppc.land/youtube-ads-aimed-at-paris-can-now-reach-people-who-only-dream-of-it/",
-     "datum": "2026-12-26T12:06:05+00:00",
-     "text": "Two YouTube campaign types gain a location setting that counts curiosity, not just presence. Google calls it optional, and has yet to say what it does to reach.",
+     "titel": "Ogg Vorbis",
+     "link": "https://ppc.land/ogg-vorbis/",
+     "datum": "2026-12-28T05:21:12+00:00",
+     "text": "Ogg Vorbis is an open, royalty-free format for compressed audio, best known as the codec in which Spotify stores and streams most of its music to listeners.",
      "art": "neu"
     },
     {
-     "titel": "Brussels wants Frontex watching social media. A watchdog wants limits",
-     "link": "https://ppc.land/brussels-wants-frontex-watching-social-media-a-watchdog-wants-limits/",
-     "datum": "2026-12-26T11:55:21+00:00",
-     "text": "EU privacy supervisor lists 31 changes to a bill that lets the border agency scan public posts and alert platforms. When does risk analysis become policing?",
+     "titel": "Lyria",
+     "link": "https://ppc.land/lyria/",
+     "datum": "2026-12-28T05:17:36+00:00",
+     "text": "Lyria is Google DeepMind's family of music generation models, which turn text, images or recordings into songs with vocals, used in Gemini, YouTube and the API.",
      "art": "neu"
     },
     {
-     "titel": "Meta booked $114bn in Ireland. Profit in the rest of the EU: $315m",
-     "link": "https://ppc.land/meta-booked-114bn-in-ireland-profit-in-the-rest-of-the-eu-315m/",
-     "datum": "2026-12-26T11:34:42+00:00",
-     "text": "Facebook and Instagram ads bring in about €858m a year in Austria. Meta's EU tax report shows €1.4m and no staff there. Where does Europe's ad money end up?",
+     "titel": "Favorites (Google Search)",
+     "link": "https://ppc.land/google-search-favorites/",
+     "datum": "2026-12-27T22:05:12+00:00",
+     "text": "Favorites in Google Search are sites and creators a reader picks to see more often. How they replaced Preferred Sources, where they appear and what is unknown.",
      "art": "neu"
     },
     {
-     "titel": "Affiliate partnerships boost",
-     "link": "https://ppc.land/affiliate-partnerships-boost/",
-     "datum": "2026-12-26T11:17:29+00:00",
-     "text": "Affiliate partnerships boost is a YouTube and Google Ads beta that lets merchants run creators' product-tagged Shopping affiliate videos as paid Demand Gen ads.",
+     "titel": "_fbp cookie",
+     "link": "https://ppc.land/fbp-cookie/",
+     "datum": "2026-12-27T21:47:20+00:00",
+     "text": "_fbp cookie is the browser identifier that the Meta Pixel stores on a website. How its value is built, how long it lasts and why court papers keep naming it.",
      "art": "neu"
     },
     {
-     "titel": "Ad authorization",
-     "link": "https://ppc.land/ad-authorization/",
-     "datum": "2026-12-25T20:53:16+00:00",
-     "text": "Ad authorization is the identity and location check that platforms such as Meta require before an advertiser can run political, election or social issue ads.",
-     "art": "48h"
+     "titel": "Meta's Q5 guide for game makers landed two days after Q5 began",
+     "link": "https://ppc.land/metas-q5-guide-for-game-makers-landed-two-days-after-q5-began/",
+     "datum": "2026-12-27T21:30:30+00:00",
+     "text": "Views got cheaper, but Meta's own chart shows cost per result peaking on Christmas Eve. Studios had one day to approve budgets. Which Q5 were they planning for?",
+     "art": "neu"
     },
     {
-     "titel": "Watch history",
-     "link": "https://ppc.land/watch-history/",
-     "datum": "2026-12-25T10:58:35+00:00",
-     "text": "Watch history is the log of videos a signed-in viewer has played, which platforms such as YouTube use to rank recommendations, personalise ads and estimate age.",
-     "art": "48h"
-    },
-    {
-     "titel": "WhatsApp Business",
-     "link": "https://ppc.land/whatsapp-business/",
-     "datum": "2026-12-25T10:49:58+00:00",
-     "text": "WhatsApp Business is Meta's name for a free small-business app and a paid API platform letting companies message customers, now billed per message by type.",
-     "art": "48h"
+     "titel": "He tried to limit Meta's AI agent. He says it read his Signal anyway",
+     "link": "https://ppc.land/he-tried-to-limit-metas-ai-agent-he-says-it-read-his-signal-anyway/",
+     "datum": "2026-12-27T21:10:15+00:00",
+     "text": "David Ramirez wants to sue for every US Muse user, seeking $5,000 per California violation. Meta points to its controls. What does the complaint actually show?",
+     "art": "neu"
     }
    ],
    "hinweise": [],
    "status": "✅",
-   "neuester": "2026-12-26T18:56:59+00:00",
+   "neuester": "2026-12-28T06:09:50+00:00",
    "anzahl_im_feed": 100,
-   "ausgefiltert": 47,
-   "schon_gemeldet": 3,
+   "ausgefiltert": 94,
+   "schon_gemeldet": 0,
    "verlauf": [
-    [
-     "21.12.",
-     "✅"
-    ],
     [
      "22.12.",
      "✅"
@@ -1996,6 +1919,10 @@
     ],
     [
      "27.12.",
+     "✅"
+    ],
+    [
+     "28.12.",
      "✅"
     ]
    ]
@@ -2005,18 +1932,23 @@
    "name": "Android Authority",
    "liste": "C",
    "test": false,
-   "neu": [],
+   "neu": [
+    {
+     "titel": "This clever AAWireless trick brings YouTube to unsupported Android Auto cars",
+     "link": "https://www.androidauthority.com/youtube-on-unsupported-older-android-auto-cars-workaround-3749984/",
+     "datum": "2026-12-28T02:34:28+00:00",
+     "text": "Your car might already support YouTube on Android Auto, thanks to this workaround.",
+     "art": "neu",
+     "datei_fehler": "HTTP 403"
+    }
+   ],
    "hinweise": [],
    "status": "✅",
-   "neuester": "2026-12-26T10:00:35+00:00",
+   "neuester": "2026-12-28T04:41:08+00:00",
    "anzahl_im_feed": 80,
-   "ausgefiltert": 1,
+   "ausgefiltert": 5,
    "schon_gemeldet": 0,
    "verlauf": [
-    [
-     "21.12.",
-     "✅"
-    ],
     [
      "22.12.",
      "✅"
@@ -2039,6 +1971,10 @@
     ],
     [
      "27.12.",
+     "✅"
+    ],
+    [
+     "28.12.",
      "✅"
     ]
    ]
@@ -2051,15 +1987,11 @@
    "neu": [],
    "hinweise": [],
    "status": "✅",
-   "neuester": "2026-12-26T16:51:27+00:00",
+   "neuester": "2026-12-27T22:40:13+00:00",
    "anzahl_im_feed": 20,
-   "ausgefiltert": 3,
+   "ausgefiltert": 5,
    "schon_gemeldet": 0,
    "verlauf": [
-    [
-     "21.12.",
-     "💤"
-    ],
     [
      "22.12.",
      "✅"
@@ -2082,6 +2014,10 @@
     ],
     [
      "27.12.",
+     "✅"
+    ],
+    [
+     "28.12.",
      "✅"
     ]
    ]
