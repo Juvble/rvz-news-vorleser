@@ -1,7 +1,7 @@
 # Inside Epidemic Sound’s Network of 50,000 Creators 🎵
 
 Quelle: https://lindseygamble.beehiiv.com/p/inside-epidemic-sound-s-network-of-50-000-creators
-Gelesen: 28.12. 07:15 (Berlin), 16424 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
+Gelesen: 29.12. 07:39 (Berlin), 16486 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
 
 ---
 
@@ -172,44 +172,44 @@ Login or Subscribe to participate
 
 Keep Reading
 
-Jun 1, 2026
-
-•
-
-4 min read
-
-Why Cannes Is Becoming a Must-Attend for the Creator Economy🦁
-
-From face time with brands to networking and learning, a breakdown of what creators can expect from the LIONS Creators program this year.
-
-Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/why-cannes-is-becoming-a-must-attend-for-the-creator-economy)
-
-Oct 1, 2026
+Dec 7, 2026
 
 •
 
 5 min read
 
- Best Buy Goes to TikTok Shop 📦
+Creators Are More Than an Alternative to Traditional Media 📺
 
-Best Buy will become the latest major brand to debut on TikTok Shop. 
+Creator audiences may be undervalued compared to traditional TV audiences, according to new research from Comscore.
 
 Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/best-buy-goes-to-tiktok-shop)
+ (https://lindseygamble.beehiiv.com/p/creators-are-more-than-an-alternative-to-traditional-media)
 
-Jun 16, 2026
+Sep 8, 2026
 
 •
 
-6 min read
+4 min read
 
-LinkedIn Finally Has a Creator Marketplace 💼
+Chipotle Taps 100 Creators for ‘Behind the Foil’ 🌯 
 
-Why the LinkedIn Creator Marketplace will accelerate B2B creator marketing. 
+Chipotle brings 100 creators into 50 restaurants to capture 345 hours of footage for its new national ad campaign.
 
 Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/linkedin-finally-has-a-creator-marketplace)
+ (https://lindseygamble.beehiiv.com/p/chipotle-taps-100-creators-for-behind-the-foil)
+
+Nov 3, 2026
+
+•
+
+4 min read
+
+Can Instagram Make Long-Form Video Work This Time? 🎬
+
+Instagram makes another attempt at long-form video with Features. 
+
+Lindsey Gamble
+ (https://lindseygamble.beehiiv.com/p/can-instagram-make-long-form-video-work-this-time)
 View more
  (https://lindseygamble.beehiiv.com/archive)
 Lindsey Gamble's Newsletter
