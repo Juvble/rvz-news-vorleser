@@ -1,7 +1,7 @@
 # Inside Epidemic Sound’s Network of 50,000 Creators 🎵
 
 Quelle: https://lindseygamble.beehiiv.com/p/inside-epidemic-sound-s-network-of-50-000-creators
-Gelesen: 29.12. 07:39 (Berlin), 16486 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
+Gelesen: 30.12. 07:05 (Berlin), 16438 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
 
 ---
 
@@ -172,18 +172,18 @@ Login or Subscribe to participate
 
 Keep Reading
 
-Dec 7, 2026
+Nov 24, 2026
 
 •
 
-5 min read
+6 min read
 
-Creators Are More Than an Alternative to Traditional Media 📺
+Where $116B in Creator Marketing Spend Is Going 💰
 
-Creator audiences may be undervalued compared to traditional TV audiences, according to new research from Comscore.
+Why paid media and content production are fueling creator economy growth.
 
 Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/creators-are-more-than-an-alternative-to-traditional-media)
+ (https://lindseygamble.beehiiv.com/p/where-116b-in-creator-marketing-spend-is-going)
 
 Sep 8, 2026
 
@@ -198,18 +198,18 @@ Chipotle brings 100 creators into 50 restaurants to capture 345 hours of footage
 Lindsey Gamble
  (https://lindseygamble.beehiiv.com/p/chipotle-taps-100-creators-for-behind-the-foil)
 
-Nov 3, 2026
+Oct 26, 2026
 
 •
 
-4 min read
+5 min read
 
-Can Instagram Make Long-Form Video Work This Time? 🎬
+SharkNinja's Next Creator Play: Employees & Customers 🤳🏿
 
-Instagram makes another attempt at long-form video with Features. 
+Why more brands are tapping into their employees and customers as creators. 
 
 Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/can-instagram-make-long-form-video-work-this-time)
+ (https://lindseygamble.beehiiv.com/p/sharkninja-s-next-creator-play-employees-customers)
 View more
  (https://lindseygamble.beehiiv.com/archive)
 Lindsey Gamble's Newsletter
