@@ -81,10 +81,6 @@
   "letztes_neues": "2026-12-22T22:17:44+00:00",
   "verlauf": [
    [
-    "24.12.",
-    "✅"
-   ],
-   [
     "25.12.",
     "❄️"
    ],
@@ -106,6 +102,10 @@
    ],
    [
     "30.12.",
+    "❄️"
+   ],
+   [
+    "31.12.",
     "❄️"
    ]
   ]
@@ -143,10 +143,6 @@
   "letztes_neues": "2026-12-20T23:17:11+00:00",
   "verlauf": [
    [
-    "24.12.",
-    "💤"
-   ],
-   [
     "25.12.",
     "💤"
    ],
@@ -168,6 +164,10 @@
    ],
    [
     "30.12.",
+    "💤"
+   ],
+   [
+    "31.12.",
     "💤"
    ]
   ]
@@ -209,10 +209,6 @@
   "letztes_neues": "2026-12-20T22:07:23+00:00",
   "verlauf": [
    [
-    "24.12.",
-    "💤"
-   ],
-   [
     "25.12.",
     "💤"
    ],
@@ -234,6 +230,10 @@
    ],
    [
     "30.12.",
+    "💤"
+   ],
+   [
+    "31.12.",
     "💤"
    ]
   ]
@@ -345,10 +345,6 @@
   "letztes_neues": "2026-12-23T06:00:15.891816+00:00",
   "verlauf": [
    [
-    "24.12.",
-    "💤"
-   ],
-   [
     "25.12.",
     "❄️"
    ],
@@ -370,6 +366,10 @@
    ],
    [
     "30.12.",
+    "❄️"
+   ],
+   [
+    "31.12.",
     "❄️"
    ]
   ],
@@ -392,14 +392,11 @@
    "https://about.instagram.com/about-us/careers": "2026-12-04T17:11:30.882503+00:00",
    "https://about.instagram.com/blog/announcements/instagram-close-friends-only-aneet-padda-ahaan-panday": "2026-12-12T08:00:13.701186+00:00",
    "https://about.instagram.com/download": "2026-12-22T06:00:38.966379+00:00",
-   "https://about.instagram.com/blog/announcements/introducing-strongest-standard-teens-instagram": "2026-12-24T06:02:29.597540+00:00"
+   "https://about.instagram.com/blog/announcements/introducing-strongest-standard-teens-instagram": "2026-12-24T06:02:29.597540+00:00",
+   "https://about.instagram.com/blog/announcements/instagram-2026-year-in-review": "2026-12-31T06:06:53.575043+00:00"
   },
-  "letztes_neues": "2026-12-24T06:02:29.597540+00:00",
+  "letztes_neues": "2026-12-31T06:06:53.575043+00:00",
   "verlauf": [
-   [
-    "24.12.",
-    "✅"
-   ],
    [
     "25.12.",
     "💤"
@@ -423,6 +420,10 @@
    [
     "30.12.",
     "💤"
+   ],
+   [
+    "31.12.",
+    "✅"
    ]
   ],
   "seite_basis": true
@@ -450,10 +451,6 @@
   "letztes_neues": "2026-12-18T07:26:51.303574+00:00",
   "verlauf": [
    [
-    "24.12.",
-    "💤"
-   ],
-   [
     "25.12.",
     "💤"
    ],
@@ -475,6 +472,10 @@
    ],
    [
     "30.12.",
+    "💤"
+   ],
+   [
+    "31.12.",
     "💤"
    ]
   ],
@@ -881,14 +882,22 @@
    "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b349f564fcd4edebe1123d0d9566809&url=https%3a%2f%2fnewsroom.tiktok.com%2fintroducing-the-new-creator-rewards-program%3flang%3den&c=11992613327579007600&mkt=en-us": "2026-12-30T06:05:39.269390+00:00",
    "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b349f564fcd4edebe1123d0d9566809&url=https%3a%2f%2fnewsroom.tiktok.com%2ffind-a-job-with-tiktok-resumes%3flang%3den&c=1823027888010333580&mkt=en-us": "2026-12-30T06:05:39.269390+00:00",
    "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b349f564fcd4edebe1123d0d9566809&url=https%3a%2f%2fnewsroom.tiktok.com%2fhow-tiktok-recommends-videos-for-you%3flang%3den&c=6596590791975275973&mkt=en-us": "2026-12-30T06:05:39.269390+00:00",
-   "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b349f564fcd4edebe1123d0d9566809&url=https%3a%2f%2fnewsroom.tiktok.com%2four-commitment-to-our-users-and-the-tik-tok-experience%3flang%3den&c=13486190477764239338&mkt=en-us": "2026-12-30T06:05:39.269390+00:00"
+   "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b349f564fcd4edebe1123d0d9566809&url=https%3a%2f%2fnewsroom.tiktok.com%2four-commitment-to-our-users-and-the-tik-tok-experience%3flang%3den&c=13486190477764239338&mkt=en-us": "2026-12-30T06:05:39.269390+00:00",
+   "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35f12101be4c7caa84675abcdcfdac&url=https%3a%2f%2fnewsroom.tiktok.com%2ftiktoks-response-to-the-european-commissions-decision-about-our-dsa-obligations%3flang%3den-150&c=17736243307954581563&mkt=en-us": "2026-12-31T06:06:53.575043+00:00",
+   "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35f12101be4c7caa84675abcdcfdac&url=https%3a%2f%2fnewsroom.tiktok.com%2ftips-tricks-your-guide-to-a-little-extra-holiday-magic-on-tiktok%3flang%3den&c=3961058759264351540&mkt=en-us": "2026-12-31T06:06:53.575043+00:00",
+   "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35f12101be4c7caa84675abcdcfdac&url=https%3a%2f%2fnewsroom.tiktok.com%2ftiktok-announces-season-three-of-tiktok-in-the-mix-presented-by-t-mobile-featuring-shenseea-loud-luxury-dasha-and-eric-nam%3flang%3den&c=12759196829324877255&mkt=en-us": "2026-12-31T06:06:53.575043+00:00",
+   "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35f12101be4c7caa84675abcdcfdac&url=https%3a%2f%2fnewsroom.tiktok.com%2fthe-year-on-tiktok-2026-the-moments-we-already-miss&c=6663323447658594367&mkt=en-us": "2026-12-31T06:06:53.575043+00:00",
+   "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35f12101be4c7caa84675abcdcfdac&url=https%3a%2f%2fnewsroom.tiktok.com%2ftiktok-and-made-by-us-studios-enter-partnership-to-co-produce-creator-led-micro-series%3flang%3den&c=16940964212502008889&mkt=en-us": "2026-12-31T06:06:53.575043+00:00",
+   "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35f12101be4c7caa84675abcdcfdac&url=https%3a%2f%2fnewsroom.tiktok.com%2fintroducing-the-winners-of-the-tiktok-awards-uk-ireland-2025-with-headline-partner-sky%3flang%3den-GB&c=15303828083069926453&mkt=en-us": "2026-12-31T06:06:53.575043+00:00",
+   "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35f12101be4c7caa84675abcdcfdac&url=https%3a%2f%2fnewsroom.tiktok.com%2fcreating-an-accessible-and-inclusive-tiktok%3flang%3den-150&c=1402018663055692498&mkt=en-us": "2026-12-31T06:06:53.575043+00:00",
+   "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35f12101be4c7caa84675abcdcfdac&url=https%3a%2f%2fnewsroom.tiktok.com%2fproject-clover-update-enhanced-data-security-with-norwegian-data-centre-fully-online%3flang%3den-150&c=14346106387863878965&mkt=en-us": "2026-12-31T06:06:53.575043+00:00",
+   "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35f12101be4c7caa84675abcdcfdac&url=https%3a%2f%2fnewsroom.tiktok.com%2fintroducing-the-new-creator-rewards-program%3flang%3den&c=11992613327579007600&mkt=en-us": "2026-12-31T06:06:53.575043+00:00",
+   "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35f12101be4c7caa84675abcdcfdac&url=https%3a%2f%2fnewsroom.tiktok.com%2ffind-a-job-with-tiktok-resumes%3flang%3den&c=1823027888010333580&mkt=en-us": "2026-12-31T06:06:53.575043+00:00",
+   "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35f12101be4c7caa84675abcdcfdac&url=https%3a%2f%2fnewsroom.tiktok.com%2fhow-tiktok-recommends-videos-for-you%3flang%3den&c=6596590791975275973&mkt=en-us": "2026-12-31T06:06:53.575043+00:00",
+   "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35f12101be4c7caa84675abcdcfdac&url=https%3a%2f%2fnewsroom.tiktok.com%2four-commitment-to-our-users-and-the-tik-tok-experience%3flang%3den&c=13486190477764239338&mkt=en-us": "2026-12-31T06:06:53.575043+00:00"
   },
   "letztes_neues": "2026-12-16T16:00:00+00:00",
   "verlauf": [
-   [
-    "24.12.",
-    "💤"
-   ],
    [
     "25.12.",
     "💤"
@@ -911,6 +920,10 @@
    ],
    [
     "30.12.",
+    "💤"
+   ],
+   [
+    "31.12.",
     "💤"
    ]
   ]
@@ -1135,14 +1148,18 @@
    "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training": "2026-12-30T06:05:39.269390+00:00",
    "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop": "2026-12-30T06:05:39.269390+00:00",
    "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers": "2026-12-30T06:05:39.269390+00:00",
-   "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important": "2026-12-30T06:05:39.269390+00:00"
+   "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important": "2026-12-30T06:05:39.269390+00:00",
+   "https://www.theverge.com/policy/1063798/epa-web-archive-delay": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.theverge.com/news/1063637/death-bets-prediction-market-law": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature": "2026-12-31T06:06:53.575043+00:00"
   },
-  "letztes_neues": "2026-12-29T23:24:45+00:00",
+  "letztes_neues": "2026-12-30T22:59:07+00:00",
   "verlauf": [
-   [
-    "24.12.",
-    "✅"
-   ],
    [
     "25.12.",
     "✅"
@@ -1165,6 +1182,10 @@
    ],
    [
     "30.12.",
+    "✅"
+   ],
+   [
+    "31.12.",
     "✅"
    ]
   ]
@@ -1601,14 +1622,25 @@
    "https://t3n.de/news/frohes-fest-fuer-hacker-banken-und-kryptoboersen-im-visier-der-angreifer-1780153/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed": "2026-12-30T06:05:39.269390+00:00",
    "https://t3n.de/news/angriff-sandboxes-kunden-mistral-sicherheitsvorfall-1780144/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed": "2026-12-30T06:05:39.269390+00:00",
    "https://t3n.de/news/nur-noch-3-deutsche-firmen-schaffen-es-in-die-top-100-der-wertvollsten-unternehmen-1780136/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed": "2026-12-30T06:05:39.269390+00:00",
-   "https://t3n.de/news/standortwahl-fuer-tech-unternehmen-diese-5-kriterien-helfen-bei-der-entscheidung-1779775/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed": "2026-12-30T06:05:39.269390+00:00"
+   "https://t3n.de/news/standortwahl-fuer-tech-unternehmen-diese-5-kriterien-helfen-bei-der-entscheidung-1779775/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed": "2026-12-30T06:05:39.269390+00:00",
+   "https://t3n.de/news/firmen-us-amerikaner-millionaere-1780264/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed": "2026-12-31T06:06:53.575043+00:00",
+   "https://t3n.de/news/google-gemini-4-code-diebstahl-1780261/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed": "2026-12-31T06:06:53.575043+00:00",
+   "https://t3n.de/news/morgenbriefing-statt-meeting-1771451/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed": "2026-12-31T06:06:53.575043+00:00",
+   "https://t3n.de/news/lunarlink-spacex-mond-internet-1780252/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed": "2026-12-31T06:06:53.575043+00:00",
+   "https://t3n.de/news/welcher-internetanschluss-fuer-dich-1749792/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed": "2026-12-31T06:06:53.575043+00:00",
+   "https://t3n.de/news/mikrofon-seevoegel-schiffe-verraten-1775590/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed": "2026-12-31T06:06:53.575043+00:00",
+   "https://t3n.de/news/diese-karte-zeigt-in-welchem-land-du-dich-mit-deinem-ersparten-jetzt-zur-ruhe-setzen-koenntest-1780212/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed": "2026-12-31T06:06:53.575043+00:00",
+   "https://t3n.de/news/1password-alternativen-guenstig-open-source-selfhosting-1734355/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed": "2026-12-31T06:06:53.575043+00:00",
+   "https://t3n.de/news/iphone-20-pro-oled-display-bericht-1780235/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed": "2026-12-31T06:06:53.575043+00:00",
+   "https://t3n.de/news/jobsuche-bewerbungen-gratis-app-1780216/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed": "2026-12-31T06:06:53.575043+00:00",
+   "https://t3n.de/news/finanzfallen-alltag-harmlose-gewohnheiten-kosten-1740900/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed": "2026-12-31T06:06:53.575043+00:00",
+   "https://t3n.de/news/menschen-vollidioten-meta-ki-sagt-1780203/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed": "2026-12-31T06:06:53.575043+00:00",
+   "https://t3n.de/news/kostenlose-projektmanagement-tools-ohne-us-cloud-alternativen-1726731/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed": "2026-12-31T06:06:53.575043+00:00",
+   "https://t3n.de/news/infrarot-blaster-im-smarthome-so-haben-alte-fernbedienungen-endlich-ausgedient-1779473/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed": "2026-12-31T06:06:53.575043+00:00",
+   "https://t3n.de/news/claude-office-1773849/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed": "2026-12-31T06:06:53.575043+00:00"
   },
-  "letztes_neues": "2026-12-29T20:35:42+00:00",
+  "letztes_neues": "2026-12-30T20:57:44+00:00",
   "verlauf": [
-   [
-    "24.12.",
-    "✅"
-   ],
    [
     "25.12.",
     "✅"
@@ -1631,6 +1663,10 @@
    ],
    [
     "30.12.",
+    "✅"
+   ],
+   [
+    "31.12.",
     "✅"
    ]
   ]
@@ -1683,10 +1719,6 @@
   "letztes_neues": "2026-12-21T20:20:58+00:00",
   "verlauf": [
    [
-    "24.12.",
-    "💤"
-   ],
-   [
     "25.12.",
     "💤"
    ],
@@ -1708,6 +1740,10 @@
    ],
    [
     "30.12.",
+    "💤"
+   ],
+   [
+    "31.12.",
     "💤"
    ]
   ],
@@ -1734,10 +1770,6 @@
   "letztes_neues": "2026-12-04T17:11:00+00:00",
   "verlauf": [
    [
-    "24.12.",
-    "💤"
-   ],
-   [
     "25.12.",
     "💤"
    ],
@@ -1759,6 +1791,10 @@
    ],
    [
     "30.12.",
+    "💤"
+   ],
+   [
+    "31.12.",
     "💤"
    ]
   ],
@@ -1785,10 +1821,6 @@
   "letztes_neues": "2026-12-08T07:44:45.738779+00:00",
   "verlauf": [
    [
-    "24.12.",
-    "💤"
-   ],
-   [
     "25.12.",
     "💤"
    ],
@@ -1810,6 +1842,10 @@
    ],
    [
     "30.12.",
+    "💤"
+   ],
+   [
+    "31.12.",
     "💤"
    ]
   ],
@@ -1860,14 +1896,11 @@
    "https://wabetainfo.com/whatsapp-is-rolling-out-a-hub-for-recent-chat-media-on-android/": "2026-12-28T06:15:11.637366+00:00",
    "https://wabetainfo.com/whatsapp-celebrates-2027-with-a-disco-ball-in-the-chat-screen/": "2026-12-29T06:39:45.308323+00:00",
    "https://wabetainfo.com/whatsapp-is-rolling-out-a-hub-to-find-recent-media-files-on-ios/": "2026-12-29T06:39:45.308323+00:00",
-   "https://wabetainfo.com/whatsapp-is-testing-membership-questions-for-groups-on-android/": "2026-12-30T06:05:39.269390+00:00"
+   "https://wabetainfo.com/whatsapp-is-testing-membership-questions-for-groups-on-android/": "2026-12-30T06:05:39.269390+00:00",
+   "https://wabetainfo.com/whatsapp-rolled-out-usernames-security-and-new-design-in-2026/": "2026-12-31T06:06:53.575043+00:00"
   },
-  "letztes_neues": "2026-12-30T00:00:08+00:00",
+  "letztes_neues": "2026-12-31T00:00:05+00:00",
   "verlauf": [
-   [
-    "24.12.",
-    "✅"
-   ],
    [
     "25.12.",
     "✅"
@@ -1890,6 +1923,10 @@
    ],
    [
     "30.12.",
+    "✅"
+   ],
+   [
+    "31.12.",
     "✅"
    ]
   ],
@@ -1922,10 +1959,6 @@
   "letztes_neues": "2026-12-10T08:31:14.557282+00:00",
   "verlauf": [
    [
-    "24.12.",
-    "💤"
-   ],
-   [
     "25.12.",
     "💤"
    ],
@@ -1947,6 +1980,10 @@
    ],
    [
     "30.12.",
+    "💤"
+   ],
+   [
+    "31.12.",
     "💤"
    ]
   ],
@@ -2007,10 +2044,6 @@
   "letztes_neues": "2026-12-23T17:00:00+00:00",
   "verlauf": [
    [
-    "24.12.",
-    "✅"
-   ],
-   [
     "25.12.",
     "✅"
    ],
@@ -2032,6 +2065,10 @@
    ],
    [
     "30.12.",
+    "💤"
+   ],
+   [
+    "31.12.",
     "💤"
    ]
   ],
@@ -2122,14 +2159,15 @@
    "https://www.tubefilter.com/2026/12/23/tiktok-live-gift-percentage-tik-monitor/": "2026-12-24T06:02:29.597540+00:00",
    "https://www.tubefilter.com/2026/12/28/kickstarter-discord-twitch-overlay-backer-rewards/": "2026-12-29T06:39:45.308323+00:00",
    "https://www.tubefilter.com/2026/12/28/mrbeast-squid-game-video-rpm-profit/": "2026-12-29T06:39:45.308323+00:00",
-   "https://www.tubefilter.com/2026/12/28/night-jaylen-brown-digital-content-athlete-client-signing-sports-management/": "2026-12-29T06:39:45.308323+00:00"
+   "https://www.tubefilter.com/2026/12/28/night-jaylen-brown-digital-content-athlete-client-signing-sports-management/": "2026-12-29T06:39:45.308323+00:00",
+   "https://www.tubefilter.com/2026/12/30/top-50-most-subscribed-youtube-channels-worldwide-week-of-12-27-2026/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.tubefilter.com/2026/12/30/top-50-most-viewed-youtube-channels-worldwide-week-of-12-27-2026/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.tubefilter.com/2026/12/30/mark-rober-netflix-schooled-behind-the-scenes-editing-for-netflix/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.tubefilter.com/2026/12/30/uscreen-creator-coaching-plans-daniel-kosmala/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.tubefilter.com/2026/12/30/twitch-rerun-channels-gladd-admiralbahroo-monetization-discoverability/": "2026-12-31T06:06:53.575043+00:00"
   },
-  "letztes_neues": "2026-12-29T02:27:46+00:00",
+  "letztes_neues": "2026-12-30T23:58:03+00:00",
   "verlauf": [
-   [
-    "24.12.",
-    "✅"
-   ],
    [
     "25.12.",
     "✅"
@@ -2152,6 +2190,10 @@
    ],
    [
     "30.12.",
+    "✅"
+   ],
+   [
+    "31.12.",
     "✅"
    ]
   ]
@@ -2197,10 +2239,6 @@
   "letztes_neues": "2026-12-26T20:56:38+00:00",
   "verlauf": [
    [
-    "24.12.",
-    "✅"
-   ],
-   [
     "25.12.",
     "✅"
    ],
@@ -2222,6 +2260,10 @@
    ],
    [
     "30.12.",
+    "💤"
+   ],
+   [
+    "31.12.",
     "💤"
    ]
   ]
@@ -2416,14 +2458,19 @@
    "https://www.seroundtable.com/google-ai-mode-location-tags-on-product-images-42799.html": "2026-12-30T06:05:39.269390+00:00",
    "https://www.seroundtable.com/google-ads-lead-form-assets-doc-42802.html": "2026-12-30T06:05:39.269390+00:00",
    "https://www.seroundtable.com/google-shopping-participating-sites-42850.html": "2026-12-30T06:05:39.269390+00:00",
-   "https://www.seroundtable.com/google-ads-not-a-government-website-label-42865.html": "2026-12-30T06:05:39.269390+00:00"
+   "https://www.seroundtable.com/google-ads-not-a-government-website-label-42865.html": "2026-12-30T06:05:39.269390+00:00",
+   "https://www.seroundtable.com/google-ads-pause-without-cert-42879.html": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.seroundtable.com/google-new-years-eve-2026-doodle-42878.html": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.seroundtable.com/recap-12-30-2026-42872.html": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.seroundtable.com/google-ads-ai-qualified-call-leads-42870.html": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.seroundtable.com/gemini-connect-to-google-ads-42864.html": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.seroundtable.com/google-reverting-site-move-42862.html": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.seroundtable.com/chatgpt-business-name-60-days-42803.html": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.seroundtable.com/google-ads-automated-bidding-ad-group-level-42874.html": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.seroundtable.com/apples-labonnes-markets-google-seo-42859.html": "2026-12-31T06:06:53.575043+00:00"
   },
-  "letztes_neues": "2026-12-29T18:03:00+00:00",
+  "letztes_neues": "2026-12-30T22:27:00+00:00",
   "verlauf": [
-   [
-    "24.12.",
-    "✅"
-   ],
    [
     "25.12.",
     "✅"
@@ -2446,6 +2493,10 @@
    ],
    [
     "30.12.",
+    "✅"
+   ],
+   [
+    "31.12.",
     "✅"
    ]
   ],
@@ -2542,10 +2593,6 @@
   "letztes_neues": "2026-12-22T13:15:00+00:00",
   "verlauf": [
    [
-    "24.12.",
-    "✅"
-   ],
-   [
     "25.12.",
     "❄️"
    ],
@@ -2567,6 +2614,10 @@
    ],
    [
     "30.12.",
+    "❄️"
+   ],
+   [
+    "31.12.",
     "❄️"
    ]
   ],
@@ -3717,14 +3768,58 @@
    "https://www.drweb.de/byd-usa-werk-verbot-chinesischer-autos-trump/": "2026-12-30T06:05:39.269390+00:00",
    "https://www.drweb.de/knauf-neuhof-zenn-gipsrecycling-anlage/": "2026-12-30T06:05:39.269390+00:00",
    "https://www.drweb.de/byd-anteile-horizon-robotics-vw-chippartner/": "2026-12-30T06:05:39.269390+00:00",
-   "https://www.drweb.de/jod/": "2026-12-30T06:05:39.269390+00:00"
+   "https://www.drweb.de/jod/": "2026-12-30T06:05:39.269390+00:00",
+   "https://www.drweb.de/schussenrieder-brauerei-bad-schussenried-allgaeu/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.drweb.de/allogene-zelltherapie/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.drweb.de/anthropic-angriffe-amodei-sicherheit/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.drweb.de/masterstudy-lms-sicherheitsluecke-offen/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.drweb.de/recht-auf-mensch-kundenservice-chatbot/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.drweb.de/jardiance-met-rueckruf-schweiz/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.drweb.de/gropyus-werk-eppingen-insolvenz/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.drweb.de/vonovia-rauchmelder-daten-mieter-alltag/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.drweb.de/google-ads-konten-pausiert-zertifizierung/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.drweb.de/leapmotor-gotion-batterien-drei-jahre/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.drweb.de/kalifornien-feed-verbot-meta-google-tiktok/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.drweb.de/nsa-verschluesselung-p256-ed25519-ersetzen/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.drweb.de/datendiebstahl-it-dienstleister-deutsche-bank-italien/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.drweb.de/meta-ki-entlassungen-eilantrag-abgelehnt/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.drweb.de/spacex-grok-training-claude-anthropic/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.drweb.de/hummingbird-sicherheitsluecke-autorenkonto/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.drweb.de/chatgpt-firmenagent-automatisch-veroeffentlichen/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.drweb.de/snap-vergleich-us-staaten-jugendschutz/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.drweb.de/xpeng-auslandsabsatz-100000-autos-2026/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.drweb.de/md5-sha1-gleichzeitige-kollision/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.drweb.de/spacex-lunarlink-satelliten-mond/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.drweb.de/co2-kosten-nebenkostenabrechnung-vermieter-anteil/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.drweb.de/search-replace-everything-sicherheitsluecke/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.drweb.de/mietwucher-hamburg-meldungen-taskforce/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.drweb.de/tsb-online-banking-app-ausfall/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.drweb.de/ki-meeting-protokoll/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.drweb.de/signal-iduna-staedte-online-dienste-offline/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.drweb.de/stellantis-samsung-sdi-starplus-akkuwerk/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.drweb.de/bosch-werk-schwaebisch-gmuend-gewerbepark/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.drweb.de/pflegebeitrag-kinderlose-4-5-prozent-2027/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.drweb.de/salzgitter-genehmigung-co2-armer-stahl/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.drweb.de/inveho-woffleben-werk-schliessung-transfergesellschaft/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.drweb.de/claude-code-erfinder-software-singularitaet/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.drweb.de/altech-batteriefabrik-schwarze-pumpe-foerderung/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.drweb.de/sony-playstation-daten-ki-training/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.drweb.de/games-workshop/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.drweb.de/energieaudit-verbrauch-bafa-melden-2027/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.drweb.de/springer-nature-wieder-online/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.drweb.de/ford-europa-rueckzug-koeln-transit/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.drweb.de/woocommerce-11-4-2-sicherheitsupdate/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.drweb.de/welser-venezuela/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.drweb.de/hamburg-kurzzeitvermietung-zimmer-acht-wochen/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.drweb.de/kartenzahlung-aeltere-schnelllader-januar-2027/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.drweb.de/ant-lingbo-840-millionen-euro-roboter-software/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.drweb.de/brueninghoff-insolvenz-sechs-firmen-heiden/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.drweb.de/zitrone/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.drweb.de/pflanzenschutz-sachkunde-fortbildung-sechs-jahre/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.drweb.de/bertelsmann-chef-coesfeld-nachfolger-rabe/": "2026-12-31T06:06:53.575043+00:00"
   },
-  "letztes_neues": "2026-12-30T05:57:56+00:00",
+  "letztes_neues": "2026-12-31T05:53:52+00:00",
   "verlauf": [
-   [
-    "24.12.",
-    "✅"
-   ],
    [
     "25.12.",
     "✅"
@@ -3747,6 +3842,10 @@
    ],
    [
     "30.12.",
+    "✅"
+   ],
+   [
+    "31.12.",
     "✅"
    ]
   ]
@@ -3774,10 +3873,6 @@
   "letztes_neues": "2026-12-23T11:54:28+00:00",
   "verlauf": [
    [
-    "24.12.",
-    "✅"
-   ],
-   [
     "25.12.",
     "✅"
    ],
@@ -3799,6 +3894,10 @@
    ],
    [
     "30.12.",
+    "💤"
+   ],
+   [
+    "31.12.",
     "💤"
    ]
   ]
@@ -3954,10 +4053,6 @@
   "letztes_neues": "2026-12-29T06:39:45.308323+00:00",
   "verlauf": [
    [
-    "24.12.",
-    "💤"
-   ],
-   [
     "25.12.",
     "💤"
    ],
@@ -3979,6 +4074,10 @@
    ],
    [
     "30.12.",
+    "💤"
+   ],
+   [
+    "31.12.",
     "💤"
    ]
   ],
@@ -4021,10 +4120,6 @@
   "letztes_neues": "2026-12-17T12:17:02+00:00",
   "verlauf": [
    [
-    "24.12.",
-    "💤"
-   ],
-   [
     "25.12.",
     "💤"
    ],
@@ -4046,6 +4141,10 @@
    ],
    [
     "30.12.",
+    "💤"
+   ],
+   [
+    "31.12.",
     "💤"
    ]
   ]
@@ -4278,14 +4377,22 @@
    "https://wersm.com/anthropic-removes-claude-desktop-device-scanner/": "2026-12-30T06:05:39.269390+00:00",
    "https://wersm.com/kickstarter-discord-roles-campaign-rewards/": "2026-12-30T06:05:39.269390+00:00",
    "https://wersm.com/mrbeast-squid-game-video-rpm-creator-benchmark/": "2026-12-30T06:05:39.269390+00:00",
-   "https://wersm.com/playstation-privacy-policy-ai-training-personal-data/": "2026-12-30T06:05:39.269390+00:00"
+   "https://wersm.com/playstation-privacy-policy-ai-training-personal-data/": "2026-12-30T06:05:39.269390+00:00",
+   "https://wersm.com/kfc-china-chicken-feet-christmas-socks/": "2026-12-31T06:06:53.575043+00:00",
+   "https://wersm.com/google-pixel-camera-coach-shutdown/": "2026-12-31T06:06:53.575043+00:00",
+   "https://wersm.com/tiktok-mog-off-looksmaxxing-trend-police/": "2026-12-31T06:06:53.575043+00:00",
+   "https://wersm.com/creators-drawing-line-around-ai-2027/": "2026-12-31T06:06:53.575043+00:00",
+   "https://wersm.com/apple-daruma-airtag-japan-new-year-retail-experience/": "2026-12-31T06:06:53.575043+00:00",
+   "https://wersm.com/snapchat-teen-safety-deal-parental-controls/": "2026-12-31T06:06:53.575043+00:00",
+   "https://wersm.com/meta-ai-chief-private-remarks-ai-jobs-message/": "2026-12-31T06:06:53.575043+00:00",
+   "https://wersm.com/lidl-pleasure-fake-product-prank-social-media/": "2026-12-31T06:06:53.575043+00:00",
+   "https://wersm.com/whatsapp-media-hub-recent-shared-files/": "2026-12-31T06:06:53.575043+00:00",
+   "https://wersm.com/twitch-streamers-24-7-rerun-channels/": "2026-12-31T06:06:53.575043+00:00",
+   "https://wersm.com/higgsfield-mcp-3-creative-tools-claude-chatgpt/": "2026-12-31T06:06:53.575043+00:00",
+   "https://wersm.com/mark-rober-netflix-youtube-storytelling-schooled/": "2026-12-31T06:06:53.575043+00:00"
   },
-  "letztes_neues": "2026-12-30T00:24:30+00:00",
+  "letztes_neues": "2026-12-31T01:42:34+00:00",
   "verlauf": [
-   [
-    "24.12.",
-    "✅"
-   ],
    [
     "25.12.",
     "🚫"
@@ -4308,6 +4415,10 @@
    ],
    [
     "30.12.",
+    "✅"
+   ],
+   [
+    "31.12.",
     "✅"
    ]
   ]
@@ -4333,10 +4444,6 @@
   "letztes_neues": "2026-12-19T07:12:18.298947+00:00",
   "verlauf": [
    [
-    "24.12.",
-    "💤"
-   ],
-   [
     "25.12.",
     "💤"
    ],
@@ -4358,6 +4465,10 @@
    ],
    [
     "30.12.",
+    "💤"
+   ],
+   [
+    "31.12.",
     "💤"
    ]
   ],
@@ -4381,10 +4492,6 @@
   "letztes_neues": "2026-12-23T06:00:15.891816+00:00",
   "verlauf": [
    [
-    "24.12.",
-    "💤"
-   ],
-   [
     "25.12.",
     "💤"
    ],
@@ -4406,6 +4513,10 @@
    ],
    [
     "30.12.",
+    "💤"
+   ],
+   [
+    "31.12.",
     "💤"
    ]
   ],
@@ -4444,10 +4555,6 @@
   "letztes_neues": "2026-12-23T14:00:00+00:00",
   "verlauf": [
    [
-    "24.12.",
-    "✅"
-   ],
-   [
     "25.12.",
     "✅"
    ],
@@ -4469,6 +4576,10 @@
    ],
    [
     "30.12.",
+    "💤"
+   ],
+   [
+    "31.12.",
     "💤"
    ]
   ]
@@ -4487,10 +4598,6 @@
   "letztes_neues": "2026-12-04T17:11:00+00:00",
   "verlauf": [
    [
-    "24.12.",
-    "💤"
-   ],
-   [
     "25.12.",
     "💤"
    ],
@@ -4512,6 +4619,10 @@
    ],
    [
     "30.12.",
+    "💤"
+   ],
+   [
+    "31.12.",
     "💤"
    ]
   ],
@@ -4648,14 +4759,13 @@
    "https://www.hypebot.com/your-morning-coffee-podcast-who-decides-what-ai-music-is-predictions-bots-act-more/": "2026-12-29T06:39:45.308323+00:00",
    "https://www.hypebot.com/dont-destroy-your-voice-a-self-check-routine-for-gigging-vocalists/": "2026-12-30T06:05:39.269390+00:00",
    "https://www.hypebot.com/bilarys-ramirez-pizarro-of-rimas-shares-her-2027-music-industry-predictions/": "2026-12-30T06:05:39.269390+00:00",
-   "https://www.hypebot.com/pascal-pilon-of-landr-shares-his-2027-music-industry-predictions/": "2026-12-30T06:05:39.269390+00:00"
+   "https://www.hypebot.com/pascal-pilon-of-landr-shares-his-2027-music-industry-predictions/": "2026-12-30T06:05:39.269390+00:00",
+   "https://www.hypebot.com/should-you-enroll-every-song-in-spotify-discovery-mode-i-tested-it/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.hypebot.com/3-short-predictions-for-the-music-industry-in-2027/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.hypebot.com/jeff-sloan-of-fanlabel-shares-his-2027-music-industry-predictions/": "2026-12-31T06:06:53.575043+00:00"
   },
-  "letztes_neues": "2026-12-30T06:05:39.269390+00:00",
+  "letztes_neues": "2026-12-31T06:06:53.575043+00:00",
   "verlauf": [
-   [
-    "24.12.",
-    "✅"
-   ],
    [
     "25.12.",
     "💤"
@@ -4678,6 +4788,10 @@
    ],
    [
     "30.12.",
+    "✅"
+   ],
+   [
+    "31.12.",
     "✅"
    ]
   ],
@@ -4773,10 +4887,6 @@
   "letztes_neues": "2026-12-29T13:36:38+00:00",
   "verlauf": [
    [
-    "24.12.",
-    "✅"
-   ],
-   [
     "25.12.",
     "✅"
    ],
@@ -4799,6 +4909,10 @@
    [
     "30.12.",
     "✅"
+   ],
+   [
+    "31.12.",
+    "💤"
    ]
   ]
  },
@@ -4856,10 +4970,6 @@
   "letztes_neues": "2026-12-29T12:53:45+00:00",
   "verlauf": [
    [
-    "24.12.",
-    "✅"
-   ],
-   [
     "25.12.",
     "✅"
    ],
@@ -4881,6 +4991,10 @@
    ],
    [
     "30.12.",
+    "✅"
+   ],
+   [
+    "31.12.",
     "✅"
    ]
   ]
@@ -4918,14 +5032,11 @@
    "https://www.sterlingsky.ca/google-business-profile-agency-dashboard/": "2026-12-17T07:22:57.747453+00:00",
    "https://www.sterlingsky.ca/near-me-optimization/": "2026-12-22T06:00:38.966379+00:00",
    "https://www.sterlingsky.ca/google-maps-place-labels/": "2026-12-23T06:00:15.891816+00:00",
-   "https://www.sterlingsky.ca/measure-backlink-value-seo/": "2026-12-23T06:00:15.891816+00:00"
+   "https://www.sterlingsky.ca/measure-backlink-value-seo/": "2026-12-23T06:00:15.891816+00:00",
+   "https://www.sterlingsky.ca/hiding-address-google-business-ranking/": "2026-12-31T06:06:53.575043+00:00"
   },
-  "letztes_neues": "2026-12-22T19:50:44+00:00",
+  "letztes_neues": "2026-12-31T06:06:53.575043+00:00",
   "verlauf": [
-   [
-    "24.12.",
-    "✅"
-   ],
    [
     "25.12.",
     "💤"
@@ -4949,6 +5060,10 @@
    [
     "30.12.",
     "💤"
+   ],
+   [
+    "31.12.",
+    "❄️"
    ]
   ],
   "seite_basis": true
@@ -4969,10 +5084,6 @@
   "letztes_neues": "2026-12-23T06:00:15.891816+00:00",
   "verlauf": [
    [
-    "24.12.",
-    "💤"
-   ],
-   [
     "25.12.",
     "💤"
    ],
@@ -4994,6 +5105,10 @@
    ],
    [
     "30.12.",
+    "💤"
+   ],
+   [
+    "31.12.",
     "💤"
    ]
   ],
@@ -5026,10 +5141,6 @@
   "letztes_neues": "2026-12-14T14:30:42+00:00",
   "verlauf": [
    [
-    "24.12.",
-    "🚫"
-   ],
-   [
     "25.12.",
     "🚫"
    ],
@@ -5051,6 +5162,10 @@
    ],
    [
     "30.12.",
+    "🚫"
+   ],
+   [
+    "31.12.",
     "🚫"
    ]
   ]
@@ -5164,10 +5279,6 @@
   "letztes_neues": "2026-12-20T13:04:43+00:00",
   "verlauf": [
    [
-    "24.12.",
-    "🚫"
-   ],
-   [
     "25.12.",
     "🚫"
    ],
@@ -5189,6 +5300,10 @@
    ],
    [
     "30.12.",
+    "🚫"
+   ],
+   [
+    "31.12.",
     "🚫"
    ]
   ]
@@ -5489,14 +5604,24 @@
    "https://www.netinfluencer.com/jobs/content-creator-at-ogilvy-barcelona/": "2026-12-30T06:05:39.269390+00:00",
    "https://www.netinfluencer.com/jobs/director-vp-sales-at-linqia-chicago-5/": "2026-12-30T06:05:39.269390+00:00",
    "https://www.netinfluencer.com/jobs/manager-influencer-creator-programs-at-bioptimizers/": "2026-12-30T06:05:39.269390+00:00",
-   "https://www.netinfluencer.com/jobs/influencer-management-intern-influencer-marketing-at-anymind-group-ho-chi-minh-city/": "2026-12-30T06:05:39.269390+00:00"
+   "https://www.netinfluencer.com/jobs/influencer-management-intern-influencer-marketing-at-anymind-group-ho-chi-minh-city/": "2026-12-30T06:05:39.269390+00:00",
+   "https://www.netinfluencer.com/marques-brownlee-gets-a-tesla-cybercab-after-musk-tied-its-first-sales-to-their-bet/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.netinfluencer.com/how-shecommerce-is-building-a-media-brand-around-the-conversations-women-in-commerce-were-missing/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.netinfluencer.com/boxycharm-backer-karpreilly-invests-15m-usd-in-live-commerce-company-behind-beauty-blitz/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.netinfluencer.com/mrbeast-billion-view-squid-game-video-earned-3-7m-on-youtube/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.netinfluencer.com/kickstarter-launches-discord-integration-to-automate-backer-access/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.netinfluencer.com/nigeria-revises-ad-vetting-fees-for-brands-and-influencers-report-says/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.netinfluencer.com/singapore-consumer-panel-recommends-stronger-oversight-of-influencer-ads/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.netinfluencer.com/south-korea-creator-industry-tops-4-5b-usd-as-agency-sales-decline/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.netinfluencer.com/jobs/junior-digital-campaign-manager-online-telehealth-sales-at-wowsuite/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.netinfluencer.com/jobs/community-manager-at-keeper-security/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.netinfluencer.com/jobs/senior-creator-marketing-manager-m-w-d-at-gocomo-berlin-3/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.netinfluencer.com/jobs/specialist-talent-relations-casting-at-nbcuniversal/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.netinfluencer.com/jobs/sr-strategic-accounts-manager-client-services-at-linqia-chicago-10/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.netinfluencer.com/jobs/senior-program-manager-strategic-services-at-creatoriq/": "2026-12-31T06:06:53.575043+00:00"
   },
-  "letztes_neues": "2026-12-30T06:05:39.269390+00:00",
+  "letztes_neues": "2026-12-31T06:06:53.575043+00:00",
   "verlauf": [
-   [
-    "24.12.",
-    "✅"
-   ],
    [
     "25.12.",
     "✅"
@@ -5519,6 +5644,10 @@
    ],
    [
     "30.12.",
+    "✅"
+   ],
+   [
+    "31.12.",
     "✅"
    ]
   ],
@@ -6116,14 +6245,22 @@
    "https://9to5mac.com/2026/12/29/new-details-arrive-for-iphone-20-pro-iphone-air-2-and-more/": "2026-12-30T06:05:39.269390+00:00",
    "https://9to5mac.com/2026/12/29/ios-27-has-five-new-iphone-features-ive-been-really-loving/": "2026-12-30T06:05:39.269390+00:00",
    "https://9to5mac.com/2026/12/29/three-new-iphones-will-launch-early-next-year-heres-whats-coming/": "2026-12-30T06:05:39.269390+00:00",
-   "https://9to5mac.com/2026/12/29/fleet-5-goes-all-in-on-ai-with-cio-allen-houchins/": "2026-12-30T06:05:39.269390+00:00"
+   "https://9to5mac.com/2026/12/29/fleet-5-goes-all-in-on-ai-with-cio-allen-houchins/": "2026-12-30T06:05:39.269390+00:00",
+   "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/": "2026-12-31T06:06:53.575043+00:00",
+   "https://9to5mac.com/2026/12/30/mozilla-says-europes-dma-helped-firefox-gain-8-million-users/": "2026-12-31T06:06:53.575043+00:00",
+   "https://9to5mac.com/2026/12/30/imessage-security-nsa-ai-warning/": "2026-12-31T06:06:53.575043+00:00",
+   "https://9to5mac.com/2026/12/30/apple-tv-to-face-new-brazilian-content-requirements-starting-in-2027/": "2026-12-31T06:06:53.575043+00:00",
+   "https://9to5mac.com/2026/12/30/ios-28-three-new-iphone-features-rumored-for-next-year/": "2026-12-31T06:06:53.575043+00:00",
+   "https://9to5mac.com/2026/12/30/apple-wallets-digital-id-feature-now-more-useful-in-these-us-states/": "2026-12-31T06:06:53.575043+00:00",
+   "https://9to5mac.com/2026/12/30/apple-photos-in-ios-27-has-four-hidden-features-that-are-easy-to-miss/": "2026-12-31T06:06:53.575043+00:00",
+   "https://9to5mac.com/2026/12/30/happy-hour-623/": "2026-12-31T06:06:53.575043+00:00",
+   "https://9to5mac.com/2026/12/30/ios-27-adds-new-messages-app-setting-i-instantly-started-using/": "2026-12-31T06:06:53.575043+00:00",
+   "https://9to5mac.com/2026/12/30/ios-27-4-hints-at-button-change-on-future-iphone-models/": "2026-12-31T06:06:53.575043+00:00",
+   "https://9to5mac.com/2026/12/30/new-iphone-20-pro-leak-signals-an-unexpected-size-change/": "2026-12-31T06:06:53.575043+00:00",
+   "https://9to5mac.com/2026/12/30/ios-27-adds-an-all-new-app-to-your-iphones-home-screen/": "2026-12-31T06:06:53.575043+00:00"
   },
-  "letztes_neues": "2026-12-30T00:14:24+00:00",
+  "letztes_neues": "2026-12-31T01:04:52+00:00",
   "verlauf": [
-   [
-    "24.12.",
-    "✅"
-   ],
    [
     "25.12.",
     "✅"
@@ -6146,6 +6283,10 @@
    ],
    [
     "30.12.",
+    "✅"
+   ],
+   [
+    "31.12.",
     "✅"
    ]
   ]
@@ -7819,14 +7960,110 @@
    "https://ppc.land/transfer-impact-assessment/": "2026-12-30T06:05:39.269390+00:00",
    "https://ppc.land/household-exemption/": "2026-12-30T06:05:39.269390+00:00",
    "https://ppc.land/directed-share-issue/": "2026-12-30T06:05:39.269390+00:00",
-   "https://ppc.land/distillation-attack/": "2026-12-30T06:05:39.269390+00:00"
+   "https://ppc.land/distillation-attack/": "2026-12-30T06:05:39.269390+00:00",
+   "https://ppc.land/hash-matching/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/blanket-license/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/top-10-targeting/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/in-app-purchase/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/florida-sues-youtube-for-up-to-50-000-per-underage-account-holder/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/super-thanks/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/weekly-release/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/twelve-ad-networks-want-into-the-app-five-get-in-on-day-one/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/a-1-99-youtube-tip-on-an-iphone-pays-the-creator-98-cents-lawsuit-says/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/collateral-estoppel/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/monthly-active-viewers/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/crawled-currently-not-indexed/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/programmatic-seo/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/noindex/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/interactive-streaming/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/organic-traffic/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/google-listed-352-000-of-a-shops-pages-now-it-lists-one/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/first-look-image/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/compelled-speech/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/google-zero/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/legal-standing/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/regional-language-content/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/search-revenue-share/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/misleading-commercial-practice/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/full-breach-report/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/romance-scam/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/businesses-can-now-rename-themselves-in-chatgpt-once-every-60-days/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/whos-calling-please-south-koreas-public-staff-may-hang-up-on-ai-agents/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/enforcement-notice/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/surveillance-pricing/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/delisting/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/cached-input/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/conditional-fine/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/token-budget/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/after-534-posts-a-finance-blog-loses-86-of-its-google-clicks/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/service-message/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/minimum-guarantee/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/popia/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/launch-window/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/penalty-unit/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/neurodata/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/cashback/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/back-to-back-production/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/voiceprint/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/inferred-data/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/behavioral-advertising/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/violative-view-rate/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/credit-purchase/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/infringement-notice/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/superintelligence/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/business-email-compromise/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/south-korea-lets-apps-give-disaster-families-phone-numbers-but-not-names/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/interpol-fraud-sweep-seizes-142m-a-third-of-last-years-haul/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/incident-response-plan/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/ecuador-puts-brain-data-off-limits-to-direct-marketing/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/snapchat-will-cut-teens-off-after-90-minutes-a-day-chat-stays-open/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/connecting-ai-to-ad-accounts-is-free-the-meter-starts-after-that/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/compliance-decision/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/metas-ai-chief-called-humans-retards-then-he-apologized-to-them/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/streaming-tv-app-targeting/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/identity-verification/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/business-agent/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/founder-led-marketing/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/juice-plus-showed-shoppers-a-quarter-of-the-price-poland-wants-pln-1-8m/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/universal-sony-and-warner-face-turkish-probe-over-what-music-apps-owe-them/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/psg-opens-its-dressing-room-on-disney-the-club-helped-develop-the-show/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/type-jason-isbell-and-suno-writes-americana-it-calls-that-free-speech/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/fake-shop/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/ai-dialler/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/chinese-military-companies-list/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/czech-inspector-orders-festool-laser-welder-gets-an-ordinary-gas-one/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/filing-system/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/they-had-paid-for-their-flats-the-developers-wanted-up-to-30-more/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/silence-is-not-a-yes-sicuritalia-is-fined-eur2m-for-tracking-its-guards/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/bolt-said-members-save-eur9-a-month-belgiums-ad-jury-spotted-the-eur5-59-fee/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/rival-ai-bots-get-whatsapp-for-free-in-turkey-ordinary-shops-get-a-meter/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/cnews-turned-its-first-operating-profit-then-came-eur650-000-in-fines/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/tacit-consent/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/statistical-significance/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/free-sti-tests-cost-a-greek-medical-student-eur20-000-in-privacy-fines/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/agentic-payments/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/streaming-tv-ads-rose-2-in-price-the-ones-that-can-be-checked-rose-20/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/brazil-banned-ai-nude-fakes-now-it-wants-the-apps-behind-them-gone/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/minnesota-gives-up-on-making-meta-tiktok-and-youtube-explain-their-feeds/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/songwriters-pay-rules-were-meant-to-be-temporary-theyre-turning-six/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/amazon-had-evangelions-films-for-five-years-now-netflix-has-the-lot/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/chiranjeevis-talk-show-tops-netflix-india-the-world-chart-kept-it-one-week/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/kiss-and-pay-netflixs-too-hot-to-handle-italia-returns-on-january-1/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/alan-carrs-castle-loses-money-every-year-now-it-has-its-own-disney-show/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/disney-sells-the-suspense-spencer-matthews-finished-a-year-ago/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/philippine-regulator-chased-11-late-breach-reports-it-already-had-one/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/22-users-lost-to-google-in-september-now-they-are-going-after-apple-too/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/netflixs-country-vet-returns-january-1-his-new-business-is-pet-funerals/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/after-40-years-metroid-gets-its-15-minutes-of-fame/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/britain-got-3m-illegal-gambling-links-off-search-586-sites-stayed-open/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/new-york-city-asks-whose-side-ai-shopping-agents-are-on/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/an-election-reminder-costs-meta-eur25m-it-has-stopped-arguing/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/kia-left-the-complaints-part-out-of-its-privacy-policy-then-came-the-bill/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/shoprite-knew-who-hacked-it-south-africa-says-customers-should-too/": "2026-12-31T06:06:53.575043+00:00",
+   "https://ppc.land/the-trip-was-off-klarna-still-said-pay-sweden-has-now-banned-that-answer/": "2026-12-31T06:06:53.575043+00:00"
   },
-  "letztes_neues": "2026-12-30T03:37:16+00:00",
+  "letztes_neues": "2026-12-30T22:33:51+00:00",
   "verlauf": [
-   [
-    "24.12.",
-    "✅"
-   ],
    [
     "25.12.",
     "✅"
@@ -7849,6 +8086,10 @@
    ],
    [
     "30.12.",
+    "✅"
+   ],
+   [
+    "31.12.",
     "✅"
    ]
   ]
@@ -8671,14 +8912,29 @@
    "https://www.androidauthority.com/samsung-tips-one-ui-9-5-text-copying-one-tap-framing-3750543/": "2026-12-30T06:05:39.269390+00:00",
    "https://www.androidauthority.com/withings-blocks-grapheneos-3750519/": "2026-12-30T06:05:39.269390+00:00",
    "https://www.androidauthority.com/samsung-galaxy-s27-ultra-bad-3x-photos-3750496/": "2026-12-30T06:05:39.269390+00:00",
-   "https://www.androidauthority.com/samsung-android-laptops-bixby-key-3750503/": "2026-12-30T06:05:39.269390+00:00"
+   "https://www.androidauthority.com/samsung-android-laptops-bixby-key-3750503/": "2026-12-30T06:05:39.269390+00:00",
+   "https://www.androidauthority.com/motorola-razr-flex-case-leak-3751127/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.androidauthority.com/youtube-shorts-premature-video-skipping-bug-3751118/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.androidauthority.com/withings-grapheneos-3751112/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.androidauthority.com/chrome-android-colorful-settings-redesign-flag-3751088/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.androidauthority.com/galaxy-watch-hrv-drop-3751069/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.androidauthority.com/google-pixel-mobile-data-quick-settings-tile-bug-3751066/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.androidauthority.com/samsung-galaxy-s27-ai-tools-galaxy-s26-ultra-demo-one-ui-9-5-apk-teardown-3750916/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.androidauthority.com/samsung-email-galaxy-s27-now-brief-nudge-leak-3750954/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.androidauthority.com/samsung-galaxy-s27-series-leaked-launch-date-3750964/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.androidauthority.com/motorola-razr-27-colors-leak-2027-3750923/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.androidauthority.com/samsung-galaxy-s28-ultra-200mp-telephoto-camera-leak-3750912/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.androidauthority.com/how-to-use-gemini-notebook-site-builder-3750183/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.androidauthority.com/chatgpt-missing-edit-button-bug-3750893/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.androidauthority.com/droiddeck-recomps-tab-3750861/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.androidauthority.com/t-mobile-satellite-connectivity-winter-storms-3750879/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.androidauthority.com/google-ai-notification-summaries-xiaomi-18-pro-apk-teardown-3750680/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.androidauthority.com/gemini-live-real-time-android-app-voice-control-3750849/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.androidauthority.com/hackbook-googlebook-os-dual-boot-mac-3750846/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.androidauthority.com/google-gemini-4-hydrogen-carbon-code-stolen-3750838/": "2026-12-31T06:06:53.575043+00:00"
   },
-  "letztes_neues": "2026-12-30T06:03:15+00:00",
+  "letztes_neues": "2026-12-30T21:24:43+00:00",
   "verlauf": [
-   [
-    "24.12.",
-    "✅"
-   ],
    [
     "25.12.",
     "✅"
@@ -8701,6 +8957,10 @@
    ],
    [
     "30.12.",
+    "✅"
+   ],
+   [
+    "31.12.",
     "✅"
    ]
   ]
@@ -8987,14 +9247,16 @@
    "https://www.macrumors.com/2026/12/29/iphone-air-2-displays-split-2027/": "2026-12-30T06:05:39.269390+00:00",
    "https://www.macrumors.com/2026/12/29/homeview-ethernet-wall-mount-to-launch-january-15/": "2026-12-30T06:05:39.269390+00:00",
    "https://www.macrumors.com/2026/12/29/apple-and-epic-have-until-tomorrow-for-documents/": "2026-12-30T06:05:39.269390+00:00",
-   "https://www.macrumors.com/2026/12/29/iphone-18e-camera-control-rumor/": "2026-12-30T06:05:39.269390+00:00"
+   "https://www.macrumors.com/2026/12/29/iphone-18e-camera-control-rumor/": "2026-12-30T06:05:39.269390+00:00",
+   "https://www.macrumors.com/guide/what-to-expect-from-apple-2027/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.macrumors.com/2026/12/30/meta-ai-chief-ai-comments/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.macrumors.com/2026/12/30/ankers-new-year-sale-2/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.macrumors.com/2026/12/30/app-turns-your-macbook-into-an-accordion/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.macrumors.com/2026/12/30/moft-folio-case-comes-to-new-ipad-mini/": "2026-12-31T06:06:53.575043+00:00",
+   "https://www.macrumors.com/2026/12/30/titanium-iphone-20-pro-could-be-slightly-smaller/": "2026-12-31T06:06:53.575043+00:00"
   },
-  "letztes_neues": "2026-12-30T00:48:39+00:00",
+  "letztes_neues": "2026-12-30T21:43:59+00:00",
   "verlauf": [
-   [
-    "24.12.",
-    "✅"
-   ],
    [
     "25.12.",
     "✅"
@@ -9017,6 +9279,10 @@
    ],
    [
     "30.12.",
+    "✅"
+   ],
+   [
+    "31.12.",
     "✅"
    ]
   ]
@@ -9062,10 +9328,6 @@
   "letztes_neues": "2026-12-21T18:56:41+00:00",
   "verlauf": [
    [
-    "24.12.",
-    "💤"
-   ],
-   [
     "25.12.",
     "🚫"
    ],
@@ -9087,6 +9349,10 @@
    ],
    [
     "30.12.",
+    "🚫"
+   ],
+   [
+    "31.12.",
     "🚫"
    ]
   ],

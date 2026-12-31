@@ -1,7 +1,7 @@
 # Inside Epidemic Sound’s Network of 50,000 Creators 🎵
 
 Quelle: https://lindseygamble.beehiiv.com/p/inside-epidemic-sound-s-network-of-50-000-creators
-Gelesen: 30.12. 07:05 (Berlin), 16438 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
+Gelesen: 31.12. 07:06 (Berlin), 16485 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
 
 ---
 
@@ -172,44 +172,44 @@ Login or Subscribe to participate
 
 Keep Reading
 
-Nov 24, 2026
-
-•
-
-6 min read
-
-Where $116B in Creator Marketing Spend Is Going 💰
-
-Why paid media and content production are fueling creator economy growth.
-
-Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/where-116b-in-creator-marketing-spend-is-going)
-
-Sep 8, 2026
-
-•
-
-4 min read
-
-Chipotle Taps 100 Creators for ‘Behind the Foil’ 🌯 
-
-Chipotle brings 100 creators into 50 restaurants to capture 345 hours of footage for its new national ad campaign.
-
-Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/chipotle-taps-100-creators-for-behind-the-foil)
-
-Oct 26, 2026
+Nov 16, 2026
 
 •
 
 5 min read
 
-SharkNinja's Next Creator Play: Employees & Customers 🤳🏿
+Why Media Giants Are Betting Bigger on Creators and Sports 📺 
 
-Why more brands are tapping into their employees and customers as creators. 
+Creator content spending is outpacing traditional entertainment. Plus, TikTok takes on Amazon Prime, Facebook offers creator bonuses, and more.  
 
 Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/sharkninja-s-next-creator-play-employees-customers)
+ (https://lindseygamble.beehiiv.com/p/why-media-giants-are-betting-bigger-on-creators-and-sports)
+
+Jun 8, 2026
+
+•
+
+6 min read
+
+Google Gives Creators Profiles in Search 🔍
+
+Google launches Search Profiles, Meta tests Series, and LinkedIn breaks down reach for creators.
+
+Lindsey Gamble
+ (https://lindseygamble.beehiiv.com/p/google-gives-creators-profiles-in-search)
+
+Nov 3, 2026
+
+•
+
+4 min read
+
+Can Instagram Make Long-Form Video Work This Time? 🎬
+
+Instagram makes another attempt at long-form video with Features. 
+
+Lindsey Gamble
+ (https://lindseygamble.beehiiv.com/p/can-instagram-make-long-form-video-work-this-time)
 View more
  (https://lindseygamble.beehiiv.com/archive)
 Lindsey Gamble's Newsletter
