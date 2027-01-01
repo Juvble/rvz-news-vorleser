@@ -1,7 +1,7 @@
 # Inside Epidemic Sound’s Network of 50,000 Creators 🎵
 
 Quelle: https://lindseygamble.beehiiv.com/p/inside-epidemic-sound-s-network-of-50-000-creators
-Gelesen: 31.12. 07:06 (Berlin), 16485 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
+Gelesen: 01.01. 07:10 (Berlin), 16556 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
 
 ---
 
@@ -172,44 +172,44 @@ Login or Subscribe to participate
 
 Keep Reading
 
-Nov 16, 2026
+Aug 17, 2026
 
 •
 
 5 min read
 
-Why Media Giants Are Betting Bigger on Creators and Sports 📺 
+TikTok Creators Are Coming to Disney+ 🎬
 
-Creator content spending is outpacing traditional entertainment. Plus, TikTok takes on Amazon Prime, Facebook offers creator bonuses, and more.  
-
-Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/why-media-giants-are-betting-bigger-on-creators-and-sports)
-
-Jun 8, 2026
-
-•
-
-6 min read
-
-Google Gives Creators Profiles in Search 🔍
-
-Google launches Search Profiles, Meta tests Series, and LinkedIn breaks down reach for creators.
+Creators will be able to access Disney IP and potentially have their TikTok videos featured in Disney+’s Verts feed.
 
 Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/google-gives-creators-profiles-in-search)
+ (https://lindseygamble.beehiiv.com/p/tiktok-creators-are-coming-to-disney)
 
-Nov 3, 2026
+Aug 3, 2026
 
 •
 
 4 min read
 
-Can Instagram Make Long-Form Video Work This Time? 🎬
+Could a College Degree Help You Become a Influencer? 🎓
 
-Instagram makes another attempt at long-form video with Features. 
+ASU is the latest higher education institution to embrace the creator economy with the launch of a new Content Creation major.
 
 Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/can-instagram-make-long-form-video-work-this-time)
+ (https://lindseygamble.beehiiv.com/p/could-a-college-degree-help-you-become-a-influencer)
+
+Jun 1, 2026
+
+•
+
+4 min read
+
+Why Cannes Is Becoming a Must-Attend for the Creator Economy🦁
+
+From face time with brands to networking and learning, a breakdown of what creators can expect from the LIONS Creators program this year.
+
+Lindsey Gamble
+ (https://lindseygamble.beehiiv.com/p/why-cannes-is-becoming-a-must-attend-for-the-creator-economy)
 View more
  (https://lindseygamble.beehiiv.com/archive)
 Lindsey Gamble's Newsletter
@@ -220,7 +220,7 @@ Subscribe
 
 I consent to receive newsletters via email. Terms of use (https://www.beehiiv.com/tou) and Privacy policy (https://www.beehiiv.com/privacy).
 
-© 2026 Lindsey Gamble Media.
+© 2027 Lindsey Gamble Media.
 Powered by beehiiv
  (https://www.beehiiv.com/powered-by?publication_name=Lindsey+Gamble%27s+Newsletter&publication_logo=https%3A%2F%2Fmedia.beehiiv.com%2Fcdn-cgi%2Fimage%2Ffit%3Dscale-down%2Cformat%3Dauto%2Conerror%3Dredirect%2Cquality%3D80%2Fuploads%2Fpublication%2Flogo%2F03814cd3-1939-4076-89ee-5c53cb819018%2FLindsey_Gamble.png)
 Enjoying this post?
