@@ -1,7 +1,7 @@
 # Inside Epidemic Sound’s Network of 50,000 Creators 🎵
 
 Quelle: https://lindseygamble.beehiiv.com/p/inside-epidemic-sound-s-network-of-50-000-creators
-Gelesen: 01.01. 07:10 (Berlin), 16556 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
+Gelesen: 02.01. 06:55 (Berlin), 16497 Zeichen, vollständig, Links in Klammern hinter dem Link-Text
 
 ---
 
@@ -172,44 +172,44 @@ Login or Subscribe to participate
 
 Keep Reading
 
-Aug 17, 2026
+Dec 7, 2026
 
 •
 
 5 min read
 
-TikTok Creators Are Coming to Disney+ 🎬
+Creators Are More Than an Alternative to Traditional Media 📺
 
-Creators will be able to access Disney IP and potentially have their TikTok videos featured in Disney+’s Verts feed.
+Creator audiences may be undervalued compared to traditional TV audiences, according to new research from Comscore.
 
 Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/tiktok-creators-are-coming-to-disney)
+ (https://lindseygamble.beehiiv.com/p/creators-are-more-than-an-alternative-to-traditional-media)
 
-Aug 3, 2026
+Sep 8, 2026
 
 •
 
 4 min read
 
-Could a College Degree Help You Become a Influencer? 🎓
+Chipotle Taps 100 Creators for ‘Behind the Foil’ 🌯 
 
-ASU is the latest higher education institution to embrace the creator economy with the launch of a new Content Creation major.
+Chipotle brings 100 creators into 50 restaurants to capture 345 hours of footage for its new national ad campaign.
 
 Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/could-a-college-degree-help-you-become-a-influencer)
+ (https://lindseygamble.beehiiv.com/p/chipotle-taps-100-creators-for-behind-the-foil)
 
-Jun 1, 2026
+Jun 8, 2026
 
 •
 
-4 min read
+6 min read
 
-Why Cannes Is Becoming a Must-Attend for the Creator Economy🦁
+Google Gives Creators Profiles in Search 🔍
 
-From face time with brands to networking and learning, a breakdown of what creators can expect from the LIONS Creators program this year.
+Google launches Search Profiles, Meta tests Series, and LinkedIn breaks down reach for creators.
 
 Lindsey Gamble
- (https://lindseygamble.beehiiv.com/p/why-cannes-is-becoming-a-must-attend-for-the-creator-economy)
+ (https://lindseygamble.beehiiv.com/p/google-gives-creators-profiles-in-search)
 View more
  (https://lindseygamble.beehiiv.com/archive)
 Lindsey Gamble's Newsletter
